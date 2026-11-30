@@ -1,233 +1,207 @@
 {
- "asOf": "Updated Fri 27 Nov 2026, 18:52 Dubai · prices from 2026-11-27 close · for the Fri 27 Nov session",
+ "asOf": "Updated Mon 30 Nov 2026, 20:44 Dubai · prices from 2026-11-30 close · for the Mon 30 Nov session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-11-27",
- "sessionDate": "2026-11-27",
+ "barDate": "2026-11-30",
+ "sessionDate": "2026-11-30",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.65%",
+   "+0.33%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.79%",
+   "+0.73%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.89%",
-   "+0.9% day"
+   "4.97%",
+   "+0.7% day"
   ],
   [
    "Oil (WTI)",
    "$84",
-   "+0.5% day"
+   "+0.7% day"
   ],
   [
    "Bitcoin",
-   "$59,151",
-   "-2.2% day"
+   "$58,697",
+   "-2.1% day"
   ],
   [
    "VIX",
-   "26.6",
-   "-0.8% day"
+   "23.0",
+   "-3.4% day"
   ]
  ],
  "notes": [
-  "US indexes rose Friday on a holiday-shortened session; early close at 1pm ET.",
-  "Brazil-linked ADRs jumped on a fiscal package and election-related repricing.",
-  "Oil firm: Brent near $97 and WTI near $86 in premarket.",
-  "Light volumes expected after the holiday; a reversal risk remains for Brazil plays."
+  "Nasdaq and S&P premarket firm; tech and AI-memory rally extending into Monday session.",
+  "Storage and AI semis lifted by Morgan Stanley buy-list adds and sector sentiment.",
+  "Cybersecurity rallied together on sector moves; no fresh company news for several names.",
+  "Mixed signals; several big movers rest on sector momentum rather than company catalysts."
  ],
  "calendar": [
-  "Fri 27 Nov: NYSE and Nasdaq close early at 1pm ET; bond market closes 2pm ET.",
-  "No major earnings or economic releases on the calendar Friday.",
-  "Vertex povetacicept FDA decision pushed to no later than Feb 28, 2027.",
-  "Brazil runoff election risk remains a swing factor for Brazilian ADRs."
+  "Marvell earnings ahead; Credo carries a large implied earnings move this week.",
+  "Rubrik and Cango report after the bell; Chagee reports Monday morning.",
+  "Summit ivonescimab data needs regulator follow-up; FDA discussions planned.",
+  "Lindblad takeover closing expected spring 2027, pending approvals and shareholder vote."
  ],
  "avoid": [
   {
-   "t": "VRTX",
-   "reason": "Fell about 7% premarket after the FDA extended its review of its kidney drug, per coverage."
-  },
-  {
-   "t": "FRHC",
-   "reason": "Fell sharply premarket on Friday; no verified catalyst found in searches."
-  },
-  {
-   "t": "PANW",
-   "reason": "Moved lower premarket; no verified negative catalyst found in searches."
+   "t": "STLA",
+   "reason": "Down 5% last session with no catalyst found in this search; avoid long bias."
   }
  ],
  "items": [
   {
-   "t": "XP",
-   "name": "XP Inc.",
-   "sector": "Financials",
+   "t": "LIND",
+   "name": "Lindblad Expeditions",
+   "sector": "Travel",
    "group": "core",
-   "ref": 16.99,
-   "refNote": "close 2026-11-27",
-   "week": 24.2,
-   "news": "Premarket surge tied to Brazil's approved R$60bn fiscal package and an active R$1.5bn buyback that began November 17.",
-   "risk": "Brazil election reversal could unwind the rally; thin holiday volume.",
+   "ref": 40.44,
+   "refNote": "close 2026-11-30",
+   "week": 33.6,
+   "news": "Advance agreed to acquire Lindblad for $41 per share in cash, about $3.2B enterprise value, a 26% premium. Board unanimously backed; insiders holding about 19% agreed to vote in favor.",
+   "risk": "Deal-arb pinned near offer; upside capped, closing not until spring 2027.",
    "sources": [
-    "https://api.finexus.net/api/news/earnings/129953/html"
+    "https://www.benzinga.com/trading-ideas/movers/26/11/63704178/lindblad-summit-therapeutics-western-digital-and-other-big-stocks-moving-higher-on-monday"
    ],
-   "entry": "Dip to $16.54–16.85, or break above $17.33 on volume",
-   "entryMid": 16.7,
-   "stop": 16.15,
-   "t1": 17.6,
-   "t2": 18.15,
-   "exit": "$17.60 (half), $18.15 (rest)"
+   "entry": "Dip to $39.37–40.12, or break above $40.65 on volume",
+   "entryMid": 39.75,
+   "stop": 38.47,
+   "t1": 41.87,
+   "t2": 43.14,
+   "exit": "$41.87 (half), $43.14 (rest)"
   },
   {
-   "t": "NVDA",
-   "name": "NVIDIA",
-   "sector": "Semiconductors",
-   "group": "core",
-   "ref": 146.44,
-   "refNote": "close 2026-11-27",
-   "week": 0.3,
-   "news": "Board reinstated Jensen Huang as CEO after his November resignation; several analysts upgraded the stock to buy or outperform.",
-   "risk": "Prior-day rally was large; AI profitability worries could resurface.",
-   "sources": [
-    "https://www.cnbc.com/2026/11/23/nvidia-has-reinstated-ceo-jensen-huang-analysts-upgraded-the-stock.html"
-   ],
-   "entry": "Dip to $138.76–144.14, or break above $171.50 on volume",
-   "entryMid": 141.45,
-   "stop": 132.24,
-   "t1": 156.8,
-   "t2": 166.01,
-   "exit": "$156.80 (half), $166.01 (rest)"
-  },
-  {
-   "t": "VERA",
-   "name": "Vera Therapeutics",
+   "t": "SMMT",
+   "name": "Summit Therapeutics",
    "sector": "Biotech",
    "group": "core",
-   "ref": 33.6,
-   "refNote": "close 2026-11-27",
-   "week": 25.6,
-   "news": "Shares rose after the FDA extended Vertex's povetacicept review to no later than Feb 28, 2027, easing competitive pressure on TRUTAKNA.",
-   "risk": "Thin premarket volume; high valuation; catalyst already priced in.",
+   "ref": 19.82,
+   "refNote": "close 2026-11-30",
+   "week": 99.2,
+   "news": "Ivonescimab plus chemotherapy beat Keytruda plus chemo in a Phase III squamous lung cancer trial, cutting progression-or-death risk 30%. Company plans to discuss with FDA; prior FDA rejection for another group.",
+   "risk": "Regulatory path uncertain after earlier FDA rejection; large gap may fade.",
    "sources": [
-    "https://www.gurufocus.com/news/9220854/vera-therapeutics-vera-shares-surge-19-after-fda-delay-announcement-on-competitors-drug"
+    "https://blockonomi.com/summit-therapeutics-smmt-stock-surges-70-after-lung-cancer-drug-beats-keytruda"
    ],
-   "entry": "Dip to $32.60–33.30, or break above $35.49 on volume",
-   "entryMid": 32.95,
-   "stop": 31.76,
-   "t1": 34.94,
-   "t2": 36.13,
-   "exit": "$34.94 (half), $36.13 (rest)"
-  },
-  {
-   "t": "ITUB",
-   "name": "Itau Unibanco",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 7.78,
-   "refNote": "close 2026-11-27",
-   "week": 16.4,
-   "news": "Brazilian bank ADR rallied alongside peers on the fiscal and election-driven repricing of Brazilian assets.",
-   "risk": "Rally driven by currency and risk premium rather than new earnings.",
-   "sources": [
-    "https://kalkine.ca/news/financial/what-four-brazil-banks-surged-after-the-vote-itau-nyseitub-bradesco-nysebbd-nu-nysenu-xp-nasdaqxp-1"
-   ],
-   "entry": "Dip to $7.64–7.74, or break above $7.87 on volume",
-   "entryMid": 7.69,
-   "stop": 7.51,
-   "t1": 7.99,
-   "t2": 8.16,
-   "exit": "$7.99 (half), $8.16 (rest)"
-  },
-  {
-   "t": "BBD",
-   "name": "Banco Bradesco",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 2.81,
-   "refNote": "close 2026-11-27",
-   "week": 22.2,
-   "news": "ADR surged in premarket alongside XP on Brazil's fiscal package approval, per premarket coverage.",
-   "risk": "Brazil political reversal; slower earnings growth than peers.",
-   "sources": [
-    "https://api.finexus.net/api/news/earnings/129953/html"
-   ],
-   "entry": "Dip to $2.75–2.79, or break above $2.88 on volume",
-   "entryMid": 2.77,
-   "stop": 2.69,
-   "t1": 2.9,
-   "t2": 2.97,
-   "exit": "$2.90 (half), $2.97 (rest)"
-  },
-  {
-   "t": "NU",
-   "name": "Nu Holdings",
-   "sector": "Fintech",
-   "group": "sector",
-   "ref": 13.23,
-   "refNote": "close 2026-11-27",
-   "week": 11.9,
-   "news": "Digital bank ADR gained alongside Brazil peers as fiscal relief and election repricing lifted Brazilian shares.",
-   "risk": "Brazil tax rate of 42.5% and runoff election uncertainty.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/nu-holdings-spikes-12-brazil-124525550.html"
-   ],
-   "entry": "Dip to $12.90–13.13, or break above $13.52 on volume",
-   "entryMid": 13.02,
-   "stop": 12.62,
-   "t1": 13.67,
-   "t2": 14.07,
-   "exit": "$13.67 (half), $14.07 (rest)"
-  },
-  {
-   "t": "KNTK",
-   "name": "Kinetik Holdings",
-   "sector": "Energy",
-   "group": "sector",
-   "ref": 59.52,
-   "refNote": "close 2026-11-27",
-   "week": 11.5,
-   "news": "Shares rose about 7.5% in premarket trading on Friday, per a pre-market gainers note; no specific catalyst verified.",
-   "risk": "Catalyst unverified; oil-price sensitivity; light holiday volume.",
-   "sources": [
-    "https://quantpartners.substack.com/p/morning-note-112726-black-friday"
-   ],
-   "entry": "Dip to $58.54–59.23, or break above $59.72 on volume",
-   "entryMid": 58.88,
-   "stop": 57.7,
-   "t1": 60.85,
-   "t2": 62.03,
-   "exit": "$60.85 (half), $62.03 (rest)"
-  },
-  {
-   "t": "VRTX",
-   "name": "VRTX",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 511.55,
-   "week": -1.7,
-   "news": "Fell about 7% premarket after the FDA extended its review of its kidney drug, per coverage. No levels given."
-  },
-  {
-   "t": "FRHC",
-   "name": "FRHC",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 171.05,
-   "week": 10.8,
-   "news": "Fell sharply premarket on Friday; no verified catalyst found in searches. No levels given."
+   "entry": "Dip to $18.96–19.56, or break above $20.24 on volume",
+   "entryMid": 19.26,
+   "stop": 18.22,
+   "t1": 20.98,
+   "t2": 22.02,
+   "exit": "$20.98 (half), $22.02 (rest)"
   },
   {
    "t": "PANW",
-   "name": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Cybersecurity",
+   "group": "core",
+   "ref": 407.04,
+   "refNote": "close 2026-11-30",
+   "week": 18.6,
+   "news": "Fiscal Q1 revenue and adjusted EPS beat, full-year guidance raised, and a $4.5B all-stock deal for Applied Compute announced. Analysts reiterated Buy ratings after the report.",
+   "risk": "Stock rich on valuation; latest move driven by sector rally, not new company news.",
+   "sources": [
+    "https://www.tipranks.com/news/palo-alto-stock-panw-rises-after-q1-earnings-as-analysts-say-buy-heres-why"
+   ],
+   "entry": "Dip to $395.94–403.71, or break above $409.53 on volume",
+   "entryMid": 399.82,
+   "stop": 386.5,
+   "t1": 422.03,
+   "t2": 435.36,
+   "exit": "$422.03 (half), $435.36 (rest)"
+  },
+  {
+   "t": "STX",
+   "name": "Seagate Technology",
+   "sector": "Storage hardware",
+   "group": "sector",
+   "ref": 555.11,
+   "refNote": "close 2026-11-30",
+   "week": 21.5,
+   "news": "Morgan Stanley added Seagate to its fresh funds buy list, and storage semiconductor names rallied on improving AI memory demand expectations.",
+   "risk": "Upgrade-driven moves in high-beta AI storage can reverse quickly.",
+   "sources": [
+    "https://www.moomoo.com/community/feed/today-s-pre-market-movers-and-top-ratings-tsla-ant-117705574776837"
+   ],
+   "entry": "Dip to $530.78–547.81, or break above $566.28 on volume",
+   "entryMid": 539.3,
+   "stop": 510.1,
+   "t1": 587.95,
+   "t2": 617.15,
+   "exit": "$587.95 (half), $617.15 (rest)"
+  },
+  {
+   "t": "SNDK",
+   "name": "SanDisk",
+   "sector": "Storage hardware",
+   "group": "sector",
+   "ref": 89.3,
+   "refNote": "close 2026-11-30",
+   "week": -19.3,
+   "news": "An investor upgraded SanDisk to Hold from Sell citing a valuation that accounts for projected NAND price declines; Deutsche Bank raised its price target.",
+   "risk": "Upgrade is only to Hold and NAND pricing outlook is a headwind.",
+   "sources": [
+    "https://pro.thestreet.com/markets/stocks/premarket"
+   ],
+   "entry": "Dip to $83.00–87.41, or break above $105.85 on volume",
+   "entryMid": 85.21,
+   "stop": 77.65,
+   "t1": 97.81,
+   "t2": 105.37,
+   "exit": "$97.81 (half), $105.37 (rest)"
+  },
+  {
+   "t": "SYM",
+   "name": "Symbotic",
+   "sector": "Industrial automation",
+   "group": "sector",
+   "ref": 39.42,
+   "refNote": "close 2026-11-30",
+   "week": 26.8,
+   "news": "Fiscal Q4 adjusted EPS beat and revenue slightly ahead of estimates; expanded Walmart agreement valued near $6B over several years.",
+   "risk": "Heavy Walmart concentration; backlog slipped and the stock moved without fresh company news.",
+   "sources": [
+    "https://www.quantisnow.com/articles/symbotic-jumps-12-before-earnings-as-backlog-slips-and-walmart-hits-87-of-revenue"
+   ],
+   "entry": "Dip to $38.15–39.04, or break above $39.86 on volume",
+   "entryMid": 38.6,
+   "stop": 37.08,
+   "t1": 41.13,
+   "t2": 42.65,
+   "exit": "$41.13 (half), $42.65 (rest)"
+  },
+  {
+   "t": "LAES",
+   "name": "SEALSQ",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 1.78,
+   "refNote": "close 2026-11-30",
+   "week": 85.0,
+   "news": "Premarket gainer with volume of about 7.8M shares and market cap near $316M; catalyst not verified in this search.",
+   "risk": "Catalyst unverified; low-priced small cap prone to reversal.",
+   "sources": [
+    "https://stockanalysis.com/markets/premarket/"
+   ],
+   "entry": "Dip to $1.68–1.75, or break above $2.06 on volume",
+   "entryMid": 1.72,
+   "stop": 1.6,
+   "t1": 1.91,
+   "t2": 2.03,
+   "exit": "$1.91 (half), $2.03 (rest)"
+  },
+  {
+   "t": "STLA",
+   "name": "STLA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 346.8,
-   "week": -4.1,
-   "news": "Moved lower premarket; no verified negative catalyst found in searches. No levels given."
+   "ref": 3.71,
+   "week": 11.2,
+   "news": "Down 5% last session with no catalyst found in this search; avoid long bias. No levels given."
   }
  ]
 }
