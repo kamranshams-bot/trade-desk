@@ -1,207 +1,232 @@
 {
- "asOf": "Updated Mon 30 Nov 2026, 20:44 Dubai · prices from 2026-11-30 close · for the Mon 30 Nov session",
+ "asOf": "Updated Wed 02 Dec 2026, 03:39 Dubai · prices from 2026-12-01 close · for the Wed 02 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-11-30",
- "sessionDate": "2026-11-30",
+ "barDate": "2026-12-01",
+ "sessionDate": "2026-12-02",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.33%",
+   "+0.84%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.73%",
+   "+1.80%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.97%",
-   "+0.7% day"
+   "5.05%",
+   "+2.7% day"
   ],
   [
    "Oil (WTI)",
-   "$84",
-   "+0.7% day"
+   "$86",
+   "+4.5% day"
   ],
   [
    "Bitcoin",
-   "$58,697",
-   "-2.1% day"
+   "$59,550",
+   "+0.0% day"
   ],
   [
    "VIX",
-   "23.0",
-   "-3.4% day"
+   "19.3",
+   "-12.3% day"
   ]
  ],
  "notes": [
-  "Nasdaq and S&P premarket firm; tech and AI-memory rally extending into Monday session.",
-  "Storage and AI semis lifted by Morgan Stanley buy-list adds and sector sentiment.",
-  "Cybersecurity rallied together on sector moves; no fresh company news for several names.",
-  "Mixed signals; several big movers rest on sector momentum rather than company catalysts."
+  "Nasdaq and S&P rallied third straight session on AI trade revival; Nasdaq up 1.3%.",
+  "10-year Treasury yield topped 5%; traders see possible Fed tightening, not cuts.",
+  "WTI crude elevated on Strait of Hormuz tanker attacks; oil supports energy sentiment.",
+  "Friday's November payrolls report is the key macro event this week."
  ],
  "calendar": [
-  "Marvell earnings ahead; Credo carries a large implied earnings move this week.",
-  "Rubrik and Cango report after the bell; Chagee reports Monday morning.",
-  "Summit ivonescimab data needs regulator follow-up; FDA discussions planned.",
-  "Lindblad takeover closing expected spring 2027, pending approvals and shareholder vote."
+  "Wed 02 Dec: Marvell post-earnings reaction (reported Tue after close).",
+  "Fri 04 Dec: November payrolls report.",
+  "Wed 02 Dec: Nvidia GTC and Fed-tightening rate commentary watch."
  ],
  "avoid": [
   {
-   "t": "STLA",
-   "reason": "Down 5% last session with no catalyst found in this search; avoid long bias."
+   "t": "RBRK",
+   "reason": "Rubrik fell about 19% despite earnings beat because next-quarter revenue guidance sat below current quarter."
+  },
+  {
+   "t": "OKTA",
+   "reason": "Okta slid on soft fourth-quarter guidance despite a third-quarter beat."
+  },
+  {
+   "t": "AAL",
+   "reason": "Down 2% last session; no verified positive catalyst, and oil spike raises airline cost pressure."
   }
  ],
  "items": [
   {
-   "t": "LIND",
-   "name": "Lindblad Expeditions",
-   "sector": "Travel",
+   "t": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials/Power",
    "group": "core",
-   "ref": 40.44,
-   "refNote": "close 2026-11-30",
-   "week": 33.6,
-   "news": "Advance agreed to acquire Lindblad for $41 per share in cash, about $3.2B enterprise value, a 26% premium. Board unanimously backed; insiders holding about 19% agreed to vote in favor.",
-   "risk": "Deal-arb pinned near offer; upside capped, closing not until spring 2027.",
+   "ref": 227.22,
+   "refNote": "close 2026-12-01",
+   "week": 35.1,
+   "news": "Reported that SpaceX plans to use Bloom fuel cells to power a Texas super-compute facility, a permit filing cited multi-gigawatt scale. Stock moved on the report.",
+   "risk": "Report-driven spike; reversal risk if SpaceX detail changes.",
    "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/11/63704178/lindblad-summit-therapeutics-western-digital-and-other-big-stocks-moving-higher-on-monday"
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63748208/cerebras-systems-bloom-energy-hut-8-and-other-big-stocks-moving-higher-on-tuesday"
    ],
-   "entry": "Dip to $39.37–40.12, or break above $40.65 on volume",
-   "entryMid": 39.75,
-   "stop": 38.47,
-   "t1": 41.87,
-   "t2": 43.14,
-   "exit": "$41.87 (half), $43.14 (rest)"
+   "entry": "Dip to $215.76–223.78, or break above $232.25 on volume",
+   "entryMid": 219.77,
+   "stop": 206.02,
+   "t1": 242.69,
+   "t2": 256.45,
+   "exit": "$242.69 (half), $256.45 (rest)"
+  },
+  {
+   "t": "HUT",
+   "name": "Hut 8 Corp",
+   "sector": "Crypto/AI infrastructure",
+   "group": "core",
+   "ref": 64.92,
+   "refNote": "close 2026-12-01",
+   "week": 26.4,
+   "news": "Signed an 18-year, $7.2B lease with a frontier AI model developer backed by about 200 MW of energy capacity. Shares closed higher on the lease news.",
+   "risk": "Extended after 15% move; lease counterparty details limited.",
+   "sources": [
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63765079/hut-8-stock-soars-after-7-2-billion-ai-lease-announcement"
+   ],
+   "entry": "Dip to $61.41–63.87, or break above $67.14 on volume",
+   "entryMid": 62.64,
+   "stop": 58.43,
+   "t1": 69.65,
+   "t2": 73.86,
+   "exit": "$69.65 (half), $73.86 (rest)"
+  },
+  {
+   "t": "CBRS",
+   "name": "Cerebras Systems",
+   "sector": "Semiconductors",
+   "group": "core",
+   "ref": 116.77,
+   "refNote": "close 2026-12-01",
+   "week": 18.5,
+   "news": "Signed a multiyear agreement with Nvidia to accelerate AI inference for agent-based applications using Nvidia Dynamo software and Cerebras wafer-scale technology.",
+   "risk": "Recent IPO-era stock; high volatility and gap-fade risk.",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies"
+   ],
+   "entry": "Dip to $110.37–114.85, or break above $128.13 on volume",
+   "entryMid": 112.61,
+   "stop": 104.92,
+   "t1": 125.41,
+   "t2": 133.1,
+   "exit": "$125.41 (half), $133.10 (rest)"
   },
   {
    "t": "SMMT",
    "name": "Summit Therapeutics",
    "sector": "Biotech",
-   "group": "core",
-   "ref": 19.82,
-   "refNote": "close 2026-11-30",
-   "week": 99.2,
-   "news": "Ivonescimab plus chemotherapy beat Keytruda plus chemo in a Phase III squamous lung cancer trial, cutting progression-or-death risk 30%. Company plans to discuss with FDA; prior FDA rejection for another group.",
-   "risk": "Regulatory path uncertain after earlier FDA rejection; large gap may fade.",
-   "sources": [
-    "https://blockonomi.com/summit-therapeutics-smmt-stock-surges-70-after-lung-cancer-drug-beats-keytruda"
-   ],
-   "entry": "Dip to $18.96–19.56, or break above $20.24 on volume",
-   "entryMid": 19.26,
-   "stop": 18.22,
-   "t1": 20.98,
-   "t2": 22.02,
-   "exit": "$20.98 (half), $22.02 (rest)"
-  },
-  {
-   "t": "PANW",
-   "name": "Palo Alto Networks",
-   "sector": "Cybersecurity",
-   "group": "core",
-   "ref": 407.04,
-   "refNote": "close 2026-11-30",
-   "week": 18.6,
-   "news": "Fiscal Q1 revenue and adjusted EPS beat, full-year guidance raised, and a $4.5B all-stock deal for Applied Compute announced. Analysts reiterated Buy ratings after the report.",
-   "risk": "Stock rich on valuation; latest move driven by sector rally, not new company news.",
-   "sources": [
-    "https://www.tipranks.com/news/palo-alto-stock-panw-rises-after-q1-earnings-as-analysts-say-buy-heres-why"
-   ],
-   "entry": "Dip to $395.94–403.71, or break above $409.53 on volume",
-   "entryMid": 399.82,
-   "stop": 386.5,
-   "t1": 422.03,
-   "t2": 435.36,
-   "exit": "$422.03 (half), $435.36 (rest)"
-  },
-  {
-   "t": "STX",
-   "name": "Seagate Technology",
-   "sector": "Storage hardware",
    "group": "sector",
-   "ref": 555.11,
-   "refNote": "close 2026-11-30",
-   "week": 21.5,
-   "news": "Morgan Stanley added Seagate to its fresh funds buy list, and storage semiconductor names rallied on improving AI memory demand expectations.",
-   "risk": "Upgrade-driven moves in high-beta AI storage can reverse quickly.",
+   "ref": 23.48,
+   "refNote": "close 2026-12-01",
+   "week": 127.5,
+   "news": "Phase III HARMONi-3 showed ivonescimab plus chemo improved progression-free survival over Keytruda plus chemo in squamous NSCLC. Overall survival immature; US approval not secured.",
+   "risk": "OS data immature; no US approval yet; post-spike fade likely.",
    "sources": [
-    "https://www.moomoo.com/community/feed/today-s-pre-market-movers-and-top-ratings-tsla-ant-117705574776837"
+    "https://finance.yahoo.com/quote/SMMT/"
    ],
-   "entry": "Dip to $530.78–547.81, or break above $566.28 on volume",
-   "entryMid": 539.3,
-   "stop": 510.1,
-   "t1": 587.95,
-   "t2": 617.15,
-   "exit": "$587.95 (half), $617.15 (rest)"
+   "entry": "Dip to $22.48–23.18, or break above $23.81 on volume",
+   "entryMid": 22.83,
+   "stop": 21.63,
+   "t1": 24.83,
+   "t2": 26.04,
+   "exit": "$24.83 (half), $26.04 (rest)"
   },
   {
-   "t": "SNDK",
-   "name": "SanDisk",
-   "sector": "Storage hardware",
+   "t": "NVDA",
+   "name": "Nvidia",
+   "sector": "Semiconductors",
    "group": "sector",
-   "ref": 89.3,
-   "refNote": "close 2026-11-30",
-   "week": -19.3,
-   "news": "An investor upgraded SanDisk to Hold from Sell citing a valuation that accounts for projected NAND price declines; Deutsche Bank raised its price target.",
-   "risk": "Upgrade is only to Hold and NAND pricing outlook is a headwind.",
+   "ref": 156.67,
+   "refNote": "close 2026-12-01",
+   "week": -5.1,
+   "news": "Shares rose after Nemotron 4 open-weight model launch and reports Trump floated a possible US government stake; CEO Huang testified before Congress.",
+   "risk": "Policy headline risk around government stake and export controls.",
    "sources": [
-    "https://pro.thestreet.com/markets/stocks/premarket"
+    "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
    ],
-   "entry": "Dip to $83.00–87.41, or break above $105.85 on volume",
-   "entryMid": 85.21,
-   "stop": 77.65,
-   "t1": 97.81,
-   "t2": 105.37,
-   "exit": "$97.81 (half), $105.37 (rest)"
+   "entry": "Dip to $149.53–154.53, or break above $159.98 on volume",
+   "entryMid": 152.03,
+   "stop": 143.47,
+   "t1": 166.3,
+   "t2": 174.86,
+   "exit": "$166.30 (half), $174.86 (rest)"
   },
   {
-   "t": "SYM",
-   "name": "Symbotic",
-   "sector": "Industrial automation",
-   "group": "sector",
-   "ref": 39.42,
-   "refNote": "close 2026-11-30",
-   "week": 26.8,
-   "news": "Fiscal Q4 adjusted EPS beat and revenue slightly ahead of estimates; expanded Walmart agreement valued near $6B over several years.",
-   "risk": "Heavy Walmart concentration; backlog slipped and the stock moved without fresh company news.",
-   "sources": [
-    "https://www.quantisnow.com/articles/symbotic-jumps-12-before-earnings-as-backlog-slips-and-walmart-hits-87-of-revenue"
-   ],
-   "entry": "Dip to $38.15–39.04, or break above $39.86 on volume",
-   "entryMid": 38.6,
-   "stop": 37.08,
-   "t1": 41.13,
-   "t2": 42.65,
-   "exit": "$41.13 (half), $42.65 (rest)"
-  },
-  {
-   "t": "LAES",
-   "name": "SEALSQ",
+   "t": "NVTS",
+   "name": "Navitas Semiconductor",
    "sector": "Low-priced (under $10)",
    "group": "low",
-   "ref": 1.78,
-   "refNote": "close 2026-11-30",
-   "week": 85.0,
-   "news": "Premarket gainer with volume of about 7.8M shares and market cap near $316M; catalyst not verified in this search.",
-   "risk": "Catalyst unverified; low-priced small cap prone to reversal.",
+   "ref": 8.34,
+   "refNote": "close 2026-12-01",
+   "week": 13.8,
+   "news": "Listed among last session's top movers; no verified catalyst found in current search results.",
+   "risk": "Catalyst unverified; relies on sector momentum.",
    "sources": [
-    "https://stockanalysis.com/markets/premarket/"
+    "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
    ],
-   "entry": "Dip to $1.68–1.75, or break above $2.06 on volume",
-   "entryMid": 1.72,
-   "stop": 1.6,
-   "t1": 1.91,
-   "t2": 2.03,
-   "exit": "$1.91 (half), $2.03 (rest)"
+   "entry": "Dip to $7.88–8.20, or break above $8.48 on volume",
+   "entryMid": 8.04,
+   "stop": 7.49,
+   "t1": 8.96,
+   "t2": 9.51,
+   "exit": "$8.96 (half), $9.51 (rest)"
   },
   {
-   "t": "STLA",
-   "name": "STLA",
+   "t": "NIO",
+   "name": "NIO Inc",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 2.68,
+   "refNote": "close 2026-12-01",
+   "week": 4.3,
+   "news": "Fell 7% last session; no verified catalyst found in current search results.",
+   "risk": "Unverified catalyst; China EV volatility.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+   ],
+   "entry": "Dip to $2.59–2.65, or break above $2.92 on volume",
+   "entryMid": 2.62,
+   "stop": 2.51,
+   "t1": 2.8,
+   "t2": 2.91,
+   "exit": "$2.80 (half), $2.91 (rest)"
+  },
+  {
+   "t": "RBRK",
+   "name": "RBRK",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 3.71,
-   "week": 11.2,
-   "news": "Down 5% last session with no catalyst found in this search; avoid long bias. No levels given."
+   "ref": 100.85,
+   "week": -11.3,
+   "news": "Rubrik fell about 19% despite earnings beat because next-quarter revenue guidance sat below current quarter. No levels given."
+  },
+  {
+   "t": "OKTA",
+   "name": "OKTA",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 206.28,
+   "week": 0.0,
+   "news": "Okta slid on soft fourth-quarter guidance despite a third-quarter beat. No levels given."
+  },
+  {
+   "t": "AAL",
+   "name": "AAL",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 12.59,
+   "week": -1.0,
+   "news": "Down 2% last session; no verified positive catalyst, and oil spike raises airline cost pressure. No levels given."
   }
  ]
 }
