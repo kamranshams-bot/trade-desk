@@ -1,232 +1,173 @@
 {
- "asOf": "Updated Wed 02 Dec 2026, 03:39 Dubai · prices from 2026-12-01 close · for the Wed 02 Dec session",
+ "asOf": "Updated Thu 03 Dec 2026, 08:47 Dubai · prices from 2026-12-02 close · for the Thu 03 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-01",
- "sessionDate": "2026-12-02",
+ "barDate": "2026-12-02",
+ "sessionDate": "2026-12-03",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.84%",
+   "-0.03%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+1.80%",
+   "-0.56%",
    "last session"
   ],
   [
    "10-yr yield",
-   "5.05%",
-   "+2.7% day"
+   "5.08%",
+   "+0.4% day"
   ],
   [
    "Oil (WTI)",
-   "$86",
-   "+4.5% day"
+   "$87",
+   "+0.7% day"
   ],
   [
    "Bitcoin",
-   "$59,550",
-   "+0.0% day"
+   "$58,671",
+   "-1.6% day"
   ],
   [
    "VIX",
-   "19.3",
-   "-12.3% day"
+   "18.4",
+   "-4.6% day"
   ]
  ],
  "notes": [
-  "Nasdaq and S&P rallied third straight session on AI trade revival; Nasdaq up 1.3%.",
-  "10-year Treasury yield topped 5%; traders see possible Fed tightening, not cuts.",
-  "WTI crude elevated on Strait of Hormuz tanker attacks; oil supports energy sentiment.",
-  "Friday's November payrolls report is the key macro event this week."
+  "Limited macro data retrieved; no fresh rates, oil or crypto read captured this session.",
+  "Tech sector and semiconductors weighed on Wednesday while healthcare outperformed.",
+  "Micro-cap and biotech moves are largely idiosyncratic; size positions accordingly.",
+  "MAAS and PBLS moves lack verified catalysts; treat as momentum-only."
  ],
  "calendar": [
-  "Wed 02 Dec: Marvell post-earnings reaction (reported Tue after close).",
-  "Fri 04 Dec: November payrolls report.",
-  "Wed 02 Dec: Nvidia GTC and Fed-tightening rate commentary watch."
+  "Ecolab expected to declare quarterly dividend Dec 3 with annual rate increase.",
+  "Asana reported Q3 beat; watch follow-through into the open.",
+  "Earnings calendar this week includes Kroger, Dollar General, Ulta Beauty, Hormel.",
+  "Verify premarket volume before entry; catalyst-free moves can reverse fast."
  ],
  "avoid": [
   {
-   "t": "RBRK",
-   "reason": "Rubrik fell about 19% despite earnings beat because next-quarter revenue guidance sat below current quarter."
+   "t": "MAAS",
+   "reason": "Unexplained move with no verified catalyst; prior unexplained jumps suggest mean reversion risk."
   },
   {
-   "t": "OKTA",
-   "reason": "Okta slid on soft fourth-quarter guidance despite a third-quarter beat."
+   "t": "NVDA",
+   "reason": "Slid about 3% last session amid chip-sector weakness and lawmaker scrutiny over China chip sales."
   },
   {
-   "t": "AAL",
-   "reason": "Down 2% last session; no verified positive catalyst, and oil spike raises airline cost pressure."
+   "t": "F",
+   "reason": "Fell about 7% last session; no positive catalyst identified in sources reviewed."
   }
  ],
  "items": [
   {
-   "t": "BE",
-   "name": "Bloom Energy",
-   "sector": "Industrials/Power",
+   "t": "GTLB",
+   "name": "GitLab Inc.",
+   "sector": "Software",
    "group": "core",
-   "ref": 227.22,
-   "refNote": "close 2026-12-01",
-   "week": 35.1,
-   "news": "Reported that SpaceX plans to use Bloom fuel cells to power a Texas super-compute facility, a permit filing cited multi-gigawatt scale. Stock moved on the report.",
-   "risk": "Report-driven spike; reversal risk if SpaceX detail changes.",
+   "ref": 53.71,
+   "refNote": "close 2026-12-02",
+   "week": 19.5,
+   "news": "GitLab beat fiscal Q3 estimates, posted its first $100M bookings quarter, and raised full-year guidance; analysts including BTIG and Needham lifted targets.",
+   "risk": "Extended run to 20-month highs; watch for profit-taking after a 27% gap.",
    "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/63748208/cerebras-systems-bloom-energy-hut-8-and-other-big-stocks-moving-higher-on-tuesday"
+    "https://finance.yahoo.com/markets/stocks/articles/why-gtlb-stock-soaring-30-041152506.html"
    ],
-   "entry": "Dip to $215.76–223.78, or break above $232.25 on volume",
-   "entryMid": 219.77,
-   "stop": 206.02,
-   "t1": 242.69,
-   "t2": 256.45,
-   "exit": "$242.69 (half), $256.45 (rest)"
-  },
-  {
-   "t": "HUT",
-   "name": "Hut 8 Corp",
-   "sector": "Crypto/AI infrastructure",
-   "group": "core",
-   "ref": 64.92,
-   "refNote": "close 2026-12-01",
-   "week": 26.4,
-   "news": "Signed an 18-year, $7.2B lease with a frontier AI model developer backed by about 200 MW of energy capacity. Shares closed higher on the lease news.",
-   "risk": "Extended after 15% move; lease counterparty details limited.",
-   "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/63765079/hut-8-stock-soars-after-7-2-billion-ai-lease-announcement"
-   ],
-   "entry": "Dip to $61.41–63.87, or break above $67.14 on volume",
-   "entryMid": 62.64,
-   "stop": 58.43,
-   "t1": 69.65,
-   "t2": 73.86,
-   "exit": "$69.65 (half), $73.86 (rest)"
-  },
-  {
-   "t": "CBRS",
-   "name": "Cerebras Systems",
-   "sector": "Semiconductors",
-   "group": "core",
-   "ref": 116.77,
-   "refNote": "close 2026-12-01",
-   "week": 18.5,
-   "news": "Signed a multiyear agreement with Nvidia to accelerate AI inference for agent-based applications using Nvidia Dynamo software and Cerebras wafer-scale technology.",
-   "risk": "Recent IPO-era stock; high volatility and gap-fade risk.",
-   "sources": [
-    "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies"
-   ],
-   "entry": "Dip to $110.37–114.85, or break above $128.13 on volume",
-   "entryMid": 112.61,
-   "stop": 104.92,
-   "t1": 125.41,
-   "t2": 133.1,
-   "exit": "$125.41 (half), $133.10 (rest)"
+   "entry": "Dip to $52.24–53.27, or break above $58.51 on volume",
+   "entryMid": 52.76,
+   "stop": 51.0,
+   "t1": 55.69,
+   "t2": 57.45,
+   "exit": "$55.69 (half), $57.45 (rest)"
   },
   {
    "t": "SMMT",
    "name": "Summit Therapeutics",
    "sector": "Biotech",
-   "group": "sector",
-   "ref": 23.48,
-   "refNote": "close 2026-12-01",
-   "week": 127.5,
-   "news": "Phase III HARMONi-3 showed ivonescimab plus chemo improved progression-free survival over Keytruda plus chemo in squamous NSCLC. Overall survival immature; US approval not secured.",
-   "risk": "OS data immature; no US approval yet; post-spike fade likely.",
+   "group": "core",
+   "ref": 27.69,
+   "refNote": "close 2026-12-02",
+   "week": 163.7,
+   "news": "Wolfe Research upgraded to Outperform with a $37 target after Phase 3 HARMONi-3 data showed ivonescimab progression-free survival benefit in a global population.",
+   "risk": "Loss-making, high volatility, and Bernstein holds an Underperform rating.",
    "sources": [
-    "https://finance.yahoo.com/quote/SMMT/"
+    "https://www.gurufocus.com/news/9234894/wolfe-upgrades-summit-therapeutics-smmt-to-outperform-on-ivonescimab-phase-3-data"
    ],
-   "entry": "Dip to $22.48–23.18, or break above $23.81 on volume",
-   "entryMid": 22.83,
-   "stop": 21.63,
-   "t1": 24.83,
-   "t2": 26.04,
-   "exit": "$24.83 (half), $26.04 (rest)"
+   "entry": "Dip to $26.58–27.36, or break above $27.91 on volume",
+   "entryMid": 26.97,
+   "stop": 25.64,
+   "t1": 29.19,
+   "t2": 30.52,
+   "exit": "$29.19 (half), $30.52 (rest)"
+  },
+  {
+   "t": "NWL",
+   "name": "Newell Brands",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 6.9,
+   "refNote": "close 2026-12-02",
+   "week": 20.6,
+   "news": "RBC upgraded to Outperform and more than doubled its price target to $12; heavy volume in the first hour versus typical daily average.",
+   "risk": "Thin-volume move in a turnaround name; upgrade alone may not sustain gains.",
+   "sources": [
+    "https://tickeron.com/blogs/why-is-newell-brands-nwl-stock-up-17-24-today-52364/"
+   ],
+   "entry": "Dip to $6.75–6.85, or break above $7.17 on volume",
+   "entryMid": 6.8,
+   "stop": 6.62,
+   "t1": 7.11,
+   "t2": 7.29,
+   "exit": "$7.11 (half), $7.29 (rest)"
+  },
+  {
+   "t": "USAR",
+   "name": "USA Rare Earth",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 8.14,
+   "refNote": "close 2026-12-02",
+   "week": 21.9,
+   "news": "Shares rose about 12% in the prior session; the catalyst was not confirmed in the sources reviewed.",
+   "risk": "Catalyst unverified; treat as momentum-only until news is identified.",
+   "sources": [
+    "https://businessupturn.com/usa/money/us-markets/midday-movers-argenx-surges-mongodb-tumbles-on-wednesday-2-december/"
+   ],
+   "entry": "Dip to $7.75–8.02, or break above $8.43 on volume",
+   "entryMid": 7.89,
+   "stop": 7.42,
+   "t1": 8.67,
+   "t2": 9.13,
+   "exit": "$8.67 (half), $9.13 (rest)"
+  },
+  {
+   "t": "MAAS",
+   "name": "MAAS",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 12.83,
+   "week": 26.4,
+   "news": "Unexplained move with no verified catalyst; prior unexplained jumps suggest mean reversion risk. No levels given."
   },
   {
    "t": "NVDA",
-   "name": "Nvidia",
-   "sector": "Semiconductors",
-   "group": "sector",
-   "ref": 156.67,
-   "refNote": "close 2026-12-01",
-   "week": -5.1,
-   "news": "Shares rose after Nemotron 4 open-weight model launch and reports Trump floated a possible US government stake; CEO Huang testified before Congress.",
-   "risk": "Policy headline risk around government stake and export controls.",
-   "sources": [
-    "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
-   ],
-   "entry": "Dip to $149.53–154.53, or break above $159.98 on volume",
-   "entryMid": 152.03,
-   "stop": 143.47,
-   "t1": 166.3,
-   "t2": 174.86,
-   "exit": "$166.30 (half), $174.86 (rest)"
-  },
-  {
-   "t": "NVTS",
-   "name": "Navitas Semiconductor",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 8.34,
-   "refNote": "close 2026-12-01",
-   "week": 13.8,
-   "news": "Listed among last session's top movers; no verified catalyst found in current search results.",
-   "risk": "Catalyst unverified; relies on sector momentum.",
-   "sources": [
-    "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
-   ],
-   "entry": "Dip to $7.88–8.20, or break above $8.48 on volume",
-   "entryMid": 8.04,
-   "stop": 7.49,
-   "t1": 8.96,
-   "t2": 9.51,
-   "exit": "$8.96 (half), $9.51 (rest)"
-  },
-  {
-   "t": "NIO",
-   "name": "NIO Inc",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 2.68,
-   "refNote": "close 2026-12-01",
-   "week": 4.3,
-   "news": "Fell 7% last session; no verified catalyst found in current search results.",
-   "risk": "Unverified catalyst; China EV volatility.",
-   "sources": [
-    "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
-   ],
-   "entry": "Dip to $2.59–2.65, or break above $2.92 on volume",
-   "entryMid": 2.62,
-   "stop": 2.51,
-   "t1": 2.8,
-   "t2": 2.91,
-   "exit": "$2.80 (half), $2.91 (rest)"
-  },
-  {
-   "t": "RBRK",
-   "name": "RBRK",
+   "name": "NVDA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 100.85,
-   "week": -11.3,
-   "news": "Rubrik fell about 19% despite earnings beat because next-quarter revenue guidance sat below current quarter. No levels given."
+   "ref": 151.72,
+   "week": -2.4,
+   "news": "Slid about 3% last session amid chip-sector weakness and lawmaker scrutiny over China chip sales. No levels given."
   },
   {
-   "t": "OKTA",
-   "name": "OKTA",
+   "t": "F",
+   "name": "F",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 206.28,
-   "week": 0.0,
-   "news": "Okta slid on soft fourth-quarter guidance despite a third-quarter beat. No levels given."
-  },
-  {
-   "t": "AAL",
-   "name": "AAL",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 12.59,
-   "week": -1.0,
-   "news": "Down 2% last session; no verified positive catalyst, and oil spike raises airline cost pressure. No levels given."
+   "ref": 11.47,
+   "week": -4.0,
+   "news": "Fell about 7% last session; no positive catalyst identified in sources reviewed. No levels given."
   }
  ]
 }
