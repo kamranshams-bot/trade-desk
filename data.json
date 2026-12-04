@@ -1,173 +1,193 @@
 {
- "asOf": "Updated Thu 03 Dec 2026, 08:47 Dubai · prices from 2026-12-02 close · for the Thu 03 Dec session",
+ "asOf": "Updated Fri 04 Dec 2026, 09:49 Dubai · prices from 2026-12-03 close · for the Fri 04 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-02",
- "sessionDate": "2026-12-03",
+ "barDate": "2026-12-03",
+ "sessionDate": "2026-12-04",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-0.03%",
+   "+0.04%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "-0.56%",
+   "+0.89%",
    "last session"
   ],
   [
    "10-yr yield",
    "5.08%",
-   "+0.4% day"
+   "-0.0% day"
   ],
   [
    "Oil (WTI)",
-   "$87",
-   "+0.7% day"
+   "$84",
+   "-1.0% day"
   ],
   [
    "Bitcoin",
-   "$58,671",
-   "-1.6% day"
+   "$51,765",
+   "-12.1% day"
   ],
   [
    "VIX",
-   "18.4",
-   "-4.6% day"
+   "18.5",
+   "+0.4% day"
   ]
  ],
  "notes": [
-  "Limited macro data retrieved; no fresh rates, oil or crypto read captured this session.",
-  "Tech sector and semiconductors weighed on Wednesday while healthcare outperformed.",
-  "Micro-cap and biotech moves are largely idiosyncratic; size positions accordingly.",
-  "MAAS and PBLS moves lack verified catalysts; treat as momentum-only."
+  "Friday US jobs data due; strong print could lift rate-hike bets and the dollar",
+  "Bitcoin slumped on NSA encryption warning; crypto-linked stocks weak, Metaplanet hit",
+  "Cybersecurity and quantum names led Thursday on the post-quantum security push",
+  "Asian shares set for second weekly gain as AI selloff eased"
  ],
  "calendar": [
-  "Ecolab expected to declare quarterly dividend Dec 3 with annual rate increase.",
-  "Asana reported Q3 beat; watch follow-through into the open.",
-  "Earnings calendar this week includes Kroger, Dollar General, Ulta Beauty, Hormel.",
-  "Verify premarket volume before entry; catalyst-free moves can reverse fast."
+  "Fri Dec 4: US payrolls/wage data, pre-market open",
+  "Fri Dec 4: Jiayin Group Q3 results",
+  "Dec 16: IonQ at Northland growth conference",
+  "Next week: Wells Fargo TMT summit (IonQ commentary expected)"
  ],
  "avoid": [
   {
-   "t": "MAAS",
-   "reason": "Unexplained move with no verified catalyst; prior unexplained jumps suggest mean reversion risk."
+   "t": "MSTR",
+   "reason": "Fell 15% with bitcoin's sharp selloff on the NSA encryption warning; crypto proxies remain under pressure."
   },
   {
    "t": "NVDA",
-   "reason": "Slid about 3% last session amid chip-sector weakness and lawmaker scrutiny over China chip sales."
+   "reason": "Under congressional scrutiny over China chip exports and reportedly under SEC investigation for possible accounting issues."
   },
   {
-   "t": "F",
-   "reason": "Fell about 7% last session; no positive catalyst identified in sources reviewed."
+   "t": "RKT",
+   "reason": "Fell 4% last session; joining the S&P 500 is already priced in and offers no fresh positive catalyst."
   }
  ],
  "items": [
   {
-   "t": "GTLB",
-   "name": "GitLab Inc.",
-   "sector": "Software",
+   "t": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Cybersecurity",
    "group": "core",
-   "ref": 53.71,
-   "refNote": "close 2026-12-02",
-   "week": 19.5,
-   "news": "GitLab beat fiscal Q3 estimates, posted its first $100M bookings quarter, and raised full-year guidance; analysts including BTIG and Needham lifted targets.",
-   "risk": "Extended run to 20-month highs; watch for profit-taking after a 27% gap.",
+   "ref": 461.91,
+   "refNote": "close 2026-12-03",
+   "week": 29.7,
+   "news": "Shares jumped on the NSA post-quantum migration advisory, with cybersecurity peers rallying on the same government warning about AI-driven hacking risk.",
+   "risk": "Chased move; fades if the security theme cools after payrolls.",
    "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/why-gtlb-stock-soaring-30-041152506.html"
+    "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
    ],
-   "entry": "Dip to $52.24–53.27, or break above $58.51 on volume",
-   "entryMid": 52.76,
-   "stop": 51.0,
-   "t1": 55.69,
-   "t2": 57.45,
-   "exit": "$55.69 (half), $57.45 (rest)"
+   "entry": "Dip to $448.66–457.93, or break above $474.29 on volume",
+   "entryMid": 453.29,
+   "stop": 437.39,
+   "t1": 479.8,
+   "t2": 495.71,
+   "exit": "$479.80 (half), $495.71 (rest)"
   },
   {
-   "t": "SMMT",
-   "name": "Summit Therapeutics",
+   "t": "IONQ",
+   "name": "IonQ",
+   "sector": "Quantum computing",
+   "group": "core",
+   "ref": 34.64,
+   "refNote": "close 2026-12-03",
+   "week": 47.2,
+   "news": "Rallied on NSA post-quantum advisory; company reported Q3 revenue up 336% year on year with remaining obligations more than doubled to $1.2 billion.",
+   "risk": "Q3 revenue missed per one report; high volatility, large equity raise recently.",
+   "sources": [
+    "https://fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades"
+   ],
+   "entry": "Dip to $33.22–34.21, or break above $35.17 on volume",
+   "entryMid": 33.71,
+   "stop": 32.01,
+   "t1": 36.56,
+   "t2": 38.27,
+   "exit": "$36.56 (half), $38.27 (rest)"
+  },
+  {
+   "t": "RGTI",
+   "name": "Rigetti Computing",
+   "sector": "Quantum computing",
+   "group": "sector",
+   "ref": 12.03,
+   "refNote": "close 2026-12-03",
+   "week": 53.2,
+   "news": "Closed up about 16% as NSA warning renewed interest in post-quantum encryption; Q3 revenue progress is being watched.",
+   "risk": "Pure sentiment play; has not yet cleared November swing high.",
+   "sources": [
+    "https://fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-rigetti-computing-jumps-as-ai-security-warnings-boost-quantum-encryption-interest"
+   ],
+   "entry": "Dip to $11.55–11.88, or break above $12.14 on volume",
+   "entryMid": 11.71,
+   "stop": 11.13,
+   "t1": 12.68,
+   "t2": 13.27,
+   "exit": "$12.68 (half), $13.27 (rest)"
+  },
+  {
+   "t": "BIIB",
+   "name": "Biogen",
    "sector": "Biotech",
-   "group": "core",
-   "ref": 27.69,
-   "refNote": "close 2026-12-02",
-   "week": 163.7,
-   "news": "Wolfe Research upgraded to Outperform with a $37 target after Phase 3 HARMONi-3 data showed ivonescimab progression-free survival benefit in a global population.",
-   "risk": "Loss-making, high volatility, and Bernstein holds an Underperform rating.",
+   "group": "sector",
+   "ref": 308.25,
+   "refNote": "close 2026-12-03",
+   "week": 17.9,
+   "news": "Rose after phase 3 AMETHYST study of litifilimab met its primary endpoint in cutaneous lupus; two systemic lupus phase 3 studies missed primary endpoints.",
+   "risk": "Systemic lupus failures cap the upside; watch for follow-up disclosure.",
    "sources": [
-    "https://www.gurufocus.com/news/9234894/wolfe-upgrades-summit-therapeutics-smmt-to-outperform-on-ivonescimab-phase-3-data"
+    "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
    ],
-   "entry": "Dip to $26.58–27.36, or break above $27.91 on volume",
-   "entryMid": 26.97,
-   "stop": 25.64,
-   "t1": 29.19,
-   "t2": 30.52,
-   "exit": "$29.19 (half), $30.52 (rest)"
+   "entry": "Dip to $302.78–306.61, or break above $309.34 on volume",
+   "entryMid": 304.69,
+   "stop": 298.13,
+   "t1": 315.63,
+   "t2": 322.2,
+   "exit": "$315.63 (half), $322.20 (rest)"
   },
   {
-   "t": "NWL",
-   "name": "Newell Brands",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 6.9,
-   "refNote": "close 2026-12-02",
-   "week": 20.6,
-   "news": "RBC upgraded to Outperform and more than doubled its price target to $12; heavy volume in the first hour versus typical daily average.",
-   "risk": "Thin-volume move in a turnaround name; upgrade alone may not sustain gains.",
+   "t": "FIVE",
+   "name": "Five Below",
+   "sector": "Retail",
+   "group": "sector",
+   "ref": 213.97,
+   "refNote": "close 2026-12-03",
+   "week": -1.9,
+   "news": "Shares rose after fiscal third-quarter adjusted EPS beat consensus and full-year forecast topped analyst projections.",
+   "risk": "Pre-market gain only; consumer data and payrolls could reverse it.",
    "sources": [
-    "https://tickeron.com/blogs/why-is-newell-brands-nwl-stock-up-17-24-today-52364/"
+    "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html"
    ],
-   "entry": "Dip to $6.75–6.85, or break above $7.17 on volume",
-   "entryMid": 6.8,
-   "stop": 6.62,
-   "t1": 7.11,
-   "t2": 7.29,
-   "exit": "$7.11 (half), $7.29 (rest)"
+   "entry": "Dip to $208.43–212.31, or break above $226.99 on volume",
+   "entryMid": 210.37,
+   "stop": 203.72,
+   "t1": 221.45,
+   "t2": 228.11,
+   "exit": "$221.45 (half), $228.11 (rest)"
   },
   {
-   "t": "USAR",
-   "name": "USA Rare Earth",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 8.14,
-   "refNote": "close 2026-12-02",
-   "week": 21.9,
-   "news": "Shares rose about 12% in the prior session; the catalyst was not confirmed in the sources reviewed.",
-   "risk": "Catalyst unverified; treat as momentum-only until news is identified.",
-   "sources": [
-    "https://businessupturn.com/usa/money/us-markets/midday-movers-argenx-surges-mongodb-tumbles-on-wednesday-2-december/"
-   ],
-   "entry": "Dip to $7.75–8.02, or break above $8.43 on volume",
-   "entryMid": 7.89,
-   "stop": 7.42,
-   "t1": 8.67,
-   "t2": 9.13,
-   "exit": "$8.67 (half), $9.13 (rest)"
-  },
-  {
-   "t": "MAAS",
-   "name": "MAAS",
+   "t": "MSTR",
+   "name": "MSTR",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 12.83,
-   "week": 26.4,
-   "news": "Unexplained move with no verified catalyst; prior unexplained jumps suggest mean reversion risk. No levels given."
+   "ref": 70.96,
+   "week": -11.3,
+   "news": "Fell 15% with bitcoin's sharp selloff on the NSA encryption warning; crypto proxies remain under pressure. No levels given."
   },
   {
    "t": "NVDA",
    "name": "NVDA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 151.72,
-   "week": -2.4,
-   "news": "Slid about 3% last session amid chip-sector weakness and lawmaker scrutiny over China chip sales. No levels given."
+   "ref": 150.57,
+   "week": 0.9,
+   "news": "Under congressional scrutiny over China chip exports and reportedly under SEC investigation for possible accounting issues. No levels given."
   },
   {
-   "t": "F",
-   "name": "F",
+   "t": "RKT",
+   "name": "RKT",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 11.47,
-   "week": -4.0,
-   "news": "Fell about 7% last session; no positive catalyst identified in sources reviewed. No levels given."
+   "ref": 14.9,
+   "week": -2.6,
+   "news": "Fell 4% last session; joining the S&P 500 is already priced in and offers no fresh positive catalyst. No levels given."
   }
  ]
 }
