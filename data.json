@@ -1,193 +1,193 @@
 {
- "asOf": "Updated Mon 07 Dec 2026, 20:48 Dubai · prices from 2026-12-07 close · for the Mon 07 Dec session",
+ "asOf": "Updated Tue 08 Dec 2026, 20:29 Dubai · prices from 2026-12-08 close · for the Tue 08 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-07",
- "sessionDate": "2026-12-07",
+ "barDate": "2026-12-08",
+ "sessionDate": "2026-12-08",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-1.01%",
+   "-0.10%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "-1.65%",
+   "+0.14%",
    "last session"
   ],
   [
    "10-yr yield",
-   "5.00%",
-   "-0.4% day"
+   "4.97%",
+   "-0.6% day"
   ],
   [
    "Oil (WTI)",
-   "$82",
-   "-1.2% day"
+   "$81",
+   "-0.4% day"
   ],
   [
    "Bitcoin",
-   "$47,477",
-   "+2.3% day"
+   "$46,342",
+   "-2.2% day"
   ],
   [
    "VIX",
-   "23.9",
-   "+10.1% day"
+   "23.2",
+   "-0.3% day"
   ]
  ],
  "notes": [
-  "Nasdaq 100 futures traded about 1% lower before the bell while the S&P 500 was slightly down.",
-  "The Nasdaq lost another 2% and is more than 13% below its recent peak.",
-  "Benzinga noted a Trump call for a giant Fed rate cut as a macro headline.",
-  "Tech-led weakness; AI-capex sentiment fragile after last Friday's chip selloff."
+  "Fed two-day meeting; decision due Wednesday, guidance for 2027 in focus",
+  "Nasdaq 100 futures up; chipmakers rebounding after multi-day selloff",
+  "Software and cybersecurity rebound after Monday's tech selloff",
+  "Toll Brothers miss weighs on homebuilders; defensives rotating out"
  ],
  "calendar": [
-  "Analyst action and M&A headlines drive Monday; Samsung-Modexus deal announcement possible this week.",
-  "Tesla 10-Q/controls issues and Nvidia delayed 10-Q filing weigh on megacap tech.",
-  "Fed-cut debate and macro data flow through the week; watch rate-sensitive names.",
-  "Intel securities class-action headlines continue to build."
+  "Wed 09 Dec: Federal Reserve rate decision and policy statement",
+  "Today: Broadcom earnings, Lululemon, Synopsys, AutoZone, GameStop report",
+  "Today: SailPoint and UNFI results already reported pre-market",
+  "Watch Fed guidance on 2027 rates for software multiples"
  ],
  "avoid": [
   {
-   "t": "TSLA",
-   "reason": "Tesla fell after ending SpaceX merger talks; SEC filing says committees could not agree on valuation."
+   "t": "TOL",
+   "reason": "Fiscal Q4 EPS of $4.11 missed the $4.90 estimate; shares fell sharply premarket on the miss."
   },
   {
-   "t": "INTC",
-   "reason": "Securities class actions and a guidance reset keep pressure on shares despite data-center growth."
+   "t": "THO",
+   "reason": "Fell on weaker margin and lower motorized backlog in results, per premarket earnings coverage."
   },
   {
-   "t": "NVDA",
-   "reason": "Delayed 10-Q and disclosed internal financial control material weaknesses weigh on the stock."
+   "t": "OLLI",
+   "reason": "Indicated decline despite higher sales and raised adjusted EPS guidance; sell-the-news reaction risk."
   }
  ],
  "items": [
   {
-   "t": "RBLX",
-   "name": "Roblox Corp",
-   "sector": "Communication/Gaming",
+   "t": "OKTA",
+   "name": "Okta",
+   "sector": "Software/Cybersecurity",
    "group": "core",
-   "ref": 63.37,
-   "refNote": "close 2026-12-07",
-   "week": 11.8,
-   "news": "BofA upgraded Roblox to Buy from Neutral with an $80 target, citing AI coding tools cutting game development costs; Morgan Stanley raised its target to $68.",
-   "risk": "Unconfirmed upgrade momentum; consensus still Hold; slowing user growth.",
+   "ref": 230.37,
+   "refNote": "close 2026-12-08",
+   "week": 11.7,
+   "news": "Shares rose on agentic security product momentum and Okta Integration Network expansion; sector rebound after Monday selloff.",
+   "risk": "Momentum-driven move without fresh company filing; sector reversal risk into Fed.",
    "sources": [
-    "https://www.kucoin.com/news/flash/roblox-stock-surges-12-pre-market-after-bank-of-america-and-morgan-stanley-upgrade"
+    "https://news.jkn.co.kr/editions/english/post/1152538"
    ],
-   "entry": "Dip to $61.50–62.81, or break above $67.25 on volume",
-   "entryMid": 62.15,
-   "stop": 59.91,
-   "t1": 65.9,
-   "t2": 68.14,
-   "exit": "$65.90 (half), $68.14 (rest)"
+   "entry": "Dip to $220.66–227.46, or break above $244.99 on volume",
+   "entryMid": 224.06,
+   "stop": 212.41,
+   "t1": 243.48,
+   "t2": 255.13,
+   "exit": "$243.48 (half), $255.13 (rest)"
   },
   {
-   "t": "MOD",
-   "name": "Modexus Solutions (Modine)",
-   "sector": "Industrials/AI infrastructure",
+   "t": "DDOG",
+   "name": "Datadog",
+   "sector": "Software/Cloud",
    "group": "core",
-   "ref": 194.56,
-   "refNote": "close 2026-12-07",
-   "week": 35.9,
-   "news": "Reports say Samsung is in advanced talks to buy the data-center cooling firm for about $15B cash; no agreement is final.",
-   "risk": "Deal unconfirmed and could collapse; extreme move invites sharp reversal.",
+   "ref": 191.91,
+   "refNote": "close 2026-12-08",
+   "week": 3.8,
+   "news": "Rose over 10% in early trading amid cloud software rebound; no company-specific news, ahead of Fed decision and AI spending debate.",
+   "risk": "No company-specific catalyst; insider selling steady; rate-sensitive.",
    "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/mod-stock-soars-hours-15b-225233448.html"
+    "https://www.ibtimes.com.au/datadog-shares-rise-cloud-software-rebound-1880093"
    ],
-   "entry": "Dip to $187.54–192.46, or break above $207.54 on volume",
-   "entryMid": 190.0,
-   "stop": 181.58,
-   "t1": 204.03,
-   "t2": 212.45,
-   "exit": "$204.03 (half), $212.45 (rest)"
+   "entry": "Dip to $185.72–190.05, or break above $198.80 on volume",
+   "entryMid": 187.89,
+   "stop": 180.46,
+   "t1": 200.26,
+   "t2": 207.69,
+   "exit": "$200.26 (half), $207.69 (rest)"
   },
   {
-   "t": "AKAM",
-   "name": "Akamai Technologies",
-   "sector": "Cybersecurity",
+   "t": "CHTR",
+   "name": "Charter Communications",
+   "sector": "Telecom/Cable",
    "group": "sector",
-   "ref": 107.87,
-   "refNote": "close 2026-12-07",
-   "week": 14.6,
-   "news": "Shares rose on NSA post-quantum encryption advisory lifting cybersecurity names; HSBC upgraded the stock to Buy with a $163 target.",
-   "risk": "Thematic move; broader Nasdaq weakness could cap gains.",
+   "ref": 180.75,
+   "refNote": "close 2026-12-08",
+   "week": 23.1,
+   "news": "Gained about 10% in the session; move tied to the broader rotation and cable sentiment, with no fresh filing found.",
+   "risk": "Catalyst not clearly identified; cable sector pressure from broadband competition.",
    "sources": [
-    "https://www.benzinga.com/markets/tech/26/12/63905922/why-is-akamai-technologies-stock-soaring-monday"
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63954542/yext-sailpoint-comcast-and-other-big-stocks-moving-higher-on-tuesday"
    ],
-   "entry": "Dip to $105.13–107.05, or break above $110.14 on volume",
-   "entryMid": 106.09,
-   "stop": 102.8,
-   "t1": 111.57,
-   "t2": 114.85,
-   "exit": "$111.57 (half), $114.85 (rest)"
+   "entry": "Dip to $176.20–179.38, or break above $181.85 on volume",
+   "entryMid": 177.79,
+   "stop": 172.33,
+   "t1": 186.89,
+   "t2": 192.36,
+   "exit": "$186.89 (half), $192.36 (rest)"
   },
   {
-   "t": "LLY",
-   "name": "Eli Lilly",
-   "sector": "Healthcare",
+   "t": "CMCSA",
+   "name": "Comcast",
+   "sector": "Telecom/Media",
    "group": "sector",
-   "ref": 1420.61,
-   "refNote": "close 2026-12-07",
-   "week": 1.9,
-   "news": "William Blair initiated Eli Lilly with Outperform, saying the company is positioned to keep its lead in chronic weight management.",
-   "risk": "Initiation alone is a modest catalyst; defensive stock may lag in a risk-on tape.",
+   "ref": 26.97,
+   "refNote": "close 2026-12-08",
+   "week": 6.4,
+   "news": "Wolfe Research upgraded the stock from Peer Perform to Outperform, lifting shares about 7% in premarket trading.",
+   "risk": "Single-broker upgrade; gains may fade after the initial move.",
    "sources": [
-    "https://www.cnbc.com/2026/12/07/big-monday-analyst-calls-like-micron-nvidia.html"
+    "https://www.benzinga.com/trading-ideas/movers/26/12/63954542/yext-sailpoint-comcast-and-other-big-stocks-moving-higher-on-tuesday"
    ],
-   "entry": "Dip to $1,401.17–1,414.78, or break above $1,438.34 on volume",
-   "entryMid": 1407.97,
-   "stop": 1384.65,
-   "t1": 1446.85,
-   "t2": 1470.18,
-   "exit": "$1,446.85 (half), $1,470.18 (rest)"
+   "entry": "Dip to $26.56–26.84, or break above $27.18 on volume",
+   "entryMid": 26.7,
+   "stop": 26.22,
+   "t1": 27.51,
+   "t2": 27.99,
+   "exit": "$27.51 (half), $27.99 (rest)"
   },
   {
-   "t": "ATEN",
-   "name": "A10 Networks",
-   "sector": "Technology/Security",
+   "t": "SAIL",
+   "name": "SailPoint",
+   "sector": "Software/Identity Security",
    "group": "sector",
-   "ref": 37.93,
-   "refNote": "close 2026-12-07",
-   "week": 13.7,
-   "news": "B. Riley initiated A10 Networks with a Buy rating, one of the day's listed analyst upgrades.",
-   "risk": "Small-cap; needs volume and price confirmation before entry.",
+   "ref": 26.13,
+   "refNote": "close 2026-12-08",
+   "week": 11.6,
+   "news": "Rose on results day, with guidance of USD 326M to USD 330M cited as the driver of the premarket gain.",
+   "risk": "Results already priced in; guidance details need checking against the consensus.",
    "sources": [
-    "https://dailytradealert.com/2026/12/07/analyst-upgrades-and-downgrades-for-monday-12-7/"
+    "https://kalkine.com/news/earnings/top-5-stocks-moving-on-earnings-in-pre-market-trading-on-tuesday-december-8-2026-designer-brands-inc-nysedbi-732-sailpoint-inc-nasdaqsail-581-thor-industries-inc-nysetho-976-ollies-bargain-outlet-holdings-inc-nasdaqolli-949-toll-brothers-inc-nysetol-805"
    ],
-   "entry": "Dip to $36.92–37.63, or break above $38.13 on volume",
-   "entryMid": 37.27,
-   "stop": 36.06,
-   "t1": 39.29,
-   "t2": 40.51,
-   "exit": "$39.29 (half), $40.51 (rest)"
+   "entry": "Dip to $25.11–25.82, or break above $27.86 on volume",
+   "entryMid": 25.47,
+   "stop": 24.24,
+   "t1": 27.51,
+   "t2": 28.73,
+   "exit": "$27.51 (half), $28.73 (rest)"
   },
   {
-   "t": "TSLA",
-   "name": "TSLA",
+   "t": "TOL",
+   "name": "TOL",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 368.49,
-   "week": -10.9,
-   "news": "Tesla fell after ending SpaceX merger talks; SEC filing says committees could not agree on valuation. No levels given."
+   "ref": 137.93,
+   "week": -6.4,
+   "news": "Fiscal Q4 EPS of $4.11 missed the $4.90 estimate; shares fell sharply premarket on the miss. No levels given."
   },
   {
-   "t": "INTC",
-   "name": "INTC",
+   "t": "THO",
+   "name": "THO",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 55.15,
-   "week": -6.8,
-   "news": "Securities class actions and a guidance reset keep pressure on shares despite data-center growth. No levels given."
+   "ref": 65.88,
+   "week": -11.8,
+   "news": "Fell on weaker margin and lower motorized backlog in results, per premarket earnings coverage. No levels given."
   },
   {
-   "t": "NVDA",
-   "name": "NVDA",
+   "t": "OLLI",
+   "name": "OLLI",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 130.6,
-   "week": -14.4,
-   "news": "Delayed 10-Q and disclosed internal financial control material weaknesses weigh on the stock. No levels given."
+   "ref": 93.44,
+   "week": -1.0,
+   "news": "Indicated decline despite higher sales and raised adjusted EPS guidance; sell-the-news reaction risk. No levels given."
   }
  ]
 }
