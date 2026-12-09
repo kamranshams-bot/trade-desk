@@ -1,17 +1,17 @@
 {
- "asOf": "Updated Tue 08 Dec 2026, 20:29 Dubai · prices from 2026-12-08 close · for the Tue 08 Dec session",
+ "asOf": "Updated Wed 09 Dec 2026, 22:46 Dubai · prices from 2026-12-09 close · for the Wed 09 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-08",
- "sessionDate": "2026-12-08",
+ "barDate": "2026-12-09",
+ "sessionDate": "2026-12-09",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-0.10%",
+   "-0.14%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.14%",
+   "+0.26%",
    "last session"
   ],
   [
@@ -21,173 +21,193 @@
   ],
   [
    "Oil (WTI)",
-   "$81",
-   "-0.4% day"
+   "$82",
+   "-0.2% day"
   ],
   [
    "Bitcoin",
-   "$46,342",
-   "-2.2% day"
+   "$50,733",
+   "+7.3% day"
   ],
   [
    "VIX",
-   "23.2",
-   "-0.3% day"
+   "21.4",
+   "-1.8% day"
   ]
  ],
  "notes": [
-  "Fed two-day meeting; decision due Wednesday, guidance for 2027 in focus",
-  "Nasdaq 100 futures up; chipmakers rebounding after multi-day selloff",
-  "Software and cybersecurity rebound after Monday's tech selloff",
-  "Toll Brothers miss weighs on homebuilders; defensives rotating out"
+  "Fed rate decision due 2pm ET; markets expect a hike, tech weak ahead of it.",
+  "Nasdaq 100 futures down about 1% premarket; VIX elevated near 23.",
+  "10-year Treasury yield near 5%; gold firm, supporting defensive bids.",
+  "Nvidia delayed 10-Q deadline today; material weakness disclosure weighs on the stock."
  ],
  "calendar": [
-  "Wed 09 Dec: Federal Reserve rate decision and policy statement",
-  "Today: Broadcom earnings, Lululemon, Synopsys, AutoZone, GameStop report",
-  "Today: SailPoint and UNFI results already reported pre-market",
-  "Watch Fed guidance on 2027 rates for software multiples"
+  "Fed rate decision 2pm ET today; dot plot signals hike path.",
+  "Broadcom and Adobe earnings after the bell today.",
+  "Costco and RH report postmarket Thursday.",
+  "Upgrades: Citi on PulteGroup and Cooper; JPMorgan on ADP."
  ],
  "avoid": [
   {
-   "t": "TOL",
-   "reason": "Fiscal Q4 EPS of $4.11 missed the $4.90 estimate; shares fell sharply premarket on the miss."
+   "t": "WOOF",
+   "reason": "Q3 sales and earnings missed and full-year sales guidance cut to a decline."
   },
   {
-   "t": "THO",
-   "reason": "Fell on weaker margin and lower motorized backlog in results, per premarket earnings coverage."
+   "t": "ATEN",
+   "reason": "Priced a $100M common-stock offering well below prior close; dilution pressure."
   },
   {
-   "t": "OLLI",
-   "reason": "Indicated decline despite higher sales and raised adjusted EPS guidance; sell-the-news reaction risk."
+   "t": "ORA",
+   "reason": "Upsized $600M common-stock offering priced at a discount; fresh share supply."
   }
  ],
  "items": [
   {
-   "t": "OKTA",
-   "name": "Okta",
-   "sector": "Software/Cybersecurity",
+   "t": "AVAV",
+   "name": "AeroVironment",
+   "sector": "Defense",
    "group": "core",
-   "ref": 230.37,
-   "refNote": "close 2026-12-08",
-   "week": 11.7,
-   "news": "Shares rose on agentic security product momentum and Okta Integration Network expansion; sector rebound after Monday selloff.",
-   "risk": "Momentum-driven move without fresh company filing; sector reversal risk into Fed.",
+   "ref": 137.19,
+   "refNote": "close 2026-12-09",
+   "week": 32.3,
+   "news": "Fiscal Q2 adjusted EPS well above estimates, and management raised full-year revenue and earnings outlook.",
+   "risk": "Large run already; reversal risk if Fed hawkishness hits high-beta names.",
    "sources": [
-    "https://news.jkn.co.kr/editions/english/post/1152538"
+    "https://swingfolio.com/daily/us/2026-12-09/morning"
    ],
-   "entry": "Dip to $220.66–227.46, or break above $244.99 on volume",
-   "entryMid": 224.06,
-   "stop": 212.41,
-   "t1": 243.48,
-   "t2": 255.13,
-   "exit": "$243.48 (half), $255.13 (rest)"
+   "entry": "Dip to $132.77–135.86, or break above $138.10 on volume",
+   "entryMid": 134.31,
+   "stop": 129.01,
+   "t1": 143.16,
+   "t2": 148.47,
+   "exit": "$143.16 (half), $148.47 (rest)"
   },
   {
-   "t": "DDOG",
-   "name": "Datadog",
-   "sector": "Software/Cloud",
+   "t": "MOD",
+   "name": "Modexus Solutions",
+   "sector": "Industrials",
    "group": "core",
-   "ref": 191.91,
-   "refNote": "close 2026-12-08",
-   "week": 3.8,
-   "news": "Rose over 10% in early trading amid cloud software rebound; no company-specific news, ahead of Fed decision and AI spending debate.",
-   "risk": "No company-specific catalyst; insider selling steady; rate-sensitive.",
+   "ref": 252.0,
+   "refNote": "close 2026-12-09",
+   "week": 76.1,
+   "news": "Agreed to an all-cash takeover at a fixed per-share price valuing equity near $14.5B; trades near the deal price.",
+   "risk": "Merger-arb cap limits upside; deal completion risk remains.",
    "sources": [
-    "https://www.ibtimes.com.au/datadog-shares-rise-cloud-software-rebound-1880093"
+    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
    ],
-   "entry": "Dip to $185.72–190.05, or break above $198.80 on volume",
-   "entryMid": 187.89,
-   "stop": 180.46,
-   "t1": 200.26,
-   "t2": 207.69,
-   "exit": "$200.26 (half), $207.69 (rest)"
+   "entry": "Dip to $243.20–249.36, or break above $253.76 on volume",
+   "entryMid": 246.28,
+   "stop": 235.73,
+   "t1": 263.88,
+   "t2": 274.43,
+   "exit": "$263.88 (half), $274.43 (rest)"
   },
   {
-   "t": "CHTR",
-   "name": "Charter Communications",
-   "sector": "Telecom/Cable",
+   "t": "CHWY",
+   "name": "Chewy",
+   "sector": "Consumer",
+   "group": "core",
+   "ref": 26.91,
+   "refNote": "close 2026-12-09",
+   "week": 35.9,
+   "news": "Q3 sales and adjusted EBITDA margin beat guidance; buyback authorization increased by $1.25B.",
+   "risk": "Gap already priced most of the beat; consumer slowdown commentary.",
+   "sources": [
+    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
+   ],
+   "entry": "Dip to $26.30–26.73, or break above $27.25 on volume",
+   "entryMid": 26.52,
+   "stop": 25.79,
+   "t1": 27.73,
+   "t2": 28.45,
+   "exit": "$27.73 (half), $28.45 (rest)"
+  },
+  {
+   "t": "NAVN",
+   "name": "Navianthem",
+   "sector": "Healthcare IT",
    "group": "sector",
-   "ref": 180.75,
-   "refNote": "close 2026-12-08",
-   "week": 23.1,
-   "news": "Gained about 10% in the session; move tied to the broader rotation and cable sentiment, with no fresh filing found.",
-   "risk": "Catalyst not clearly identified; cable sector pressure from broadband competition.",
+   "ref": 33.88,
+   "refNote": "close 2026-12-09",
+   "week": 14.2,
+   "news": "Q4 revenue guidance landed above consensus expectations, prompting a premarket advance.",
+   "risk": "Thin premarket liquidity; guidance-driven gap may not hold.",
    "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/63954542/yext-sailpoint-comcast-and-other-big-stocks-moving-higher-on-tuesday"
+    "https://swingfolio.com/daily/us/2026-12-09/morning"
    ],
-   "entry": "Dip to $176.20–179.38, or break above $181.85 on volume",
-   "entryMid": 177.79,
-   "stop": 172.33,
-   "t1": 186.89,
-   "t2": 192.36,
-   "exit": "$186.89 (half), $192.36 (rest)"
+   "entry": "Dip to $32.99–33.61, or break above $34.93 on volume",
+   "entryMid": 33.3,
+   "stop": 32.23,
+   "t1": 35.08,
+   "t2": 36.15,
+   "exit": "$35.08 (half), $36.15 (rest)"
   },
   {
-   "t": "CMCSA",
-   "name": "Comcast",
-   "sector": "Telecom/Media",
+   "t": "COIN",
+   "name": "Coinbase Global",
+   "sector": "Crypto",
    "group": "sector",
-   "ref": 26.97,
-   "refNote": "close 2026-12-08",
-   "week": 6.4,
-   "news": "Wolfe Research upgraded the stock from Peer Perform to Outperform, lifting shares about 7% in premarket trading.",
-   "risk": "Single-broker upgrade; gains may fade after the initial move.",
+   "ref": 108.08,
+   "refNote": "close 2026-12-09",
+   "week": -0.0,
+   "news": "Shares rose premarket as crypto strength continued; USDC margin eligibility for futures set for December 21.",
+   "risk": "Rate-hike fears and crypto volatility could reverse the move.",
    "sources": [
-    "https://www.benzinga.com/trading-ideas/movers/26/12/63954542/yext-sailpoint-comcast-and-other-big-stocks-moving-higher-on-tuesday"
+    "https://schwabnetwork.com/articles/us-futures-lower-wednesday-before-fomc-rate-decision?CID=SM%3ATwitter%3AOrganic%3A2026-12-09"
    ],
-   "entry": "Dip to $26.56–26.84, or break above $27.18 on volume",
-   "entryMid": 26.7,
-   "stop": 26.22,
-   "t1": 27.51,
-   "t2": 27.99,
-   "exit": "$27.51 (half), $27.99 (rest)"
+   "entry": "Dip to $104.01–106.86, or break above $111.72 on volume",
+   "entryMid": 105.44,
+   "stop": 100.56,
+   "t1": 113.57,
+   "t2": 118.45,
+   "exit": "$113.57 (half), $118.45 (rest)"
   },
   {
-   "t": "SAIL",
-   "name": "SailPoint",
-   "sector": "Software/Identity Security",
+   "t": "CRCL",
+   "name": "Circle Internet Group",
+   "sector": "Crypto",
    "group": "sector",
-   "ref": 26.13,
-   "refNote": "close 2026-12-08",
-   "week": 11.6,
-   "news": "Rose on results day, with guidance of USD 326M to USD 330M cited as the driver of the premarket gain.",
-   "risk": "Results already priced in; guidance details need checking against the consensus.",
+   "ref": 49.09,
+   "refNote": "close 2026-12-09",
+   "week": -2.6,
+   "news": "Rose with crypto; USDC becomes eligible as margin for designated futures contracts on December 21.",
+   "risk": "Dependent on crypto sentiment; hawkish Fed a headwind.",
    "sources": [
-    "https://kalkine.com/news/earnings/top-5-stocks-moving-on-earnings-in-pre-market-trading-on-tuesday-december-8-2026-designer-brands-inc-nysedbi-732-sailpoint-inc-nasdaqsail-581-thor-industries-inc-nysetho-976-ollies-bargain-outlet-holdings-inc-nasdaqolli-949-toll-brothers-inc-nysetol-805"
+    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
    ],
-   "entry": "Dip to $25.11–25.82, or break above $27.86 on volume",
-   "entryMid": 25.47,
-   "stop": 24.24,
-   "t1": 27.51,
-   "t2": 28.73,
-   "exit": "$27.51 (half), $28.73 (rest)"
+   "entry": "Dip to $46.99–48.46, or break above $51.84 on volume",
+   "entryMid": 47.73,
+   "stop": 45.21,
+   "t1": 51.92,
+   "t2": 54.44,
+   "exit": "$51.92 (half), $54.44 (rest)"
   },
   {
-   "t": "TOL",
-   "name": "TOL",
+   "t": "WOOF",
+   "name": "WOOF",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 137.93,
-   "week": -6.4,
-   "news": "Fiscal Q4 EPS of $4.11 missed the $4.90 estimate; shares fell sharply premarket on the miss. No levels given."
+   "ref": 1.83,
+   "week": -22.5,
+   "news": "Q3 sales and earnings missed and full-year sales guidance cut to a decline. No levels given."
   },
   {
-   "t": "THO",
-   "name": "THO",
+   "t": "ATEN",
+   "name": "ATEN",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 65.88,
-   "week": -11.8,
-   "news": "Fell on weaker margin and lower motorized backlog in results, per premarket earnings coverage. No levels given."
+   "ref": 37.26,
+   "week": 8.6,
+   "news": "Priced a $100M common-stock offering well below prior close; dilution pressure. No levels given."
   },
   {
-   "t": "OLLI",
-   "name": "OLLI",
+   "t": "ORA",
+   "name": "ORA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 93.44,
-   "week": -1.0,
-   "news": "Indicated decline despite higher sales and raised adjusted EPS guidance; sell-the-news reaction risk. No levels given."
+   "ref": 81.26,
+   "week": -7.9,
+   "news": "Upsized $600M common-stock offering priced at a discount; fresh share supply. No levels given."
   }
  ]
 }
