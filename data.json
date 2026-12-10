@@ -1,213 +1,193 @@
 {
- "asOf": "Updated Wed 09 Dec 2026, 22:46 Dubai · prices from 2026-12-09 close · for the Wed 09 Dec session",
+ "asOf": "Updated Fri 11 Dec 2026, 00:43 Dubai · prices from 2026-12-10 close · for the Thu 10 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-09",
- "sessionDate": "2026-12-09",
+ "barDate": "2026-12-10",
+ "sessionDate": "2026-12-10",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-0.14%",
+   "-2.63%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.26%",
+   "-2.79%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.97%",
-   "-0.6% day"
+   "4.93%",
+   "-0.2% day"
   ],
   [
    "Oil (WTI)",
    "$82",
-   "-0.2% day"
+   "-0.4% day"
   ],
   [
    "Bitcoin",
-   "$50,733",
-   "+7.3% day"
+   "$47,370",
+   "-6.1% day"
   ],
   [
    "VIX",
-   "21.4",
-   "-1.8% day"
+   "26.1",
+   "+25.9% day"
   ]
  ],
  "notes": [
-  "Fed rate decision due 2pm ET; markets expect a hike, tech weak ahead of it.",
-  "Nasdaq 100 futures down about 1% premarket; VIX elevated near 23.",
-  "10-year Treasury yield near 5%; gold firm, supporting defensive bids.",
-  "Nvidia delayed 10-Q deadline today; material weakness disclosure weighs on the stock."
+  "Futures lower after Fed's second hike this year; Nasdaq 100 futures down about 1.2% premarket.",
+  "November CPI due 8:30am ET; inflation print is the key macro event today.",
+  "Nvidia 10-Q delay and AI-funding worries weighing on chip names; Anthropic-Nscale pause revived concerns.",
+  "Sentiment defensive: Adobe and Birkenstock guidance misses; earnings skew bearish."
  ],
  "calendar": [
-  "Fed rate decision 2pm ET today; dot plot signals hike path.",
-  "Broadcom and Adobe earnings after the bell today.",
-  "Costco and RH report postmarket Thursday.",
-  "Upgrades: Citi on PulteGroup and Cooper; JPMorgan on ADP."
+  "Thu Dec 10: Costco reports after close (consensus about $4.92 EPS).",
+  "Wed Dec 9 already passed: Broadcom reported beat and raised AI outlook.",
+  "Mon Dec 14: Oracle reports; Thu Dec 17: Micron reports after close.",
+  "Nvidia 10-Q extension deadline was Dec 9; watch for filing follow-through."
  ],
  "avoid": [
   {
-   "t": "WOOF",
-   "reason": "Q3 sales and earnings missed and full-year sales guidance cut to a decline."
+   "t": "NVDA",
+   "reason": "Delayed 10-Q disclosed material internal-control weaknesses; shares fell sharply this week, with legal and export-control overhang."
   },
   {
-   "t": "ATEN",
-   "reason": "Priced a $100M common-stock offering well below prior close; dilution pressure."
+   "t": "ADBE",
+   "reason": "Fiscal 2027 sales guidance came in below expectations; shares fell premarket after two sessions of losses."
   },
   {
-   "t": "ORA",
-   "reason": "Upsized $600M common-stock offering priced at a discount; fresh share supply."
+   "t": "BIRK",
+   "reason": "Fiscal 2027 revenue growth forecast sharply below estimates; premarket plunge on weak guidance."
   }
  ],
  "items": [
   {
-   "t": "AVAV",
-   "name": "AeroVironment",
-   "sector": "Defense",
+   "t": "VKTX",
+   "name": "Viking Therapeutics",
+   "sector": "Biotech",
    "group": "core",
-   "ref": 137.19,
-   "refNote": "close 2026-12-09",
-   "week": 32.3,
-   "news": "Fiscal Q2 adjusted EPS well above estimates, and management raised full-year revenue and earnings outlook.",
-   "risk": "Large run already; reversal risk if Fed hawkishness hits high-beta names.",
+   "ref": 40.6,
+   "refNote": "close 2026-12-10",
+   "week": 17.7,
+   "news": "Shares rose on unconfirmed AbbVie buyout chatter, after a 13% gain Dec 9; a Thursday follow-through move was reported. No deal announced by either company.",
+   "risk": "Rumor-driven; fades fast if no confirmation. Short interest is high.",
    "sources": [
-    "https://swingfolio.com/daily/us/2026-12-09/morning"
+    "https://tickeron.com/blogs/why-is-viking-therapeutics-vktx-stock-up-15-42-today-60465/"
    ],
-   "entry": "Dip to $132.77–135.86, or break above $138.10 on volume",
-   "entryMid": 134.31,
-   "stop": 129.01,
-   "t1": 143.16,
-   "t2": 148.47,
-   "exit": "$143.16 (half), $148.47 (rest)"
+   "entry": "Dip to $39.35–40.23, or break above $41.33 on volume",
+   "entryMid": 39.79,
+   "stop": 38.3,
+   "t1": 42.28,
+   "t2": 43.78,
+   "exit": "$42.28 (half), $43.78 (rest)"
   },
   {
-   "t": "MOD",
-   "name": "Modexus Solutions",
+   "t": "AVGO",
+   "name": "Broadcom",
+   "sector": "Semiconductors",
+   "group": "core",
+   "ref": 327.21,
+   "refNote": "close 2026-12-10",
+   "week": -4.9,
+   "news": "Fiscal Q4 beat on EPS and revenue, with strong guidance and a raised FY AI revenue outlook. Shares were modestly higher premarket.",
+   "risk": "Premarket gain was small; broad chip weakness could cap it.",
+   "sources": [
+    "https://news.apps.myallies.com/story/207678/premarket-market-movers-broadcom-beats-earnings-adobe-slumps-on-weak-guidance"
+   ],
+   "entry": "Dip to $317.53–324.31, or break above $345.70 on volume",
+   "entryMid": 320.92,
+   "stop": 309.31,
+   "t1": 340.27,
+   "t2": 351.89,
+   "exit": "$340.27 (half), $351.89 (rest)"
+  },
+  {
+   "t": "PWR",
+   "name": "Quanta Services",
    "sector": "Industrials",
-   "group": "core",
-   "ref": 252.0,
-   "refNote": "close 2026-12-09",
-   "week": 76.1,
-   "news": "Agreed to an all-cash takeover at a fixed per-share price valuing equity near $14.5B; trades near the deal price.",
-   "risk": "Merger-arb cap limits upside; deal completion risk remains.",
-   "sources": [
-    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
-   ],
-   "entry": "Dip to $243.20–249.36, or break above $253.76 on volume",
-   "entryMid": 246.28,
-   "stop": 235.73,
-   "t1": 263.88,
-   "t2": 274.43,
-   "exit": "$263.88 (half), $274.43 (rest)"
-  },
-  {
-   "t": "CHWY",
-   "name": "Chewy",
-   "sector": "Consumer",
-   "group": "core",
-   "ref": 26.91,
-   "refNote": "close 2026-12-09",
-   "week": 35.9,
-   "news": "Q3 sales and adjusted EBITDA margin beat guidance; buyback authorization increased by $1.25B.",
-   "risk": "Gap already priced most of the beat; consumer slowdown commentary.",
-   "sources": [
-    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
-   ],
-   "entry": "Dip to $26.30–26.73, or break above $27.25 on volume",
-   "entryMid": 26.52,
-   "stop": 25.79,
-   "t1": 27.73,
-   "t2": 28.45,
-   "exit": "$27.73 (half), $28.45 (rest)"
-  },
-  {
-   "t": "NAVN",
-   "name": "Navianthem",
-   "sector": "Healthcare IT",
    "group": "sector",
-   "ref": 33.88,
-   "refNote": "close 2026-12-09",
-   "week": 14.2,
-   "news": "Q4 revenue guidance landed above consensus expectations, prompting a premarket advance.",
-   "risk": "Thin premarket liquidity; guidance-driven gap may not hold.",
+   "ref": 603.17,
+   "refNote": "close 2026-12-10",
+   "week": -11.3,
+   "news": "Shares rose about 9% premarket as investors focused on its expanding power-infrastructure business. No new earnings release; prior outlook was for 2026 revenue of $41.3B to $41.6B.",
+   "risk": "Move is sentiment-driven with no fresh company catalyst.",
    "sources": [
-    "https://swingfolio.com/daily/us/2026-12-09/morning"
+    "https://www.stockstobuynow.ai/news/why-quanta-services-inc-pwr-stock-is-up-premarket-2026-12-10/"
    ],
-   "entry": "Dip to $32.99–33.61, or break above $34.93 on volume",
-   "entryMid": 33.3,
-   "stop": 32.23,
-   "t1": 35.08,
-   "t2": 36.15,
-   "exit": "$35.08 (half), $36.15 (rest)"
+   "entry": "Dip to $585.10–597.75, or break above $674.91 on volume",
+   "entryMid": 591.43,
+   "stop": 569.74,
+   "t1": 627.56,
+   "t2": 649.24,
+   "exit": "$627.56 (half), $649.24 (rest)"
   },
   {
-   "t": "COIN",
-   "name": "Coinbase Global",
-   "sector": "Crypto",
+   "t": "MU",
+   "name": "Micron Technology",
+   "sector": "Semiconductors",
    "group": "sector",
-   "ref": 108.08,
-   "refNote": "close 2026-12-09",
-   "week": -0.0,
-   "news": "Shares rose premarket as crypto strength continued; USDC margin eligibility for futures set for December 21.",
-   "risk": "Rate-hike fears and crypto volatility could reverse the move.",
+   "ref": 723.02,
+   "refNote": "close 2026-12-10",
+   "week": -5.0,
+   "news": "Rallying into its fiscal Q1 report, with options implying a sizeable move. Earnings are scheduled after the close on Dec 17, not today.",
+   "risk": "Pre-earnings positioning; no catalyst until Dec 17.",
    "sources": [
-    "https://schwabnetwork.com/articles/us-futures-lower-wednesday-before-fomc-rate-decision?CID=SM%3ATwitter%3AOrganic%3A2026-12-09"
+    "https://www.everhint.com/stock-market-news-december-10-2026-morning-update-last-10-hours-pacific-time/"
    ],
-   "entry": "Dip to $104.01–106.86, or break above $111.72 on volume",
-   "entryMid": 105.44,
-   "stop": 100.56,
-   "t1": 113.57,
-   "t2": 118.45,
-   "exit": "$113.57 (half), $118.45 (rest)"
+   "entry": "Dip to $688.87–712.77, or break above $776.73 on volume",
+   "entryMid": 700.82,
+   "stop": 659.84,
+   "t1": 769.12,
+   "t2": 810.11,
+   "exit": "$769.12 (half), $810.11 (rest)"
   },
   {
-   "t": "CRCL",
-   "name": "Circle Internet Group",
-   "sector": "Crypto",
+   "t": "SNOW",
+   "name": "Snowflake",
+   "sector": "Software / Cloud",
    "group": "sector",
-   "ref": 49.09,
-   "refNote": "close 2026-12-09",
-   "week": -2.6,
-   "news": "Rose with crypto; USDC becomes eligible as margin for designated futures contracts on December 21.",
-   "risk": "Dependent on crypto sentiment; hawkish Fed a headwind.",
+   "ref": 281.67,
+   "refNote": "close 2026-12-10",
+   "week": -0.7,
+   "news": "Shares rose about 5.5% on a cluster of bullish analyst actions, standing out in a weak tech tape.",
+   "risk": "Upgrades alone may not sustain a move in a down market.",
    "sources": [
-    "https://pro.thestreet.com/dougs-daily-diary/2026-12-09#premarket-percent-movers-1796825400"
+    "https://www.everhint.com/stock-market-news-december-10-2026-morning-update-last-10-hours-pacific-time/"
    ],
-   "entry": "Dip to $46.99–48.46, or break above $51.84 on volume",
-   "entryMid": 47.73,
-   "stop": 45.21,
-   "t1": 51.92,
-   "t2": 54.44,
-   "exit": "$51.92 (half), $54.44 (rest)"
+   "entry": "Dip to $272.37–278.88, or break above $310.24 on volume",
+   "entryMid": 275.62,
+   "stop": 264.46,
+   "t1": 294.23,
+   "t2": 305.39,
+   "exit": "$294.23 (half), $305.39 (rest)"
   },
   {
-   "t": "WOOF",
-   "name": "WOOF",
+   "t": "NVDA",
+   "name": "NVDA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 1.83,
-   "week": -22.5,
-   "news": "Q3 sales and earnings missed and full-year sales guidance cut to a decline. No levels given."
+   "ref": 126.64,
+   "week": -15.9,
+   "news": "Delayed 10-Q disclosed material internal-control weaknesses; shares fell sharply this week, with legal and export-control overhang. No levels given."
   },
   {
-   "t": "ATEN",
-   "name": "ATEN",
+   "t": "ADBE",
+   "name": "ADBE",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 37.26,
-   "week": 8.6,
-   "news": "Priced a $100M common-stock offering well below prior close; dilution pressure. No levels given."
+   "ref": 202.16,
+   "week": -7.2,
+   "news": "Fiscal 2027 sales guidance came in below expectations; shares fell premarket after two sessions of losses. No levels given."
   },
   {
-   "t": "ORA",
-   "name": "ORA",
+   "t": "BIRK",
+   "name": "BIRK",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 81.26,
-   "week": -7.9,
-   "news": "Upsized $600M common-stock offering priced at a discount; fresh share supply. No levels given."
+   "ref": 24.92,
+   "week": -27.0,
+   "news": "Fiscal 2027 revenue growth forecast sharply below estimates; premarket plunge on weak guidance. No levels given."
   }
  ]
 }
