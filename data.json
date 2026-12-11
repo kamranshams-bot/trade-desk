@@ -1,193 +1,192 @@
 {
- "asOf": "Updated Fri 11 Dec 2026, 00:43 Dubai · prices from 2026-12-10 close · for the Thu 10 Dec session",
+ "asOf": "Updated Sat 12 Dec 2026, 01:50 Dubai · prices from 2026-12-11 close · for the Mon 14 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-10",
- "sessionDate": "2026-12-10",
+ "barDate": "2026-12-11",
+ "sessionDate": "2026-12-14",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-2.63%",
+   "+0.25%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "-2.79%",
+   "+1.26%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.93%",
-   "-0.2% day"
+   "4.88%",
+   "-0.9% day"
   ],
   [
    "Oil (WTI)",
-   "$82",
-   "-0.4% day"
-  ],
-  [
-   "Bitcoin",
-   "$47,370",
+   "$77",
    "-6.1% day"
   ],
   [
+   "Bitcoin",
+   "$46,733",
+   "-0.3% day"
+  ],
+  [
    "VIX",
-   "26.1",
-   "+25.9% day"
+   "23.2",
+   "-11.4% day"
   ]
  ],
  "notes": [
-  "Futures lower after Fed's second hike this year; Nasdaq 100 futures down about 1.2% premarket.",
-  "November CPI due 8:30am ET; inflation print is the key macro event today.",
-  "Nvidia 10-Q delay and AI-funding worries weighing on chip names; Anthropic-Nscale pause revived concerns.",
-  "Sentiment defensive: Adobe and Birkenstock guidance misses; earnings skew bearish."
+  "Fed hiked 25bp to 4.00–4.25% Dec 9; more hikes projected for 2027, hawkish tone.",
+  "Oil slid Dec 11 on Middle East de-escalation hopes, powering the airline rally.",
+  "Nvidia under pressure: CEO scrutiny, export-fine risk, down about 16% this week.",
+  "Broad tech/AI selloff Thursday; sentiment fragile into the Dec 17 Lutnick hearing."
  ],
  "calendar": [
-  "Thu Dec 10: Costco reports after close (consensus about $4.92 EPS).",
-  "Wed Dec 9 already passed: Broadcom reported beat and raised AI outlook.",
-  "Mon Dec 14: Oracle reports; Thu Dec 17: Micron reports after close.",
-  "Nvidia 10-Q extension deadline was Dec 9; watch for filing follow-through."
+  "Dec 17: Commerce Secretary Lutnick sworn Senate Banking interview, a checkpoint for Nvidia CEO risk.",
+  "Early week: Dec 14 session follows Friday's airline-led oil rally; watch crude moves.",
+  "Fed hike cadence: markets price high odds of a January 2027 hike."
  ],
  "avoid": [
   {
    "t": "NVDA",
-   "reason": "Delayed 10-Q disclosed material internal-control weaknesses; shares fell sharply this week, with legal and export-control overhang."
+   "reason": "Down about 16% this week on CEO scrutiny, export-fine warnings and a delayed 10-Q; no clear upside catalyst."
   },
   {
-   "t": "ADBE",
-   "reason": "Fiscal 2027 sales guidance came in below expectations; shares fell premarket after two sessions of losses."
+   "t": "IREN",
+   "reason": "Down over 80% from its high; Nscale paused a West Virginia data center on cash strain."
   },
   {
-   "t": "BIRK",
-   "reason": "Fiscal 2027 revenue growth forecast sharply below estimates; premarket plunge on weak guidance."
+   "t": "INTC",
+   "reason": "Trading below all key moving averages after a Citi target cut to $90; technical damage deepening."
   }
  ],
  "items": [
   {
-   "t": "VKTX",
-   "name": "Viking Therapeutics",
-   "sector": "Biotech",
+   "t": "UAL",
+   "name": "United Airlines",
+   "sector": "Airlines",
    "group": "core",
-   "ref": 40.6,
-   "refNote": "close 2026-12-10",
-   "week": 17.7,
-   "news": "Shares rose on unconfirmed AbbVie buyout chatter, after a 13% gain Dec 9; a Thursday follow-through move was reported. No deal announced by either company.",
-   "risk": "Rumor-driven; fades fast if no confirmation. Short interest is high.",
+   "ref": 113.19,
+   "refNote": "close 2026-12-11",
+   "week": 5.8,
+   "news": "Airlines rallied Dec 11 as Brent and WTI fell over 5% on easing Middle East tensions. Citi started a positive 30-day Catalyst Watch with a Buy rating.",
+   "risk": "Oil reversal on renewed Hormuz shipping worries would erase the fuel-cost tailwind.",
    "sources": [
-    "https://tickeron.com/blogs/why-is-viking-therapeutics-vktx-stock-up-15-42-today-60465/"
+    "https://unusualwhales.com/news/united-airlines-stock-jumps-oil-prices-slide-2026-12-11"
    ],
-   "entry": "Dip to $39.35–40.23, or break above $41.33 on volume",
-   "entryMid": 39.79,
-   "stop": 38.3,
-   "t1": 42.28,
-   "t2": 43.78,
-   "exit": "$42.28 (half), $43.78 (rest)"
+   "entry": "Dip to $110.69–112.44, or break above $113.78 on volume",
+   "entryMid": 111.57,
+   "stop": 108.57,
+   "t1": 116.56,
+   "t2": 119.56,
+   "exit": "$116.56 (half), $119.56 (rest)"
   },
   {
-   "t": "AVGO",
-   "name": "Broadcom",
-   "sector": "Semiconductors",
+   "t": "ALK",
+   "name": "Alaska Air Group",
+   "sector": "Airlines",
    "group": "core",
-   "ref": 327.21,
-   "refNote": "close 2026-12-10",
-   "week": -4.9,
-   "news": "Fiscal Q4 beat on EPS and revenue, with strong guidance and a raised FY AI revenue outlook. Shares were modestly higher premarket.",
-   "risk": "Premarket gain was small; broad chip weakness could cap it.",
+   "ref": 39.09,
+   "refNote": "close 2026-12-11",
+   "week": 6.1,
+   "news": "Alaska rose on the oil slide as the sector rallied, though it had cut its 2026 profit outlook in October.",
+   "risk": "Lowered 2026 profit outlook and executive departures weigh on the name.",
    "sources": [
-    "https://news.apps.myallies.com/story/207678/premarket-market-movers-broadcom-beats-earnings-adobe-slumps-on-weak-guidance"
+    "https://kalkine.ca/news/travel/five-airline-shares-trading-higher-as-crude-slumps-jetblue-nasdaqjblu-up-781-alaska-air-nysealk-up-713-southwest-nyseluv-up-525-american-airlines-nasdaqaal-up-470-frontier-nasdaqulcc-up-1006-all-on-december-11-2026"
    ],
-   "entry": "Dip to $317.53–324.31, or break above $345.70 on volume",
-   "entryMid": 320.92,
-   "stop": 309.31,
-   "t1": 340.27,
-   "t2": 351.89,
-   "exit": "$340.27 (half), $351.89 (rest)"
+   "entry": "Dip to $38.09–38.79, or break above $40.17 on volume",
+   "entryMid": 38.44,
+   "stop": 37.25,
+   "t1": 40.43,
+   "t2": 41.63,
+   "exit": "$40.43 (half), $41.63 (rest)"
   },
   {
-   "t": "PWR",
-   "name": "Quanta Services",
-   "sector": "Industrials",
+   "t": "SHOP",
+   "name": "Shopify",
+   "sector": "Software / E-commerce",
    "group": "sector",
-   "ref": 603.17,
-   "refNote": "close 2026-12-10",
-   "week": -11.3,
-   "news": "Shares rose about 9% premarket as investors focused on its expanding power-infrastructure business. No new earnings release; prior outlook was for 2026 revenue of $41.3B to $41.6B.",
-   "risk": "Move is sentiment-driven with no fresh company catalyst.",
+   "ref": 161.28,
+   "refNote": "close 2026-12-11",
+   "week": 13.8,
+   "news": "Shopify rose after Morningstar upgraded its moat to wide, offsetting a sales-tax service concern. Results beat, with revenue up 31.6% year over year.",
+   "risk": "Volume ran well below average, so the move may be a rebound, not a breakout.",
    "sources": [
-    "https://www.stockstobuynow.ai/news/why-quanta-services-inc-pwr-stock-is-up-premarket-2026-12-10/"
+    "https://tickerspark.ai/market/shopify-inc-shop-rises-6-8-on-wide-moat-upgrade-1797004892923"
    ],
-   "entry": "Dip to $585.10–597.75, or break above $674.91 on volume",
-   "entryMid": 591.43,
-   "stop": 569.74,
-   "t1": 627.56,
-   "t2": 649.24,
-   "exit": "$627.56 (half), $649.24 (rest)"
+   "entry": "Dip to $156.76–159.92, or break above $162.47 on volume",
+   "entryMid": 158.34,
+   "stop": 152.92,
+   "t1": 167.38,
+   "t2": 172.8,
+   "exit": "$167.38 (half), $172.80 (rest)"
   },
   {
-   "t": "MU",
-   "name": "Micron Technology",
-   "sector": "Semiconductors",
-   "group": "sector",
-   "ref": 723.02,
-   "refNote": "close 2026-12-10",
-   "week": -5.0,
-   "news": "Rallying into its fiscal Q1 report, with options implying a sizeable move. Earnings are scheduled after the close on Dec 17, not today.",
-   "risk": "Pre-earnings positioning; no catalyst until Dec 17.",
+   "t": "ULCC",
+   "name": "Frontier Group Holdings",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 9.17,
+   "refNote": "close 2026-12-11",
+   "week": 7.4,
+   "news": "Frontier rose about 14% with no Frontier-specific news, tracking the oil-driven sector rally. Morgan Stanley raised its target earlier.",
+   "risk": "No company catalyst; move is about four times its typical daily range, so mean reversion is likely.",
    "sources": [
-    "https://www.everhint.com/stock-market-news-december-10-2026-morning-update-last-10-hours-pacific-time/"
+    "https://www.gurufocus.com/news/9252793/why-is-frontier-ulcc-stock-up-today-airlines-rally-as-oil-plunges"
    ],
-   "entry": "Dip to $688.87–712.77, or break above $776.73 on volume",
-   "entryMid": 700.82,
-   "stop": 659.84,
-   "t1": 769.12,
-   "t2": 810.11,
-   "exit": "$769.12 (half), $810.11 (rest)"
+   "entry": "Dip to $8.86–9.08, or break above $9.60 on volume",
+   "entryMid": 8.97,
+   "stop": 8.59,
+   "t1": 9.59,
+   "t2": 9.97,
+   "exit": "$9.59 (half), $9.97 (rest)"
   },
   {
-   "t": "SNOW",
-   "name": "Snowflake",
-   "sector": "Software / Cloud",
-   "group": "sector",
-   "ref": 281.67,
-   "refNote": "close 2026-12-10",
-   "week": -0.7,
-   "news": "Shares rose about 5.5% on a cluster of bullish analyst actions, standing out in a weak tech tape.",
-   "risk": "Upgrades alone may not sustain a move in a down market.",
+   "t": "JBLU",
+   "name": "JetBlue Airways",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 3.67,
+   "refNote": "close 2026-12-11",
+   "week": -6.1,
+   "news": "JetBlue rose about 8% as oil fell; it was upgraded to Outperform by BMO in an earlier session.",
+   "risk": "Heavy debt load and fuel sensitivity; not on today's gainer list, so liquidity unverified.",
    "sources": [
-    "https://www.everhint.com/stock-market-news-december-10-2026-morning-update-last-10-hours-pacific-time/"
+    "https://kalkine.ca/news/travel/five-airline-shares-trading-higher-as-crude-slumps-jetblue-nasdaqjblu-up-781-alaska-air-nysealk-up-713-southwest-nyseluv-up-525-american-airlines-nasdaqaal-up-470-frontier-nasdaqulcc-up-1006-all-on-december-11-2026"
    ],
-   "entry": "Dip to $272.37–278.88, or break above $310.24 on volume",
-   "entryMid": 275.62,
-   "stop": 264.46,
-   "t1": 294.23,
-   "t2": 305.39,
-   "exit": "$294.23 (half), $305.39 (rest)"
+   "entry": "Dip to $3.53–3.63, or break above $3.88 on volume",
+   "entryMid": 3.58,
+   "stop": 3.42,
+   "t1": 3.85,
+   "t2": 4.02,
+   "exit": "$3.85 (half), $4.02 (rest)"
   },
   {
    "t": "NVDA",
    "name": "NVDA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 126.64,
-   "week": -15.9,
-   "news": "Delayed 10-Q disclosed material internal-control weaknesses; shares fell sharply this week, with legal and export-control overhang. No levels given."
+   "ref": 127.53,
+   "week": -8.1,
+   "news": "Down about 16% this week on CEO scrutiny, export-fine warnings and a delayed 10-Q; no clear upside catalyst. No levels given."
   },
   {
-   "t": "ADBE",
-   "name": "ADBE",
+   "t": "IREN",
+   "name": "IREN",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 202.16,
-   "week": -7.2,
-   "news": "Fiscal 2027 sales guidance came in below expectations; shares fell premarket after two sessions of losses. No levels given."
+   "ref": 12.06,
+   "week": -16.7,
+   "news": "Down over 80% from its high; Nscale paused a West Virginia data center on cash strain. No levels given."
   },
   {
-   "t": "BIRK",
-   "name": "BIRK",
+   "t": "INTC",
+   "name": "INTC",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 24.92,
-   "week": -27.0,
-   "news": "Fiscal 2027 revenue growth forecast sharply below estimates; premarket plunge on weak guidance. No levels given."
+   "ref": 54.65,
+   "week": -6.6,
+   "news": "Trading below all key moving averages after a Citi target cut to $90; technical damage deepening. No levels given."
   }
  ]
 }
