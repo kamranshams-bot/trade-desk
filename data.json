@@ -1,192 +1,180 @@
 {
- "asOf": "Updated Sat 12 Dec 2026, 01:50 Dubai · prices from 2026-12-11 close · for the Mon 14 Dec session",
+ "asOf": "Updated Tue 15 Dec 2026, 02:13 Dubai · prices from 2026-12-14 close · for the Tue 15 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-11",
- "sessionDate": "2026-12-14",
+ "barDate": "2026-12-14",
+ "sessionDate": "2026-12-15",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.25%",
+   "-1.11%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+1.26%",
+   "-1.37%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.88%",
-   "-0.9% day"
+   "4.86%",
+   "-0.5% day"
   ],
   [
    "Oil (WTI)",
    "$77",
-   "-6.1% day"
+   "+0.1% day"
   ],
   [
    "Bitcoin",
-   "$46,733",
-   "-0.3% day"
+   "$46,278",
+   "-2.7% day"
   ],
   [
    "VIX",
-   "23.2",
-   "-11.4% day"
+   "24.6",
+   "+5.8% day"
   ]
  ],
  "notes": [
-  "Fed hiked 25bp to 4.00–4.25% Dec 9; more hikes projected for 2027, hawkish tone.",
-  "Oil slid Dec 11 on Middle East de-escalation hopes, powering the airline rally.",
-  "Nvidia under pressure: CEO scrutiny, export-fine risk, down about 16% this week.",
-  "Broad tech/AI selloff Thursday; sentiment fragile into the Dec 17 Lutnick hearing."
+  "S&P 500 closed down about 1.15% Monday; Nasdaq fell about 1.2%, chips and banks weak.",
+  "Monday's small-cap and biotech strength was a risk-on rotation; PPI due Tuesday morning.",
+  "Oracle reported after Monday's close; its revenue beat lifts AI-infrastructure sentiment today.",
+  "Micron earnings Thursday; Fed/central bank decisions this week add rate-volatility risk."
  ],
  "calendar": [
-  "Dec 17: Commerce Secretary Lutnick sworn Senate Banking interview, a checkpoint for Nvidia CEO risk.",
-  "Early week: Dec 14 session follows Friday's airline-led oil rally; watch crude moves.",
-  "Fed hike cadence: markets price high odds of a January 2027 hike."
+  "Tue 15 Dec: US PPI (November) release, pre-market.",
+  "Tue 15 Dec after close: HEICO (HEI) and Nordson (NDSN) earnings.",
+  "Wed 16 Dec: Lennar earnings after close; retail sales data Wednesday.",
+  "Thu 17 Dec: Micron earnings; Nike after close; CarMax and General Mills pre-market."
  ],
  "avoid": [
   {
+   "t": "BMY",
+   "reason": "Fell about 8% after disappointing stroke-prevention trial results with J&J partner."
+  },
+  {
    "t": "NVDA",
-   "reason": "Down about 16% this week on CEO scrutiny, export-fine warnings and a delayed 10-Q; no clear upside catalyst."
-  },
-  {
-   "t": "IREN",
-   "reason": "Down over 80% from its high; Nscale paused a West Virginia data center on cash strain."
-  },
-  {
-   "t": "INTC",
-   "reason": "Trading below all key moving averages after a Citi target cut to $90; technical damage deepening."
+   "reason": "Fell about 3% Monday as chipmakers slid; semiconductor weakness persists into the open."
   }
  ],
  "items": [
   {
-   "t": "UAL",
-   "name": "United Airlines",
-   "sector": "Airlines",
+   "t": "ORKA",
+   "name": "Oruka Therapeutics",
+   "sector": "Healthcare",
    "group": "core",
-   "ref": 113.19,
-   "refNote": "close 2026-12-11",
-   "week": 5.8,
-   "news": "Airlines rallied Dec 11 as Brent and WTI fell over 5% on easing Middle East tensions. Citi started a positive 30-day Catalyst Watch with a Buy rating.",
-   "risk": "Oil reversal on renewed Hormuz shipping worries would erase the fuel-cost tailwind.",
+   "ref": 109.37,
+   "refNote": "close 2026-12-14",
+   "week": 9.8,
+   "news": "Shares jumped on 52-week Phase 2a psoriasis data for ORKA-001, showing durable clearance with once-yearly dosing; Phase 3 start moved to Q1 2027.",
+   "risk": "Gap-up after a ~16% close; fades common after data-driven spikes.",
    "sources": [
-    "https://unusualwhales.com/news/united-airlines-stock-jumps-oil-prices-slide-2026-12-11"
+    "https://www.investing.com/news/stock-market-news/oruka-therapeutics-shares-jump-16-on-breakthrough-oneyear-psoriasis-data-5085192"
    ],
-   "entry": "Dip to $110.69–112.44, or break above $113.78 on volume",
-   "entryMid": 111.57,
-   "stop": 108.57,
-   "t1": 116.56,
-   "t2": 119.56,
-   "exit": "$116.56 (half), $119.56 (rest)"
+   "entry": "Dip to $105.97–108.35, or break above $118.64 on volume",
+   "entryMid": 107.16,
+   "stop": 103.08,
+   "t1": 113.96,
+   "t2": 118.05,
+   "exit": "$113.96 (half), $118.05 (rest)"
   },
   {
-   "t": "ALK",
-   "name": "Alaska Air Group",
-   "sector": "Airlines",
-   "group": "core",
-   "ref": 39.09,
-   "refNote": "close 2026-12-11",
-   "week": 6.1,
-   "news": "Alaska rose on the oil slide as the sector rallied, though it had cut its 2026 profit outlook in October.",
-   "risk": "Lowered 2026 profit outlook and executive departures weigh on the name.",
+   "t": "SKYD",
+   "name": "Skydance Corporation",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 7.74,
+   "refNote": "close 2026-12-14",
+   "week": 20.2,
+   "news": "Director Gerry Cardinale reportedly bought about $11 million of stock, a notable insider buy behind the Monday rally.",
+   "risk": "Insider-buy catalyst is modest; low float and thin news flow.",
    "sources": [
-    "https://kalkine.ca/news/travel/five-airline-shares-trading-higher-as-crude-slumps-jetblue-nasdaqjblu-up-781-alaska-air-nysealk-up-713-southwest-nyseluv-up-525-american-airlines-nasdaqaal-up-470-frontier-nasdaqulcc-up-1006-all-on-december-11-2026"
+    "https://swingfolio.com/daily/us/2026-12-14/afternoon"
    ],
-   "entry": "Dip to $38.09–38.79, or break above $40.17 on volume",
-   "entryMid": 38.44,
-   "stop": 37.25,
-   "t1": 40.43,
-   "t2": 41.63,
-   "exit": "$40.43 (half), $41.63 (rest)"
+   "entry": "Dip to $7.57–7.69, or break above $7.93 on volume",
+   "entryMid": 7.63,
+   "stop": 7.43,
+   "t1": 7.97,
+   "t2": 8.17,
+   "exit": "$7.97 (half), $8.17 (rest)"
   },
   {
-   "t": "SHOP",
-   "name": "Shopify",
-   "sector": "Software / E-commerce",
+   "t": "LEGN",
+   "name": "Legend Biotech",
+   "sector": "Healthcare",
    "group": "sector",
-   "ref": 161.28,
-   "refNote": "close 2026-12-11",
-   "week": 13.8,
-   "news": "Shopify rose after Morningstar upgraded its moat to wide, offsetting a sales-tax service concern. Results beat, with revenue up 31.6% year over year.",
-   "risk": "Volume ran well below average, so the move may be a rebound, not a breakout.",
+   "ref": 16.05,
+   "refNote": "close 2026-12-14",
+   "week": -10.9,
+   "news": "Expanded early LB2501 lymphoma data showed complete responses in all nine patients at the second dose level; ASH presentation.",
+   "risk": "Early small-cohort data; sector and clinical-data sensitivity.",
    "sources": [
-    "https://tickerspark.ai/market/shopify-inc-shop-rises-6-8-on-wide-moat-upgrade-1797004892923"
+    "https://pro.thestreet.com/markets/stocks/premarket"
    ],
-   "entry": "Dip to $156.76–159.92, or break above $162.47 on volume",
-   "entryMid": 158.34,
-   "stop": 152.92,
-   "t1": 167.38,
-   "t2": 172.8,
-   "exit": "$167.38 (half), $172.80 (rest)"
+   "entry": "Dip to $15.39–15.85, or break above $18.20 on volume",
+   "entryMid": 15.62,
+   "stop": 14.83,
+   "t1": 16.94,
+   "t2": 17.73,
+   "exit": "$16.94 (half), $17.73 (rest)"
   },
   {
-   "t": "ULCC",
-   "name": "Frontier Group Holdings",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 9.17,
-   "refNote": "close 2026-12-11",
-   "week": 7.4,
-   "news": "Frontier rose about 14% with no Frontier-specific news, tracking the oil-driven sector rally. Morgan Stanley raised its target earlier.",
-   "risk": "No company catalyst; move is about four times its typical daily range, so mean reversion is likely.",
+   "t": "ORCL",
+   "name": "Oracle",
+   "sector": "Technology",
+   "group": "sector",
+   "ref": 98.6,
+   "refNote": "close 2026-12-14",
+   "week": 4.0,
+   "news": "Reported a revenue beat after Monday's close and signed about $42 billion of new cloud infrastructure contracts with Google, Meta and others.",
+   "risk": "Remaining performance obligations fell 4% sequentially; capex and funding concerns persist.",
    "sources": [
-    "https://www.gurufocus.com/news/9252793/why-is-frontier-ulcc-stock-up-today-airlines-rally-as-oil-plunges"
+    "https://swingfolio.com/daily/us/2026-12-14/afternoon"
    ],
-   "entry": "Dip to $8.86–9.08, or break above $9.60 on volume",
-   "entryMid": 8.97,
-   "stop": 8.59,
-   "t1": 9.59,
-   "t2": 9.97,
-   "exit": "$9.59 (half), $9.97 (rest)"
+   "entry": "Dip to $95.72–97.74, or break above $103.85 on volume",
+   "entryMid": 96.73,
+   "stop": 93.27,
+   "t1": 102.49,
+   "t2": 105.94,
+   "exit": "$102.49 (half), $105.94 (rest)"
   },
   {
-   "t": "JBLU",
-   "name": "JetBlue Airways",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 3.67,
-   "refNote": "close 2026-12-11",
-   "week": -6.1,
-   "news": "JetBlue rose about 8% as oil fell; it was upgraded to Outperform by BMO in an earlier session.",
-   "risk": "Heavy debt load and fuel sensitivity; not on today's gainer list, so liquidity unverified.",
+   "t": "MRVL",
+   "name": "Marvell Technology",
+   "sector": "Semiconductors",
+   "group": "sector",
+   "ref": 147.51,
+   "refNote": "close 2026-12-14",
+   "week": 0.5,
+   "news": "BofA upgraded to Buy from Neutral, reversing a November downgrade; analyst consensus now strongly positive.",
+   "risk": "Pending $115B all-stock Lumentum deal raises dilution and execution concerns.",
    "sources": [
-    "https://kalkine.ca/news/travel/five-airline-shares-trading-higher-as-crude-slumps-jetblue-nasdaqjblu-up-781-alaska-air-nysealk-up-713-southwest-nyseluv-up-525-american-airlines-nasdaqaal-up-470-frontier-nasdaqulcc-up-1006-all-on-december-11-2026"
+    "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
    ],
-   "entry": "Dip to $3.53–3.63, or break above $3.88 on volume",
-   "entryMid": 3.58,
-   "stop": 3.42,
-   "t1": 3.85,
-   "t2": 4.02,
-   "exit": "$3.85 (half), $4.02 (rest)"
+   "entry": "Dip to $141.95–145.84, or break above $160.00 on volume",
+   "entryMid": 143.9,
+   "stop": 137.23,
+   "t1": 155.01,
+   "t2": 161.68,
+   "exit": "$155.01 (half), $161.68 (rest)"
+  },
+  {
+   "t": "BMY",
+   "name": "BMY",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 54.87,
+   "week": -15.2,
+   "news": "Fell about 8% after disappointing stroke-prevention trial results with J&J partner. No levels given."
   },
   {
    "t": "NVDA",
    "name": "NVDA",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 127.53,
-   "week": -8.1,
-   "news": "Down about 16% this week on CEO scrutiny, export-fine warnings and a delayed 10-Q; no clear upside catalyst. No levels given."
-  },
-  {
-   "t": "IREN",
-   "name": "IREN",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 12.06,
-   "week": -16.7,
-   "news": "Down over 80% from its high; Nscale paused a West Virginia data center on cash strain. No levels given."
-  },
-  {
-   "t": "INTC",
-   "name": "INTC",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 54.65,
-   "week": -6.6,
-   "news": "Trading below all key moving averages after a Citi target cut to $90; technical damage deepening. No levels given."
+   "ref": 123.62,
+   "week": -5.5,
+   "news": "Fell about 3% Monday as chipmakers slid; semiconductor weakness persists into the open. No levels given."
   }
  ]
 }
