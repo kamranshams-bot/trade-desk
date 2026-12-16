@@ -1,180 +1,213 @@
 {
- "asOf": "Updated Tue 15 Dec 2026, 02:13 Dubai · prices from 2026-12-14 close · for the Tue 15 Dec session",
+ "asOf": "Updated Wed 16 Dec 2026, 19:53 Dubai · prices from 2026-12-16 close · for the Wed 16 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-14",
- "sessionDate": "2026-12-15",
+ "barDate": "2026-12-16",
+ "sessionDate": "2026-12-16",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-1.11%",
+   "+0.30%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "-1.37%",
+   "+1.00%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.86%",
-   "-0.5% day"
+   "4.87%",
+   "+0.6% day"
   ],
   [
    "Oil (WTI)",
-   "$77",
-   "+0.1% day"
+   "$78",
+   "+2.5% day"
   ],
   [
    "Bitcoin",
-   "$46,278",
-   "-2.7% day"
+   "$42,892",
+   "-3.0% day"
   ],
   [
    "VIX",
-   "24.6",
-   "+5.8% day"
+   "25.0",
+   "-1.7% day"
   ]
  ],
  "notes": [
-  "S&P 500 closed down about 1.15% Monday; Nasdaq fell about 1.2%, chips and banks weak.",
-  "Monday's small-cap and biotech strength was a risk-on rotation; PPI due Tuesday morning.",
-  "Oracle reported after Monday's close; its revenue beat lifts AI-infrastructure sentiment today.",
-  "Micron earnings Thursday; Fed/central bank decisions this week add rate-volatility risk."
+  "Futures little changed pre-open; SPY closed down 1.3% Tuesday, per overnight data.",
+  "Tech and semis leading premarket; Nasdaq outpacing peers in early trade.",
+  "Jabil results and outlook raise driving industrials and AI-hardware sentiment.",
+  "Premarket volatility elevated in biotech; several double-digit single-name moves."
  ],
  "calendar": [
-  "Tue 15 Dec: US PPI (November) release, pre-market.",
-  "Tue 15 Dec after close: HEICO (HEI) and Nordson (NDSN) earnings.",
-  "Wed 16 Dec: Lennar earnings after close; retail sales data Wednesday.",
-  "Thu 17 Dec: Micron earnings; Nike after close; CarMax and General Mills pre-market."
+  "Wed 16 Dec: Jabil (JBL) reports before the open; implied move about ±7–9%.",
+  "Wed 16 Dec: Lennar (LEN) reports after the close; EPS est. $1.44.",
+  "Wed 16 Dec: Nordson and HEICO reported after prior close; watch follow-through.",
+  "Upcoming: check Xenon and Praxis regulatory and trial updates."
  ],
  "avoid": [
   {
-   "t": "BMY",
-   "reason": "Fell about 8% after disappointing stroke-prevention trial results with J&J partner."
+   "t": "CRM",
+   "reason": "KeyBanc downgraded Salesforce as CIOs dampen software spend; shares down premarket."
   },
   {
-   "t": "NVDA",
-   "reason": "Fell about 3% Monday as chipmakers slid; semiconductor weakness persists into the open."
+   "t": "UNH",
+   "reason": "FY27 top-line guidance came in light, prompting a premarket decline."
+  },
+  {
+   "t": "PRAX",
+   "reason": "Fell 13% after a regulatory update on FDA review of its ulixacaltamide NDAs."
   }
  ],
  "items": [
   {
-   "t": "ORKA",
-   "name": "Oruka Therapeutics",
-   "sector": "Healthcare",
+   "t": "JBL",
+   "name": "Jabil",
+   "sector": "Technology",
    "group": "core",
-   "ref": 109.37,
-   "refNote": "close 2026-12-14",
-   "week": 9.8,
-   "news": "Shares jumped on 52-week Phase 2a psoriasis data for ORKA-001, showing durable clearance with once-yearly dosing; Phase 3 start moved to Q1 2027.",
-   "risk": "Gap-up after a ~16% close; fades common after data-driven spikes.",
+   "ref": 272.14,
+   "refNote": "close 2026-12-16",
+   "week": 13.3,
+   "news": "Fiscal Q1 core EPS $4.96 beat estimates; raised FY27 revenue outlook to $50.4B and core EPS to $22.25, with AI revenue seen up 92%.",
+   "risk": "Extended after a 13–20% gap; a fade into the open is possible.",
    "sources": [
-    "https://www.investing.com/news/stock-market-news/oruka-therapeutics-shares-jump-16-on-breakthrough-oneyear-psoriasis-data-5085192"
+    "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
    ],
-   "entry": "Dip to $105.97–108.35, or break above $118.64 on volume",
-   "entryMid": 107.16,
-   "stop": 103.08,
-   "t1": 113.96,
-   "t2": 118.05,
-   "exit": "$113.96 (half), $118.05 (rest)"
+   "entry": "Dip to $265.68–270.21, or break above $293.50 on volume",
+   "entryMid": 267.95,
+   "stop": 260.19,
+   "t1": 280.87,
+   "t2": 288.62,
+   "exit": "$280.87 (half), $288.62 (rest)"
   },
   {
-   "t": "SKYD",
-   "name": "Skydance Corporation",
+   "t": "XENE",
+   "name": "Xenon Pharmaceuticals",
+   "sector": "Biotech",
+   "group": "core",
+   "ref": 53.15,
+   "refNote": "close 2026-12-16",
+   "week": 29.6,
+   "news": "Shares jumped premarket after positive depression trial data, per market coverage of the move.",
+   "risk": "Trial-driven gap; single-catalyst biotech with fade risk.",
+   "sources": [
+    "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+   ],
+   "entry": "Dip to $52.08–52.82, or break above $55.44 on volume",
+   "entryMid": 52.45,
+   "stop": 51.17,
+   "t1": 54.59,
+   "t2": 55.87,
+   "exit": "$54.59 (half), $55.87 (rest)"
+  },
+  {
+   "t": "CAT",
+   "name": "Caterpillar",
+   "sector": "Industrials",
+   "group": "sector",
+   "ref": 540.38,
+   "refNote": "close 2026-12-16",
+   "week": -6.0,
+   "news": "Barclays upgraded Caterpillar to Overweight from Equalweight, while cutting its price target to $625 from $900.",
+   "risk": "Price target cut signals lower valuation expectations; modest premarket move.",
+   "sources": [
+    "https://uk.investing.com/news/stock-market-news/premarket-movers-caterpillar-ciena-rise-on-analyst-upgrades-worthington-soars-5039443"
+   ],
+   "entry": "Dip to $530.24–537.34, or break above $555.89 on volume",
+   "entryMid": 533.79,
+   "stop": 521.62,
+   "t1": 554.07,
+   "t2": 566.25,
+   "exit": "$554.07 (half), $566.25 (rest)"
+  },
+  {
+   "t": "EXK",
+   "name": "Endeavour Silver",
    "sector": "Low-priced (under $10)",
    "group": "low",
-   "ref": 7.74,
-   "refNote": "close 2026-12-14",
-   "week": 20.2,
-   "news": "Director Gerry Cardinale reportedly bought about $11 million of stock, a notable insider buy behind the Monday rally.",
-   "risk": "Insider-buy catalyst is modest; low float and thin news flow.",
+   "ref": 7.66,
+   "refNote": "close 2026-12-16",
+   "week": 3.3,
+   "news": "First Majestic agreed to acquire Endeavour Silver for $2.6B, with holders receiving First Majestic shares plus a small cash amount per share.",
+   "risk": "Deal-linked; stock tracks acquirer shares, limiting upside.",
    "sources": [
-    "https://swingfolio.com/daily/us/2026-12-14/afternoon"
+    "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026"
    ],
-   "entry": "Dip to $7.57–7.69, or break above $7.93 on volume",
-   "entryMid": 7.63,
-   "stop": 7.43,
-   "t1": 7.97,
-   "t2": 8.17,
-   "exit": "$7.97 (half), $8.17 (rest)"
+   "entry": "Dip to $7.45–7.60, or break above $7.88 on volume",
+   "entryMid": 7.52,
+   "stop": 7.26,
+   "t1": 7.96,
+   "t2": 8.22,
+   "exit": "$7.96 (half), $8.22 (rest)"
   },
   {
-   "t": "LEGN",
-   "name": "Legend Biotech",
-   "sector": "Healthcare",
-   "group": "sector",
-   "ref": 16.05,
-   "refNote": "close 2026-12-14",
-   "week": -10.9,
-   "news": "Expanded early LB2501 lymphoma data showed complete responses in all nine patients at the second dose level; ASH presentation.",
-   "risk": "Early small-cohort data; sector and clinical-data sensitivity.",
-   "sources": [
-    "https://pro.thestreet.com/markets/stocks/premarket"
-   ],
-   "entry": "Dip to $15.39–15.85, or break above $18.20 on volume",
-   "entryMid": 15.62,
-   "stop": 14.83,
-   "t1": 16.94,
-   "t2": 17.73,
-   "exit": "$16.94 (half), $17.73 (rest)"
-  },
-  {
-   "t": "ORCL",
-   "name": "Oracle",
-   "sector": "Technology",
-   "group": "sector",
-   "ref": 98.6,
-   "refNote": "close 2026-12-14",
-   "week": 4.0,
-   "news": "Reported a revenue beat after Monday's close and signed about $42 billion of new cloud infrastructure contracts with Google, Meta and others.",
-   "risk": "Remaining performance obligations fell 4% sequentially; capex and funding concerns persist.",
-   "sources": [
-    "https://swingfolio.com/daily/us/2026-12-14/afternoon"
-   ],
-   "entry": "Dip to $95.72–97.74, or break above $103.85 on volume",
-   "entryMid": 96.73,
-   "stop": 93.27,
-   "t1": 102.49,
-   "t2": 105.94,
-   "exit": "$102.49 (half), $105.94 (rest)"
-  },
-  {
-   "t": "MRVL",
-   "name": "Marvell Technology",
+   "t": "MU",
+   "name": "Micron Technology",
    "sector": "Semiconductors",
    "group": "sector",
-   "ref": 147.51,
-   "refNote": "close 2026-12-14",
-   "week": 0.5,
-   "news": "BofA upgraded to Buy from Neutral, reversing a November downgrade; analyst consensus now strongly positive.",
-   "risk": "Pending $115B all-stock Lumentum deal raises dilution and execution concerns.",
+   "ref": 787.41,
+   "refNote": "close 2026-12-16",
+   "week": 6.5,
+   "news": "Reportedly developed an 8-layer hybrid bonding-based HBM memory sample, lifting shares in premarket trade.",
+   "risk": "Report-based, not company-confirmed; semis sentiment can reverse quickly.",
    "sources": [
-    "https://www.investing.com/news/stock-market-news/premarket-movers-coherent-marvell-rise-on-bofa-upgrades-anthropic-vanda-slide-5085097"
+    "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026"
    ],
-   "entry": "Dip to $141.95–145.84, or break above $160.00 on volume",
-   "entryMid": 143.9,
-   "stop": 137.23,
-   "t1": 155.01,
-   "t2": 161.68,
-   "exit": "$155.01 (half), $161.68 (rest)"
+   "entry": "Dip to $759.36–778.99, or break above $806.34 on volume",
+   "entryMid": 769.18,
+   "stop": 735.52,
+   "t1": 825.27,
+   "t2": 858.92,
+   "exit": "$825.27 (half), $858.92 (rest)"
   },
   {
-   "t": "BMY",
-   "name": "BMY",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 54.87,
-   "week": -15.2,
-   "news": "Fell about 8% after disappointing stroke-prevention trial results with J&J partner. No levels given."
+   "t": "TRMB",
+   "name": "Trimble",
+   "sector": "Technology",
+   "group": "sector",
+   "ref": 55.87,
+   "refNote": "close 2026-12-16",
+   "week": 2.6,
+   "news": "Shares rose on a business segment sale and a new stock buyback plan announced alongside results.",
+   "risk": "Modest move; buyback support may limit downside but not guarantee gains.",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html"
+   ],
+   "entry": "Dip to $55.15–55.65, or break above $56.09 on volume",
+   "entryMid": 55.4,
+   "stop": 54.53,
+   "t1": 56.85,
+   "t2": 57.71,
+   "exit": "$56.85 (half), $57.71 (rest)"
   },
   {
-   "t": "NVDA",
-   "name": "NVDA",
+   "t": "CRM",
+   "name": "CRM",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 123.62,
-   "week": -5.5,
-   "news": "Fell about 3% Monday as chipmakers slid; semiconductor weakness persists into the open. No levels given."
+   "ref": 154.59,
+   "week": -11.5,
+   "news": "KeyBanc downgraded Salesforce as CIOs dampen software spend; shares down premarket. No levels given."
+  },
+  {
+   "t": "UNH",
+   "name": "UNH",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 335.43,
+   "week": -6.7,
+   "news": "FY27 top-line guidance came in light, prompting a premarket decline. No levels given."
+  },
+  {
+   "t": "PRAX",
+   "name": "PRAX",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 361.43,
+   "week": -3.3,
+   "news": "Fell 13% after a regulatory update on FDA review of its ulixacaltamide NDAs. No levels given."
   }
  ]
 }
