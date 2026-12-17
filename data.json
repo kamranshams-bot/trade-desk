@@ -1,213 +1,213 @@
 {
- "asOf": "Updated Wed 16 Dec 2026, 19:53 Dubai · prices from 2026-12-16 close · for the Wed 16 Dec session",
+ "asOf": "Updated Thu 17 Dec 2026, 15:32 Dubai · prices from 2026-12-16 close · for the Thu 17 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
  "barDate": "2026-12-16",
- "sessionDate": "2026-12-16",
+ "sessionDate": "2026-12-17",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.30%",
+   "+1.10%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+1.00%",
+   "+1.98%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.87%",
-   "+0.6% day"
+   "4.89%",
+   "+1.2% day"
   ],
   [
    "Oil (WTI)",
-   "$78",
-   "+2.5% day"
+   "$80",
+   "+1.9% day"
   ],
   [
    "Bitcoin",
-   "$42,892",
-   "-3.0% day"
+   "$45,621",
+   "+3.7% day"
   ],
   [
    "VIX",
-   "25.0",
-   "-1.7% day"
+   "22.1",
+   "-7.2% day"
   ]
  ],
  "notes": [
-  "Futures little changed pre-open; SPY closed down 1.3% Tuesday, per overnight data.",
-  "Tech and semis leading premarket; Nasdaq outpacing peers in early trade.",
-  "Jabil results and outlook raise driving industrials and AI-hardware sentiment.",
-  "Premarket volatility elevated in biotech; several double-digit single-name moves."
+  "Futures higher pre-bell; tech-led rebound after recent AI-spending selloff, per Reuters-cited reports",
+  "Bank of England and ECB rate decisions today; both widely expected to hike a quarter point",
+  "Micron reports after the close; guidance and memory pricing are the focus",
+  "Nvidia up about 5% premarket on Anthropic financing report; Senate Lutnick hearing pending"
  ],
  "calendar": [
-  "Wed 16 Dec: Jabil (JBL) reports before the open; implied move about ±7–9%.",
-  "Wed 16 Dec: Lennar (LEN) reports after the close; EPS est. $1.44.",
-  "Wed 16 Dec: Nordson and HEICO reported after prior close; watch follow-through.",
-  "Upcoming: check Xenon and Praxis regulatory and trial updates."
+  "Thu 17 Dec: Micron (MU) after close, est. EPS ~$38.24",
+  "Thu 17 Dec: Accenture (ACN), Cintas (CTAS), FactSet (FDS), General Mills (GIS) pre-market",
+  "Thu 17 Dec: Nike (NKE) after close; jobless claims and housing data",
+  "Fri 18 Dec: University of Michigan consumer sentiment final"
  ],
  "avoid": [
   {
-   "t": "CRM",
-   "reason": "KeyBanc downgraded Salesforce as CIOs dampen software spend; shares down premarket."
+   "t": "MLKN",
+   "reason": "Fell sharply premarket after downbeat Q2 results and FY27 guidance cut below estimates."
   },
   {
-   "t": "UNH",
-   "reason": "FY27 top-line guidance came in light, prompting a premarket decline."
+   "t": "LEN",
+   "reason": "Lennar fell sharply premarket after its earnings report, with weak homebuilder outlook pressuring shares."
   },
   {
-   "t": "PRAX",
-   "reason": "Fell 13% after a regulatory update on FDA review of its ulixacaltamide NDAs."
+   "t": "AMX",
+   "reason": "America Movil fell about 10% premarket; no catalyst details verified in the search results."
   }
  ],
  "items": [
   {
-   "t": "JBL",
-   "name": "Jabil",
-   "sector": "Technology",
+   "t": "MU",
+   "name": "Micron Technology",
+   "sector": "Semiconductors",
    "group": "core",
-   "ref": 272.14,
+   "ref": 801.79,
    "refNote": "close 2026-12-16",
-   "week": 13.3,
-   "news": "Fiscal Q1 core EPS $4.96 beat estimates; raised FY27 revenue outlook to $50.4B and core EPS to $22.25, with AI revenue seen up 92%.",
-   "risk": "Extended after a 13–20% gap; a fade into the open is possible.",
+   "week": 8.5,
+   "news": "Micron rose about 7.9% Wednesday and moved higher premarket after an expanded $8.5B Apple memory deal; reports fiscal Q1 results after the close today.",
+   "risk": "Post-earnings guidance could disappoint; analysts cut targets on memory pricing durability.",
    "sources": [
-    "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+    "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/"
    ],
-   "entry": "Dip to $265.68–270.21, or break above $293.50 on volume",
-   "entryMid": 267.95,
-   "stop": 260.19,
-   "t1": 280.87,
-   "t2": 288.62,
-   "exit": "$280.87 (half), $288.62 (rest)"
+   "entry": "Dip to $773.31–793.25, or break above $811.11 on volume",
+   "entryMid": 783.28,
+   "stop": 749.11,
+   "t1": 840.23,
+   "t2": 874.41,
+   "exit": "$840.23 (half), $874.41 (rest)"
   },
   {
-   "t": "XENE",
-   "name": "Xenon Pharmaceuticals",
-   "sector": "Biotech",
+   "t": "NVDA",
+   "name": "NVIDIA",
+   "sector": "Semiconductors",
    "group": "core",
-   "ref": 53.15,
+   "ref": 123.28,
    "refNote": "close 2026-12-16",
-   "week": 29.6,
-   "news": "Shares jumped premarket after positive depression trial data, per market coverage of the move.",
-   "risk": "Trial-driven gap; single-catalyst biotech with fade risk.",
+   "week": -7.2,
+   "news": "Nvidia climbed about 5% premarket after Bloomberg reported Anthropic in talks to raise $17B to buy its AI chips; congressional hearing on export enforcement also in focus.",
+   "risk": "Lutnick hearing over alleged chip smuggling could weigh; stock remains well below October high.",
    "sources": [
-    "https://unusualwhales.com/news/premarket-brief-stocks-jabil-heico-nordson-2026-12-16"
+    "https://tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
    ],
-   "entry": "Dip to $52.08–52.82, or break above $55.44 on volume",
-   "entryMid": 52.45,
-   "stop": 51.17,
-   "t1": 54.59,
-   "t2": 55.87,
-   "exit": "$54.59 (half), $55.87 (rest)"
+   "entry": "Dip to $119.70–122.21, or break above $132.89 on volume",
+   "entryMid": 120.96,
+   "stop": 116.67,
+   "t1": 128.11,
+   "t2": 132.4,
+   "exit": "$128.11 (half), $132.40 (rest)"
+  },
+  {
+   "t": "AMD",
+   "name": "Advanced Micro Devices",
+   "sector": "Semiconductors",
+   "group": "core",
+   "ref": 454.45,
+   "refNote": "close 2026-12-16",
+   "week": 3.8,
+   "news": "AMD jumped about 9% Wednesday and gained further in premarket trading as chip stocks rallied on reports of expanded US chip exports to China.",
+   "risk": "Chip sector remains volatile after its worst sell-off since 2020 in late November.",
+   "sources": [
+    "https://chartsview.co.uk/daily-briefing/daily-market-briefing---17-december-2026"
+   ],
+   "entry": "Dip to $439.41–449.94, or break above $460.44 on volume",
+   "entryMid": 444.68,
+   "stop": 426.63,
+   "t1": 474.75,
+   "t2": 492.8,
+   "exit": "$474.75 (half), $492.80 (rest)"
+  },
+  {
+   "t": "TSM",
+   "name": "Taiwan Semiconductor",
+   "sector": "Semiconductors",
+   "group": "sector",
+   "ref": 333.4,
+   "refNote": "close 2026-12-16",
+   "week": -2.4,
+   "news": "TSMC shares rose about 3% premarket after confirming a $22.6B advanced chip campus in Brazos County, Texas.",
+   "risk": "Sector-wide AI spending doubts could cap gains.",
+   "sources": [
+    "https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday"
+   ],
+   "entry": "Dip to $326.45–331.32, or break above $340.58 on volume",
+   "entryMid": 328.88,
+   "stop": 320.55,
+   "t1": 342.78,
+   "t2": 351.11,
+   "exit": "$342.78 (half), $351.11 (rest)"
+  },
+  {
+   "t": "ZETA",
+   "name": "Zeta Global",
+   "sector": "Software/Adtech",
+   "group": "sector",
+   "ref": 34.32,
+   "refNote": "close 2026-12-16",
+   "week": -1.5,
+   "news": "Zeta rose about 4% premarket after approving a new buyback authorization of up to $400M through end-2028.",
+   "risk": "Small premarket move; buyback is modest relative to typical volume-driven trading.",
+   "sources": [
+    "https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday"
+   ],
+   "entry": "Dip to $33.34–34.03, or break above $35.86 on volume",
+   "entryMid": 33.68,
+   "stop": 32.51,
+   "t1": 35.64,
+   "t2": 36.81,
+   "exit": "$35.64 (half), $36.81 (rest)"
   },
   {
    "t": "CAT",
    "name": "Caterpillar",
    "sector": "Industrials",
    "group": "sector",
-   "ref": 540.38,
+   "ref": 544.63,
    "refNote": "close 2026-12-16",
-   "week": -6.0,
-   "news": "Barclays upgraded Caterpillar to Overweight from Equalweight, while cutting its price target to $625 from $900.",
-   "risk": "Price target cut signals lower valuation expectations; modest premarket move.",
+   "week": -5.3,
+   "news": "Caterpillar rose about 2.6% premarket after Barclays upgraded the stock to Overweight, shifting the thesis toward core machinery.",
+   "risk": "Barclays cut its price target, signaling a more modest upside view.",
    "sources": [
-    "https://uk.investing.com/news/stock-market-news/premarket-movers-caterpillar-ciena-rise-on-analyst-upgrades-worthington-soars-5039443"
+    "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html"
    ],
-   "entry": "Dip to $530.24–537.34, or break above $555.89 on volume",
-   "entryMid": 533.79,
-   "stop": 521.62,
-   "t1": 554.07,
-   "t2": 566.25,
-   "exit": "$554.07 (half), $566.25 (rest)"
+   "entry": "Dip to $534.48–541.59, or break above $555.89 on volume",
+   "entryMid": 538.03,
+   "stop": 525.86,
+   "t1": 558.33,
+   "t2": 570.51,
+   "exit": "$558.33 (half), $570.51 (rest)"
   },
   {
-   "t": "EXK",
-   "name": "Endeavour Silver",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 7.66,
-   "refNote": "close 2026-12-16",
-   "week": 3.3,
-   "news": "First Majestic agreed to acquire Endeavour Silver for $2.6B, with holders receiving First Majestic shares plus a small cash amount per share.",
-   "risk": "Deal-linked; stock tracks acquirer shares, limiting upside.",
-   "sources": [
-    "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026"
-   ],
-   "entry": "Dip to $7.45–7.60, or break above $7.88 on volume",
-   "entryMid": 7.52,
-   "stop": 7.26,
-   "t1": 7.96,
-   "t2": 8.22,
-   "exit": "$7.96 (half), $8.22 (rest)"
-  },
-  {
-   "t": "MU",
-   "name": "Micron Technology",
-   "sector": "Semiconductors",
-   "group": "sector",
-   "ref": 787.41,
-   "refNote": "close 2026-12-16",
-   "week": 6.5,
-   "news": "Reportedly developed an 8-layer hybrid bonding-based HBM memory sample, lifting shares in premarket trade.",
-   "risk": "Report-based, not company-confirmed; semis sentiment can reverse quickly.",
-   "sources": [
-    "https://www.newsquawk.com/headlines/daily-us-equity-opening-news---16th-december-2026"
-   ],
-   "entry": "Dip to $759.36–778.99, or break above $806.34 on volume",
-   "entryMid": 769.18,
-   "stop": 735.52,
-   "t1": 825.27,
-   "t2": 858.92,
-   "exit": "$825.27 (half), $858.92 (rest)"
-  },
-  {
-   "t": "TRMB",
-   "name": "Trimble",
-   "sector": "Technology",
-   "group": "sector",
-   "ref": 55.87,
-   "refNote": "close 2026-12-16",
-   "week": 2.6,
-   "news": "Shares rose on a business segment sale and a new stock buyback plan announced alongside results.",
-   "risk": "Modest move; buyback support may limit downside but not guarantee gains.",
-   "sources": [
-    "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html"
-   ],
-   "entry": "Dip to $55.15–55.65, or break above $56.09 on volume",
-   "entryMid": 55.4,
-   "stop": 54.53,
-   "t1": 56.85,
-   "t2": 57.71,
-   "exit": "$56.85 (half), $57.71 (rest)"
-  },
-  {
-   "t": "CRM",
-   "name": "CRM",
+   "t": "MLKN",
+   "name": "MLKN",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 154.59,
-   "week": -11.5,
-   "news": "KeyBanc downgraded Salesforce as CIOs dampen software spend; shares down premarket. No levels given."
+   "ref": 16.55,
+   "week": -14.8,
+   "news": "Fell sharply premarket after downbeat Q2 results and FY27 guidance cut below estimates. No levels given."
   },
   {
-   "t": "UNH",
-   "name": "UNH",
+   "t": "LEN",
+   "name": "LEN",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 335.43,
-   "week": -6.7,
-   "news": "FY27 top-line guidance came in light, prompting a premarket decline. No levels given."
+   "ref": 69.93,
+   "week": -11.7,
+   "news": "Lennar fell sharply premarket after its earnings report, with weak homebuilder outlook pressuring shares. No levels given."
   },
   {
-   "t": "PRAX",
-   "name": "PRAX",
+   "t": "AMX",
+   "name": "AMX",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 361.43,
-   "week": -3.3,
-   "news": "Fell 13% after a regulatory update on FDA review of its ulixacaltamide NDAs. No levels given."
+   "ref": 23.88,
+   "week": -6.1,
+   "news": "America Movil fell about 10% premarket; no catalyst details verified in the search results. No levels given."
   }
  ]
 }
