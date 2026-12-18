@@ -1,213 +1,199 @@
 {
- "asOf": "Updated Thu 17 Dec 2026, 15:32 Dubai · prices from 2026-12-16 close · for the Thu 17 Dec session",
+ "asOf": "Updated Fri 18 Dec 2026, 15:04 Dubai · prices from 2026-12-17 close · for the Fri 18 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-16",
- "sessionDate": "2026-12-17",
+ "barDate": "2026-12-17",
+ "sessionDate": "2026-12-18",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+1.10%",
+   "+3.30%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+1.98%",
+   "+4.45%",
    "last session"
   ],
   [
    "10-yr yield",
-   "4.89%",
-   "+1.2% day"
+   "4.97%",
+   "+1.6% day"
   ],
   [
    "Oil (WTI)",
    "$80",
-   "+1.9% day"
+   "-1.7% day"
   ],
   [
    "Bitcoin",
-   "$45,621",
-   "+3.7% day"
+   "$44,606",
+   "-0.4% day"
   ],
   [
    "VIX",
-   "22.1",
-   "-7.2% day"
+   "20.9",
+   "+2.4% day"
   ]
  ],
  "notes": [
-  "Futures higher pre-bell; tech-led rebound after recent AI-spending selloff, per Reuters-cited reports",
-  "Bank of England and ECB rate decisions today; both widely expected to hike a quarter point",
-  "Micron reports after the close; guidance and memory pricing are the focus",
-  "Nvidia up about 5% premarket on Anthropic financing report; Senate Lutnick hearing pending"
+  "Chip rally led Thursday; Nasdaq up about 4%, S&P 500 up about 3% on Lutnick hearing and Nvidia.",
+  "Micron beat and guided higher but shares fell after hours; semis may open mixed.",
+  "Accenture and FactSet beat, both up premarket on earnings; broad tech leadership.",
+  "Watch Trump China chip export headlines; they drove Thursday's semiconductor move."
  ],
  "calendar": [
-  "Thu 17 Dec: Micron (MU) after close, est. EPS ~$38.24",
-  "Thu 17 Dec: Accenture (ACN), Cintas (CTAS), FactSet (FDS), General Mills (GIS) pre-market",
-  "Thu 17 Dec: Nike (NKE) after close; jobless claims and housing data",
-  "Fri 18 Dec: University of Michigan consumer sentiment final"
+  "Micron fiscal Q1 reported Dec 17 after close; reaction hits semis at Friday open.",
+  "Accenture and FactSet reported Dec 17; post-earnings follow-through in focus.",
+  "Options-implied moves were largest for Accenture (about 7.5%) and FactSet (about 5.3%)."
  ],
  "avoid": [
   {
-   "t": "MLKN",
-   "reason": "Fell sharply premarket after downbeat Q2 results and FY27 guidance cut below estimates."
+   "t": "MU",
+   "reason": "Beat and raised, yet shares fell after hours on tempered memory outlook and flat margin commentary."
   },
   {
-   "t": "LEN",
-   "reason": "Lennar fell sharply premarket after its earnings report, with weak homebuilder outlook pressuring shares."
-  },
-  {
-   "t": "AMX",
-   "reason": "America Movil fell about 10% premarket; no catalyst details verified in the search results."
+   "t": "SNDK",
+   "reason": "No verified positive catalyst found; move after memory-sector reversal is unexplained in search."
   }
  ],
  "items": [
-  {
-   "t": "MU",
-   "name": "Micron Technology",
-   "sector": "Semiconductors",
-   "group": "core",
-   "ref": 801.79,
-   "refNote": "close 2026-12-16",
-   "week": 8.5,
-   "news": "Micron rose about 7.9% Wednesday and moved higher premarket after an expanded $8.5B Apple memory deal; reports fiscal Q1 results after the close today.",
-   "risk": "Post-earnings guidance could disappoint; analysts cut targets on memory pricing durability.",
-   "sources": [
-    "https://www.forex.com/ie/news-and-analysis/stock-market-today-17-december-2026-chips-rebound-rate-day/"
-   ],
-   "entry": "Dip to $773.31–793.25, or break above $811.11 on volume",
-   "entryMid": 783.28,
-   "stop": 749.11,
-   "t1": 840.23,
-   "t2": 874.41,
-   "exit": "$840.23 (half), $874.41 (rest)"
-  },
   {
    "t": "NVDA",
    "name": "NVIDIA",
    "sector": "Semiconductors",
    "group": "core",
-   "ref": 123.28,
-   "refNote": "close 2026-12-16",
-   "week": -7.2,
-   "news": "Nvidia climbed about 5% premarket after Bloomberg reported Anthropic in talks to raise $17B to buy its AI chips; congressional hearing on export enforcement also in focus.",
-   "risk": "Lutnick hearing over alleged chip smuggling could weigh; stock remains well below October high.",
+   "ref": 137.77,
+   "refNote": "close 2026-12-17",
+   "week": 9.7,
+   "news": "Rose about 12% Thursday on reports Anthropic is in talks for about $17B of Nvidia chips (unconfirmed) and China export comments.",
+   "risk": "Anthropic deal unconfirmed; export-control headlines can reverse the move.",
    "sources": [
-    "https://tipranks.com/news/stock-market-today-dec-17-tech-stocks-lead-rebound-as-investors-await-micron-earnings"
+    "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
    ],
-   "entry": "Dip to $119.70–122.21, or break above $132.89 on volume",
-   "entryMid": 120.96,
-   "stop": 116.67,
-   "t1": 128.11,
-   "t2": 132.4,
-   "exit": "$128.11 (half), $132.40 (rest)"
+   "entry": "Dip to $133.89–136.61, or break above $138.55 on volume",
+   "entryMid": 135.25,
+   "stop": 130.59,
+   "t1": 143.01,
+   "t2": 147.67,
+   "exit": "$143.01 (half), $147.67 (rest)"
   },
   {
-   "t": "AMD",
-   "name": "Advanced Micro Devices",
+   "t": "CRDO",
+   "name": "Credo Technology Group",
    "sector": "Semiconductors",
    "group": "core",
-   "ref": 454.45,
-   "refNote": "close 2026-12-16",
-   "week": 3.8,
-   "news": "AMD jumped about 9% Wednesday and gained further in premarket trading as chip stocks rallied on reports of expanded US chip exports to China.",
-   "risk": "Chip sector remains volatile after its worst sell-off since 2020 in late November.",
+   "ref": 107.14,
+   "refNote": "close 2026-12-17",
+   "week": 23.5,
+   "news": "Rose about 13% Thursday alongside the broad networking and AI-infrastructure chip rally tied to Nvidia's move.",
+   "risk": "Pure sector beta; no company-specific catalyst identified in search.",
    "sources": [
-    "https://chartsview.co.uk/daily-briefing/daily-market-briefing---17-december-2026"
+    "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
    ],
-   "entry": "Dip to $439.41–449.94, or break above $460.44 on volume",
-   "entryMid": 444.68,
-   "stop": 426.63,
-   "t1": 474.75,
-   "t2": 492.8,
-   "exit": "$474.75 (half), $492.80 (rest)"
+   "entry": "Dip to $102.65–105.79, or break above $108.04 on volume",
+   "entryMid": 104.22,
+   "stop": 98.83,
+   "t1": 113.2,
+   "t2": 118.6,
+   "exit": "$113.20 (half), $118.60 (rest)"
   },
   {
-   "t": "TSM",
-   "name": "Taiwan Semiconductor",
+   "t": "ALAB",
+   "name": "Astera Labs",
+   "sector": "Semiconductors",
+   "group": "core",
+   "ref": 237.81,
+   "refNote": "close 2026-12-17",
+   "week": 32.5,
+   "news": "Gained about 15% to close Thursday as a second straight day of AI-infrastructure buying lifted connectivity chip names.",
+   "risk": "Extended after two-day run; sector reversal risk after Micron's after-hours drop.",
+   "sources": [
+    "https://kalkine.com/news/artificial-intelligence/chip-rally-round-two-astera-labs-nasdaqalab-rides-the-ai-connectivity-wave"
+   ],
+   "entry": "Dip to $228.42–234.99, or break above $239.69 on volume",
+   "entryMid": 231.71,
+   "stop": 220.44,
+   "t1": 250.48,
+   "t2": 261.75,
+   "exit": "$250.48 (half), $261.75 (rest)"
+  },
+  {
+   "t": "ACN",
+   "name": "Accenture",
+   "sector": "IT services",
+   "group": "sector",
+   "ref": 213.98,
+   "refNote": "close 2026-12-17",
+   "week": -10.9,
+   "news": "Up about 6.5% premarket after fiscal Q1 revenue of $19.4B beat and full-year revenue outlook kept.",
+   "risk": "Fiscal 2027 growth outlook of 3% to 6% may disappoint; options implied about 7.5% move.",
+   "sources": [
+    "https://unusualwhales.com/news/premarket-brief-stocks-accenture-lennar-2026-12-17"
+   ],
+   "entry": "Dip to $208.00–212.19, or break above $243.17 on volume",
+   "entryMid": 210.09,
+   "stop": 202.91,
+   "t1": 222.06,
+   "t2": 229.23,
+   "exit": "$222.06 (half), $229.23 (rest)"
+  },
+  {
+   "t": "INTC",
+   "name": "Intel",
    "sector": "Semiconductors",
    "group": "sector",
-   "ref": 333.4,
-   "refNote": "close 2026-12-16",
-   "week": -2.4,
-   "news": "TSMC shares rose about 3% premarket after confirming a $22.6B advanced chip campus in Brazos County, Texas.",
-   "risk": "Sector-wide AI spending doubts could cap gains.",
+   "ref": 58.59,
+   "refNote": "close 2026-12-17",
+   "week": 10.0,
+   "news": "Closed up about 9% Thursday on a Nikkei report about AI chip packaging tools and the sector rally, despite a Wells Fargo target cut.",
+   "risk": "Wells Fargo cut target to $50; rally driven by sentiment rather than new contract.",
    "sources": [
-    "https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday"
+    "https://aroundprague.cz/en/news/us/why-is-intel-stock-up-today-shares-jump-7-69-to-57-78-as-a-packaging-report-and"
    ],
-   "entry": "Dip to $326.45–331.32, or break above $340.58 on volume",
-   "entryMid": 328.88,
-   "stop": 320.55,
-   "t1": 342.78,
-   "t2": 351.11,
-   "exit": "$342.78 (half), $351.11 (rest)"
+   "entry": "Dip to $56.85–58.07, or break above $58.94 on volume",
+   "entryMid": 57.46,
+   "stop": 55.36,
+   "t1": 60.94,
+   "t2": 63.04,
+   "exit": "$60.94 (half), $63.04 (rest)"
   },
   {
-   "t": "ZETA",
-   "name": "Zeta Global",
-   "sector": "Software/Adtech",
+   "t": "MRNA",
+   "name": "Moderna",
+   "sector": "Biotech",
    "group": "sector",
-   "ref": 34.32,
-   "refNote": "close 2026-12-16",
-   "week": -1.5,
-   "news": "Zeta rose about 4% premarket after approving a new buyback authorization of up to $400M through end-2028.",
-   "risk": "Small premarket move; buyback is modest relative to typical volume-driven trading.",
+   "ref": 242.05,
+   "refNote": "close 2026-12-17",
+   "week": 1.4,
+   "news": "Surged premarket after a large run this year; company raised 2026 revenue growth outlook to 15%-25% in November.",
+   "risk": "Stock has run hard this year; high volatility and sharp premarket spikes often fade.",
    "sources": [
-    "https://seekingalpha.com/news/4683723-biggest-stock-movers-thursday"
+    "https://www.sec.gov/Archives/edgar/data/0001682852/000168285226000194/exhibit9912026q3pressrelea.htm"
    ],
-   "entry": "Dip to $33.34–34.03, or break above $35.86 on volume",
-   "entryMid": 33.68,
-   "stop": 32.51,
-   "t1": 35.64,
-   "t2": 36.81,
-   "exit": "$35.64 (half), $36.81 (rest)"
+   "entry": "Dip to $232.22–239.10, or break above $282.50 on volume",
+   "entryMid": 235.66,
+   "stop": 223.87,
+   "t1": 255.31,
+   "t2": 267.1,
+   "exit": "$255.31 (half), $267.10 (rest)"
   },
   {
-   "t": "CAT",
-   "name": "Caterpillar",
-   "sector": "Industrials",
-   "group": "sector",
-   "ref": 544.63,
-   "refNote": "close 2026-12-16",
-   "week": -5.3,
-   "news": "Caterpillar rose about 2.6% premarket after Barclays upgraded the stock to Overweight, shifting the thesis toward core machinery.",
-   "risk": "Barclays cut its price target, signaling a more modest upside view.",
-   "sources": [
-    "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html"
-   ],
-   "entry": "Dip to $534.48–541.59, or break above $555.89 on volume",
-   "entryMid": 538.03,
-   "stop": 525.86,
-   "t1": 558.33,
-   "t2": 570.51,
-   "exit": "$558.33 (half), $570.51 (rest)"
-  },
-  {
-   "t": "MLKN",
-   "name": "MLKN",
+   "t": "MU",
+   "name": "MU",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 16.55,
-   "week": -14.8,
-   "news": "Fell sharply premarket after downbeat Q2 results and FY27 guidance cut below estimates. No levels given."
+   "ref": 859.81,
+   "week": 21.1,
+   "news": "Beat and raised, yet shares fell after hours on tempered memory outlook and flat margin commentary. No levels given."
   },
   {
-   "t": "LEN",
-   "name": "LEN",
+   "t": "SNDK",
+   "name": "SNDK",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 69.93,
-   "week": -11.7,
-   "news": "Lennar fell sharply premarket after its earnings report, with weak homebuilder outlook pressuring shares. No levels given."
-  },
-  {
-   "t": "AMX",
-   "name": "AMX",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 23.88,
-   "week": -6.1,
-   "news": "America Movil fell about 10% premarket; no catalyst details verified in the search results. No levels given."
+   "ref": 96.55,
+   "week": 13.0,
+   "news": "No verified positive catalyst found; move after memory-sector reversal is unexplained in search. No levels given."
   }
  ]
 }
