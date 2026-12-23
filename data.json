@@ -1,8 +1,8 @@
 {
- "asOf": "Updated Tue 22 Dec 2026, 16:31 Dubai · prices from 2026-12-21 close · for the Tue 22 Dec session",
+ "asOf": "Updated Wed 23 Dec 2026, 16:06 Dubai · prices from 2026-12-21 close · for the Wed 23 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
  "barDate": "2026-12-21",
- "sessionDate": "2026-12-22",
+ "sessionDate": "2026-12-23",
  "stats": [
   [
    "S&P 500 (SPY)",
@@ -21,184 +21,135 @@
   ],
   [
    "Oil (WTI)",
-   "$83",
-   "+1.3% day"
+   "$82",
+   "-3.2% day"
   ],
   [
    "Bitcoin",
-   "$45,490",
-   "+1.1% day"
+   "$47,220",
+   "-1.6% day"
   ],
   [
    "VIX",
-   "17.8",
-   "+4.4% day"
+   "17.3",
+   "+1.5% day"
   ]
  ],
  "notes": [
-  "Chip stocks under pressure after Congress passed China AI export curbs, sent to Trump.",
-  "Futures mixed; Nasdaq weak after four-day S&P and Nasdaq rally.",
-  "Oil firm, Brent near $90; supports energy names.",
-  "Light holiday-shortened week; sentiment cautious with rate-cut and yield headlines."
+  "Index futures mixed pre-open; Dow firmer, Nasdaq slightly lower.",
+  "US November PCE inflation data due Wednesday evening.",
+  "International oil prices fell over 3%, weighing on energy sentiment.",
+  "Premarket moves are thin and small-cap heavy; size positions accordingly."
  ],
  "calendar": [
-  "Tue Dec 22: Paychex (PAYX) reports before the open, EPS est. $1.28.",
-  "Tue Dec 22: KB Home (KBH) reports after the close, EPS est. about $1.20-1.21.",
-  "Tue Dec 22: US Conference Board Consumer Confidence release.",
-  "Rivian next earnings expected around Feb 11, outside this week."
+  "Wed 23 Dec: US November PCE data due tonight.",
+  "Thu 24 Dec: US markets expected to close early for holiday.",
+  "Fri 25 Dec: US market holiday (Christmas).",
+  "Verify earnings calendar before trading; no major confirmed reports found in this brief."
  ],
  "avoid": [
   {
-   "t": "NVDA",
-   "reason": "Suspended RTX Pro 5500 China shipments; export-curb bill sent to Trump; shares fell about 4-5% premarket."
-  },
-  {
-   "t": "AMD",
-   "reason": "Fell over 4% premarket as Congress passed China AI chip export restrictions."
+   "t": "CDNS",
+   "reason": "Dropped about 14% in the prior session per a movers recap; no verified recovery catalyst found."
   },
   {
    "t": "IREN",
-   "reason": "Moved -5% last session with no catalyst found; chip-sector pressure adds downside risk."
+   "reason": "Fell 9% last session with no confirmed positive catalyst; bitcoin-miner volatility."
+  },
+  {
+   "t": "SNDK",
+   "reason": "Fell 6% last session; no verified positive catalyst found in this search."
   }
  ],
  "items": [
   {
-   "t": "ASTS",
-   "name": "AST SpaceMobile",
-   "sector": "Telecom/Satellite",
+   "t": "GILD",
+   "name": "Gilead Sciences",
+   "sector": "Healthcare",
    "group": "core",
-   "ref": 32.83,
+   "ref": 155.66,
    "refNote": "close 2026-12-21",
-   "week": 40.1,
-   "news": "Joint venture of AT&T, Verizon and T-Mobile named it first direct-to-device satellite partner; agreement in principle, non-exclusive, commercial service targeted 2027.",
-   "risk": "Definitive contracts unsigned; RSI overbought; funding and launch delay risk.",
+   "week": -2.5,
+   "news": "Gilead announced FDA approval of anito-cel, a single-infusion CAR T-cell therapy for relapsed or refractory multiple myeloma, and rose in premarket trading.",
+   "risk": "Premarket-only move; thin pre-holiday volume could reverse.",
    "sources": [
-    "https://www.fxleaders.com/news/2026/12/22/asts-stock-news-satellite-partnership-att-verizon-tmobile/"
+    "https://www.chartmill.com/news/APA/Chartmill-60135-SP-500-Premarket-Movers-Gilead-and-Energy-Stocks-Rise-Chip-Equipment-Shares-Fall"
    ],
-   "entry": "Dip to $31.55–32.45, or break above $35.46 on volume",
-   "entryMid": 32.0,
-   "stop": 30.46,
-   "t1": 34.56,
-   "t2": 36.1,
-   "exit": "$34.56 (half), $36.10 (rest)"
+   "entry": "Dip to $153.68–155.06, or break above $160.01 on volume",
+   "entryMid": 154.37,
+   "stop": 151.99,
+   "t1": 158.34,
+   "t2": 160.72,
+   "exit": "$158.34 (half), $160.72 (rest)"
   },
   {
-   "t": "INTC",
-   "name": "Intel",
-   "sector": "Semiconductors",
+   "t": "BE",
+   "name": "Bloom Energy",
+   "sector": "Industrials/Energy",
    "group": "core",
-   "ref": 59.2,
+   "ref": 210.72,
    "refNote": "close 2026-12-21",
-   "week": 14.2,
-   "news": "Reuters reports Intel won China AI chip purchase commitments for Crescent Island from ByteDance, Alibaba and Tencent as Nvidia suspended RTX Pro 5500 shipments.",
-   "risk": "Commitments not yet revenue; export curbs and delivery risk; shares fell premarket.",
+   "week": 19.3,
+   "news": "BMO Capital upgraded Bloom Energy to Outperform and UBS raised its price target, citing reports of a 4.3-gigawatt fuel cell deployment for a SpaceX data center in Texas.",
+   "risk": "Upgrade reports may be dated; confirm current premarket move before entry.",
    "sources": [
-    "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters-reuters-exclusive/"
+    "https://pro.thestreet.com/markets/stocks/premarket"
    ],
-   "entry": "Dip to $57.46–58.68, or break above $59.55 on volume",
-   "entryMid": 58.07,
-   "stop": 55.98,
-   "t1": 61.55,
-   "t2": 63.65,
-   "exit": "$61.55 (half), $63.65 (rest)"
+   "entry": "Dip to $203.59–208.58, or break above $218.20 on volume",
+   "entryMid": 206.09,
+   "stop": 197.54,
+   "t1": 220.34,
+   "t2": 228.89,
+   "exit": "$220.34 (half), $228.89 (rest)"
   },
   {
-   "t": "RIVN",
-   "name": "Rivian Automotive",
-   "sector": "Autos/EV",
-   "group": "core",
-   "ref": 13.86,
-   "refNote": "close 2026-12-21",
-   "week": 16.3,
-   "news": "Shares rallied on sector optimism after Goldman's bullish 2027 auto profit outlook; RAP1 in-house chip entered volume production; Uber tie-up up to $1.25B.",
-   "risk": "Rivian not named in Goldman report; heavy cash burn; well below 52-week high.",
-   "sources": [
-    "https://aroundprague.cz/en/news/us/why-is-rivian-stock-up-today-shares-jump-10-to-13-86-as-autonomy-hopes-extend-rebound"
-   ],
-   "entry": "Dip to $13.50–13.75, or break above $13.95 on volume",
-   "entryMid": 13.63,
-   "stop": 13.19,
-   "t1": 14.35,
-   "t2": 14.78,
-   "exit": "$14.35 (half), $14.78 (rest)"
-  },
-  {
-   "t": "STLA",
-   "name": "Stellantis",
-   "sector": "Low-priced (under $10)",
-   "group": "low",
-   "ref": 3.09,
-   "refNote": "close 2026-12-21",
-   "week": 0.7,
-   "news": "Auto stocks including GM, Ford and Stellantis rose Monday after a bullish Goldman Sachs 2027 industry outlook forecasting 20% auto operating profit growth.",
-   "risk": "Sector-driven move only; no company-specific catalyst found; oversupply concerns.",
-   "sources": [
-    "https://aktiencheck.de/en/artikel/rivian-aktie-springt-auto-rally-goldman-sachs-21-12-2026"
-   ],
-   "entry": "Dip to $3.00–3.06, or break above $3.11 on volume",
-   "entryMid": 3.03,
-   "stop": 2.92,
-   "t1": 3.21,
-   "t2": 3.33,
-   "exit": "$3.21 (half), $3.33 (rest)"
-  },
-  {
-   "t": "AMRZ",
-   "name": "Amrize",
-   "sector": "Materials/Cement",
+   "t": "MSTR",
+   "name": "Strategy (MicroStrategy)",
+   "sector": "Crypto-linked",
    "group": "sector",
-   "ref": 43.34,
+   "ref": 57.98,
    "refNote": "close 2026-12-21",
-   "week": 2.0,
-   "news": "Elliott Investment Management disclosed a stake of just over 3% and plans to engage the board on business focus, lifting shares premarket.",
-   "risk": "Activist stake only; no definitive board outcome; ticker symbol to verify.",
+   "week": -1.8,
+   "news": "MSTR was among the prior session's top movers, gaining about 6% on Dec 22 per a market movers recap.",
+   "risk": "Bitcoin-linked volatility; no fresh company catalyst confirmed in sources.",
    "sources": [
-    "https://aktiencheck.de/en/artikel/us-aktien-vorboerslich-22-12-2026"
+    "https://stocknews.ai/market-movers"
    ],
-   "entry": "Dip to $42.67–43.14, or break above $43.85 on volume",
-   "entryMid": 42.9,
-   "stop": 42.1,
-   "t1": 44.25,
-   "t2": 45.05,
-   "exit": "$44.25 (half), $45.05 (rest)"
+   "entry": "Dip to $55.27–57.17, or break above $60.25 on volume",
+   "entryMid": 56.22,
+   "stop": 52.96,
+   "t1": 61.64,
+   "t2": 64.9,
+   "exit": "$61.64 (half), $64.90 (rest)"
   },
   {
-   "t": "SLB",
-   "name": "SLB",
-   "sector": "Energy",
+   "t": "KR",
+   "name": "Kroger",
+   "sector": "Consumer staples",
    "group": "sector",
-   "ref": 45.76,
+   "ref": 67.39,
    "refNote": "close 2026-12-21",
-   "week": 7.2,
-   "news": "Energy names gained premarket as oil rose, with Exxon up on higher prices; Brent approaching $90 supports the group.",
-   "risk": "Oil-driven move; reverses if crude slips; no company-specific catalyst found.",
+   "week": -1.4,
+   "news": "Kroger climbed in premarket trading and announced senior leadership appointments, a modest company-specific development.",
+   "risk": "Leadership news is low-impact; defensive stock may lag in risk-on tape.",
    "sources": [
-    "https://longbridge.com/en/news/309485701"
+    "https://www.chartmill.com/news/APA/Chartmill-60135-SP-500-Premarket-Movers-Gilead-and-Energy-Stocks-Rise-Chip-Equipment-Shares-Fall"
    ],
-   "entry": "Dip to $45.04–45.54, or break above $46.08 on volume",
-   "entryMid": 45.29,
-   "stop": 44.43,
-   "t1": 46.73,
-   "t2": 47.59,
-   "exit": "$46.73 (half), $47.59 (rest)"
+   "entry": "Dip to $66.38–67.09, or break above $68.96 on volume",
+   "entryMid": 66.73,
+   "stop": 65.52,
+   "t1": 68.75,
+   "t2": 69.97,
+   "exit": "$68.75 (half), $69.97 (rest)"
   },
   {
-   "t": "NVDA",
-   "name": "NVDA",
+   "t": "CDNS",
+   "name": "CDNS",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 141.44,
-   "week": 14.4,
-   "news": "Suspended RTX Pro 5500 China shipments; export-curb bill sent to Trump; shares fell about 4-5% premarket. No levels given."
-  },
-  {
-   "t": "AMD",
-   "name": "AMD",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 504.94,
-   "week": 23.6,
-   "news": "Fell over 4% premarket as Congress passed China AI chip export restrictions. No levels given."
+   "ref": 322.41,
+   "week": 5.5,
+   "news": "Dropped about 14% in the prior session per a movers recap; no verified recovery catalyst found. No levels given."
   },
   {
    "t": "IREN",
@@ -207,7 +158,16 @@
    "group": "avoid",
    "ref": 13.5,
    "week": 17.0,
-   "news": "Moved -5% last session with no catalyst found; chip-sector pressure adds downside risk. No levels given."
+   "news": "Fell 9% last session with no confirmed positive catalyst; bitcoin-miner volatility. No levels given."
+  },
+  {
+   "t": "SNDK",
+   "name": "SNDK",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 91.85,
+   "week": 6.6,
+   "news": "Fell 6% last session; no verified positive catalyst found in this search. No levels given."
   }
  ]
 }
