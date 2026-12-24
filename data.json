@@ -1,173 +1,213 @@
 {
- "asOf": "Updated Wed 23 Dec 2026, 16:06 Dubai · prices from 2026-12-21 close · for the Wed 23 Dec session",
+ "asOf": "Updated Thu 24 Dec 2026, 16:15 Dubai · prices from 2026-12-23 close · for the Thu 24 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-21",
- "sessionDate": "2026-12-23",
+ "barDate": "2026-12-23",
+ "sessionDate": "2026-12-24",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.56%",
+   "+0.79%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.19%",
+   "+1.21%",
    "last session"
   ],
   [
    "10-yr yield",
-   "5.01%",
-   "+0.6% day"
+   "5.03%",
+   "+0.3% day"
   ],
   [
    "Oil (WTI)",
-   "$82",
-   "-3.2% day"
+   "$81",
+   "-0.2% day"
   ],
   [
    "Bitcoin",
-   "$47,220",
-   "-1.6% day"
+   "$48,213",
+   "+2.6% day"
   ],
   [
    "VIX",
-   "17.3",
-   "+1.5% day"
+   "15.6",
+   "-0.3% day"
   ]
  ],
  "notes": [
-  "Index futures mixed pre-open; Dow firmer, Nasdaq slightly lower.",
-  "US November PCE inflation data due Wednesday evening.",
-  "International oil prices fell over 3%, weighing on energy sentiment.",
-  "Premarket moves are thin and small-cap heavy; size positions accordingly."
+  "Index futures modestly higher pre-market; holiday-thinned trade, cash session closes early.",
+  "Hot November PCE keeps rate-hike bets alive; 10-year yield near 5%.",
+  "Chip export-control bill awaiting Trump signature; he has voiced reservations.",
+  "China rare-earth export curbs report driving miners; sentiment cautious into year-end."
  ],
  "calendar": [
-  "Wed 23 Dec: US November PCE data due tonight.",
-  "Thu 24 Dec: US markets expected to close early for holiday.",
-  "Fri 25 Dec: US market holiday (Christmas).",
-  "Verify earnings calendar before trading; no major confirmed reports found in this brief."
+  "Thu Dec 24: no major data or earnings expected; cash market closes early at 1pm ET.",
+  "Holiday-shortened week; thin liquidity and gap risk around Friday holiday.",
+  "Watch Trump decision on chip export-control bill for semis.",
+  "Anthropic (ANT) recent IPO; post-IPO volatility continues."
  ],
  "avoid": [
   {
+   "t": "HUBG",
+   "reason": "Ernst & Young said it will no longer audit its books and Raymond James downgraded the stock."
+  },
+  {
    "t": "CDNS",
-   "reason": "Dropped about 14% in the prior session per a movers recap; no verified recovery catalyst found."
+   "reason": "Shares tumbled on new US export controls and Anthropic's model launch; failed to bounce."
   },
   {
-   "t": "IREN",
-   "reason": "Fell 9% last session with no confirmed positive catalyst; bitcoin-miner volatility."
-  },
-  {
-   "t": "SNDK",
-   "reason": "Fell 6% last session; no verified positive catalyst found in this search."
+   "t": "MU",
+   "reason": "Micron slipped again while other chip stocks rebounded; weak relative momentum."
   }
  ],
  "items": [
   {
-   "t": "GILD",
-   "name": "Gilead Sciences",
-   "sector": "Healthcare",
+   "t": "SPCX",
+   "name": "SpaceX",
+   "sector": "Aerospace",
    "group": "core",
-   "ref": 155.66,
-   "refNote": "close 2026-12-21",
-   "week": -2.5,
-   "news": "Gilead announced FDA approval of anito-cel, a single-infusion CAR T-cell therapy for relapsed or refractory multiple myeloma, and rose in premarket trading.",
-   "risk": "Premarket-only move; thin pre-holiday volume could reverse.",
+   "ref": 154.91,
+   "refNote": "close 2026-12-23",
+   "week": 5.2,
+   "news": "Erste Group upgraded the stock to buy from hold after a Starship milestone, and analysts lifted targets following the test flight.",
+   "risk": "Extended run after a two-month high; profit-taking risk into the holiday.",
    "sources": [
-    "https://www.chartmill.com/news/APA/Chartmill-60135-SP-500-Premarket-Movers-Gilead-and-Energy-Stocks-Rise-Chip-Equipment-Shares-Fall"
+    "https://www.schwab.com/learn/story/stock-market-update-open"
    ],
-   "entry": "Dip to $153.68–155.06, or break above $160.01 on volume",
-   "entryMid": 154.37,
-   "stop": 151.99,
-   "t1": 158.34,
-   "t2": 160.72,
-   "exit": "$158.34 (half), $160.72 (rest)"
+   "entry": "Dip to $151.37–153.85, or break above $159.90 on volume",
+   "entryMid": 152.61,
+   "stop": 148.35,
+   "t1": 159.69,
+   "t2": 163.95,
+   "exit": "$159.69 (half), $163.95 (rest)"
   },
   {
-   "t": "BE",
-   "name": "Bloom Energy",
-   "sector": "Industrials/Energy",
+   "t": "NVDA",
+   "name": "NVIDIA",
+   "sector": "Semiconductors",
    "group": "core",
-   "ref": 210.72,
-   "refNote": "close 2026-12-21",
-   "week": 19.3,
-   "news": "BMO Capital upgraded Bloom Energy to Outperform and UBS raised its price target, citing reports of a 4.3-gigawatt fuel cell deployment for a SpaceX data center in Texas.",
-   "risk": "Upgrade reports may be dated; confirm current premarket move before entry.",
+   "ref": 140.81,
+   "refNote": "close 2026-12-23",
+   "week": 14.2,
+   "news": "Shares recovered most of Tuesday's drop after Congress passed chip export controls; a report said SpaceX plans large Nvidia chip purchases in 2027.",
+   "risk": "Export-control bill could pressure chip names if Trump signs it.",
    "sources": [
-    "https://pro.thestreet.com/markets/stocks/premarket"
+    "https://ndaq.com/market-close-wednesday-december-23-2026/"
    ],
-   "entry": "Dip to $203.59–208.58, or break above $218.20 on volume",
-   "entryMid": 206.09,
-   "stop": 197.54,
-   "t1": 220.34,
-   "t2": 228.89,
-   "exit": "$220.34 (half), $228.89 (rest)"
+   "entry": "Dip to $136.91–139.64, or break above $145.93 on volume",
+   "entryMid": 138.28,
+   "stop": 133.6,
+   "t1": 146.07,
+   "t2": 150.75,
+   "exit": "$146.07 (half), $150.75 (rest)"
   },
   {
-   "t": "MSTR",
-   "name": "Strategy (MicroStrategy)",
-   "sector": "Crypto-linked",
-   "group": "sector",
-   "ref": 57.98,
-   "refNote": "close 2026-12-21",
-   "week": -1.8,
-   "news": "MSTR was among the prior session's top movers, gaining about 6% on Dec 22 per a market movers recap.",
-   "risk": "Bitcoin-linked volatility; no fresh company catalyst confirmed in sources.",
+   "t": "USAR",
+   "name": "USA Rare Earth",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 5.82,
+   "refNote": "close 2026-12-23",
+   "week": 30.5,
+   "news": "Rare earth miners rallied on a Reuters report that China is weighing broad new export restrictions, including a possible ban.",
+   "risk": "Headline-driven; shares pared gains late on China-US trade headlines.",
    "sources": [
-    "https://stocknews.ai/market-movers"
+    "https://investrade.com/market-review-december-23-2026/"
    ],
-   "entry": "Dip to $55.27–57.17, or break above $60.25 on volume",
-   "entryMid": 56.22,
-   "stop": 52.96,
-   "t1": 61.64,
-   "t2": 64.9,
-   "exit": "$61.64 (half), $64.90 (rest)"
+   "entry": "Dip to $5.45–5.71, or break above $6.99 on volume",
+   "entryMid": 5.58,
+   "stop": 5.13,
+   "t1": 6.32,
+   "t2": 6.77,
+   "exit": "$6.32 (half), $6.77 (rest)"
   },
   {
-   "t": "KR",
-   "name": "Kroger",
-   "sector": "Consumer staples",
+   "t": "DIS",
+   "name": "Walt Disney",
+   "sector": "Media",
    "group": "sector",
-   "ref": 67.39,
-   "refNote": "close 2026-12-21",
-   "week": -1.4,
-   "news": "Kroger climbed in premarket trading and announced senior leadership appointments, a modest company-specific development.",
-   "risk": "Leadership news is low-impact; defensive stock may lag in risk-on tape.",
+   "ref": 134.94,
+   "refNote": "close 2026-12-23",
+   "week": 6.9,
+   "news": "Shares rose to a 52-week high after Morgan Stanley named the stock an AI-safe pick.",
+   "risk": "Single broker endorsement; large-cap gains may be limited on a thin holiday session.",
    "sources": [
-    "https://www.chartmill.com/news/APA/Chartmill-60135-SP-500-Premarket-Movers-Gilead-and-Energy-Stocks-Rise-Chip-Equipment-Shares-Fall"
+    "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/"
    ],
-   "entry": "Dip to $66.38–67.09, or break above $68.96 on volume",
-   "entryMid": 66.73,
-   "stop": 65.52,
-   "t1": 68.75,
-   "t2": 69.97,
-   "exit": "$68.75 (half), $69.97 (rest)"
+   "entry": "Dip to $133.59–134.53, or break above $135.44 on volume",
+   "entryMid": 134.06,
+   "stop": 132.44,
+   "t1": 136.77,
+   "t2": 138.39,
+   "exit": "$136.77 (half), $138.39 (rest)"
+  },
+  {
+   "t": "INTC",
+   "name": "Intel",
+   "sector": "Semiconductors",
+   "group": "sector",
+   "ref": 58.0,
+   "refNote": "close 2026-12-23",
+   "week": 8.1,
+   "news": "Intel rose alongside chip peers as the sector rebounded after Tuesday's export-control selloff.",
+   "risk": "Sector rebound is fragile while the chip bill remains unsigned.",
+   "sources": [
+    "https://ndaq.com/market-close-wednesday-december-23-2026/"
+   ],
+   "entry": "Dip to $56.27–57.48, or break above $59.32 on volume",
+   "entryMid": 56.88,
+   "stop": 54.8,
+   "t1": 60.34,
+   "t2": 62.41,
+   "exit": "$60.34 (half), $62.41 (rest)"
+  },
+  {
+   "t": "STLA",
+   "name": "Stellantis",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 3.17,
+   "refNote": "close 2026-12-23",
+   "week": 16.1,
+   "news": "Stellantis gained in the last session; auto sector sentiment improved as Toyota reportedly approached Nissan about cooperation.",
+   "risk": "Catalyst for STLA is not confirmed in sources; treat as momentum only.",
+   "sources": [
+    "https://everhint.com/stock-market-news-december-23-2026-evening-update-last-12-hours-pacific-time/"
+   ],
+   "entry": "Dip to $3.08–3.14, or break above $3.19 on volume",
+   "entryMid": 3.11,
+   "stop": 3.01,
+   "t1": 3.29,
+   "t2": 3.4,
+   "exit": "$3.29 (half), $3.40 (rest)"
+  },
+  {
+   "t": "HUBG",
+   "name": "HUBG",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 18.16,
+   "week": -6.5,
+   "news": "Ernst & Young said it will no longer audit its books and Raymond James downgraded the stock. No levels given."
   },
   {
    "t": "CDNS",
    "name": "CDNS",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 322.41,
-   "week": 5.5,
-   "news": "Dropped about 14% in the prior session per a movers recap; no verified recovery catalyst found. No levels given."
+   "ref": 278.68,
+   "week": -9.3,
+   "news": "Shares tumbled on new US export controls and Anthropic's model launch; failed to bounce. No levels given."
   },
   {
-   "t": "IREN",
-   "name": "IREN",
+   "t": "MU",
+   "name": "MU",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 13.5,
-   "week": 17.0,
-   "news": "Fell 9% last session with no confirmed positive catalyst; bitcoin-miner volatility. No levels given."
-  },
-  {
-   "t": "SNDK",
-   "name": "SNDK",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 91.85,
-   "week": 6.6,
-   "news": "Fell 6% last session; no verified positive catalyst found in this search. No levels given."
+   "ref": 771.03,
+   "week": -3.8,
+   "news": "Micron slipped again while other chip stocks rebounded; weak relative momentum. No levels given."
   }
  ]
 }
