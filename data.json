@@ -1,200 +1,139 @@
 {
- "asOf": "Updated Mon 28 Dec 2026, 18:01 Dubai · prices from 2026-12-24 close · for the Mon 28 Dec session",
+ "asOf": "Updated Tue 29 Dec 2026, 17:25 Dubai · prices from 2026-12-28 close · for the Tue 29 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-24",
- "sessionDate": "2026-12-28",
+ "barDate": "2026-12-28",
+ "sessionDate": "2026-12-29",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "+0.79%",
+   "-0.22%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "+0.53%",
+   "-0.32%",
    "last session"
   ],
   [
    "10-yr yield",
-   "5.02%",
-   "-0.1% day"
+   "5.04%",
+   "+0.2% day"
   ],
   [
    "Oil (WTI)",
-   "$81",
-   "+0.4% day"
+   "$80",
+   "-0.1% day"
   ],
   [
    "Bitcoin",
-   "$48,548",
-   "-1.4% day"
+   "$48,199",
+   "-1.6% day"
   ],
   [
    "VIX",
-   "17.0",
-   "+14.7% day"
+   "15.8",
+   "+2.4% day"
   ]
  ],
  "notes": [
-  "Futures fell premarket; S&P and Nasdaq 100 down about 0.6% and 1.0%.",
-  "Chip stocks weak on China export-control bill; Nvidia, Micron, Intel lower premarket.",
-  "Santa Claus rally window and thin year-end liquidity; 10-year yield near 5%.",
-  "Friday holiday-shortened session; Dow closed above 50,000 last Thursday."
+  "S&P 500 closed slightly lower Monday as large tech fell after a US strike on Cuba.",
+  "Chip index gained while memory names swung on China rare-earth and chip-export headlines.",
+  "10-year Treasury yield near 5%; Fed hiked a quarter point Dec 10.",
+  "Holiday-thin volume; moves can be amplified, so size small."
  ],
  "calendar": [
-  "Mon 28 Dec 8:30am ET: advance goods trade balance and wholesale inventories (Nov).",
-  "Mon 28 Dec: final-week year-end positioning and thin liquidity.",
-  "Early Feb: IREN next earnings reported as Feb 4 per one source.",
-  "January Fed rate decision is the next focal macro event."
+  "Cipher Digital reports quarter ending Dec 2026; revenue is the watched figure.",
+  "Final trading week of 2026; holiday-thinned sessions likely through Jan 2.",
+  "Nasdaq-listed NLST recently uplisted; no company catalyst for Monday's move."
  ],
  "avoid": [
   {
-   "t": "NVDA",
-   "reason": "Fell about 3% after the President let China AI chip export curbs become law; policy overhang persists."
+   "t": "NLST",
+   "reason": "Move had no company news and the stock trades about four times its typical daily range."
   },
   {
-   "t": "MU",
-   "reason": "Premarket decline of about 3% amid tighter semiconductor export restrictions and possible China rare-earth retaliation."
+   "t": "BOOT",
+   "reason": "Rebound lacks catalyst and the stock is still down sharply year to date."
   }
  ],
  "items": [
   {
-   "t": "TPR",
-   "name": "Tapestry",
-   "sector": "Consumer",
-   "group": "core",
-   "ref": 129.87,
-   "refNote": "close 2026-12-24",
-   "week": 9.3,
-   "news": "Tapestry closed up 5.79% last Thursday, ending above its short-, medium- and long-term daily averages. Recent move was not tied to a confirmed company announcement in sources found.",
-   "risk": "Gap is unconfirmed; averages not in bullish order; holiday-thin volume.",
+   "t": "USAR",
+   "name": "USA Rare Earth",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 6.89,
+   "refNote": "close 2026-12-28",
+   "week": 35.5,
+   "news": "Shares rose about 13% Monday on reports Beijing may respond to the US chip export bill with rare earth curbs, renewing focus on China's rare-earth dominance.",
+   "risk": "Headline-driven; reverses quickly if China curbs fail to materialise.",
    "sources": [
-    "https://en.cryptonomist.ch/2026/12/26/tapestry-stock-gains-579/"
+    "https://swingfolio.com/daily/us/2026-12-28/afternoon"
    ],
-   "entry": "Dip to $127.63–129.20, or break above $130.71 on volume",
-   "entryMid": 128.42,
-   "stop": 125.73,
-   "t1": 132.89,
-   "t2": 135.58,
-   "exit": "$132.89 (half), $135.58 (rest)"
+   "entry": "Dip to $6.51–6.78, or break above $7.15 on volume",
+   "entryMid": 6.65,
+   "stop": 6.19,
+   "t1": 7.41,
+   "t2": 7.86,
+   "exit": "$7.41 (half), $7.86 (rest)"
   },
   {
-   "t": "IREN",
-   "name": "IREN Ltd",
-   "sector": "AI infrastructure / crypto-linked",
-   "group": "core",
-   "ref": 13.74,
-   "refNote": "close 2026-12-24",
-   "week": 4.2,
-   "news": "IREN brought its first managed-services capacity online at its Mackenzie site and completed a managed Kubernetes deployment. Crypto-linked shares rallied with bitcoin's rebound last session.",
-   "risk": "Still far below 200-day average; heavy dilution history; Nvidia chip curbs weigh on AI names.",
+   "t": "CIFR",
+   "name": "Cipher Digital",
+   "sector": "Low-priced (under $10)",
+   "group": "low",
+   "ref": 7.28,
+   "refNote": "close 2026-12-28",
+   "week": -7.1,
+   "news": "Shares rose about 5.7% Monday with no filings or earnings; investors focus on data-centre lease revenue in the quarter ending December.",
+   "risk": "Heavy debt load and bitcoin sensitivity; no direct catalyst.",
    "sources": [
-    "https://cryptonews.net/news/analytics/33950643/"
+    "https://www.trefis.com/stock/cifr/articles/639833/what-next-for-cipher-digital-stock-after-the-jump/2026-12-29"
    ],
-   "entry": "Dip to $13.09–13.54, or break above $14.77 on volume",
-   "entryMid": 13.31,
-   "stop": 12.53,
-   "t1": 14.62,
-   "t2": 15.41,
-   "exit": "$14.62 (half), $15.41 (rest)"
+   "entry": "Dip to $6.87–7.16, or break above $8.01 on volume",
+   "entryMid": 7.02,
+   "stop": 6.53,
+   "t1": 7.83,
+   "t2": 8.32,
+   "exit": "$7.83 (half), $8.32 (rest)"
   },
   {
-   "t": "MSTR",
-   "name": "Strategy",
-   "sector": "Crypto-linked",
-   "group": "core",
-   "ref": 65.9,
-   "refNote": "close 2026-12-24",
-   "week": 12.1,
-   "news": "Strategy rose roughly 7.5% to 7.7% last session as bitcoin rebounded about 6% toward the high-$40,000s. Shares track bitcoin direction closely.",
-   "risk": "Bitcoin still down sharply for 2026; Coinbase hack news weighed on crypto equities.",
-   "sources": [
-    "https://kalkine.com/news/general-news/why-did-strategy-iren-and-galaxy-digital-surge-7-to-8-as-bitcoin-rebounded-near-usd-49800"
-   ],
-   "entry": "Dip to $63.65–65.22, or break above $66.35 on volume",
-   "entryMid": 64.43,
-   "stop": 61.73,
-   "t1": 68.94,
-   "t2": 71.65,
-   "exit": "$68.94 (half), $71.65 (rest)"
-  },
-  {
-   "t": "GLXY",
-   "name": "Galaxy Digital",
-   "sector": "Crypto-linked financials",
+   "t": "YOU",
+   "name": "Clear Secure",
+   "sector": "Technology",
    "group": "sector",
-   "ref": 10.7,
-   "refNote": "close 2026-12-24",
-   "week": 2.1,
-   "news": "Galaxy Digital rose about 8% last session alongside bitcoin's rebound and peers Strategy and IREN. It is a crypto-linked financial name tied to bitcoin direction.",
-   "risk": "Crypto-sensitive; bitcoin remains weak for the year and cyber-related headlines weigh.",
+   "ref": 58.12,
+   "refNote": "close 2026-12-28",
+   "week": 5.9,
+   "news": "Shares climbed about 6.5% Monday; no specific catalyst was identified in the sources reviewed.",
+   "risk": "Catalyst unverified; treat as momentum-only trade.",
    "sources": [
-    "https://kalkine.com/news/general-news/why-did-strategy-iren-and-galaxy-digital-surge-7-to-8-as-bitcoin-rebounded-near-usd-49800"
+    "https://www.tipranks.com/markets/top-gainers"
    ],
-   "entry": "Dip to $10.24–10.56, or break above $11.05 on volume",
-   "entryMid": 10.4,
-   "stop": 9.85,
-   "t1": 11.32,
-   "t2": 11.88,
-   "exit": "$11.32 (half), $11.88 (rest)"
+   "entry": "Dip to $56.46–57.62, or break above $58.45 on volume",
+   "entryMid": 57.04,
+   "stop": 55.06,
+   "t1": 60.35,
+   "t2": 62.34,
+   "exit": "$60.35 (half), $62.34 (rest)"
   },
   {
-   "t": "XLF",
-   "name": "Financials sector ETF",
-   "sector": "Financials",
-   "group": "sector",
-   "ref": 56.1,
-   "refNote": "close 2026-12-24",
-   "week": 3.4,
-   "news": "Financials showed positive relative strength in supplied sector data, up about 1% on the prior session. Dovish rate expectations supported fintech and financial names last week.",
-   "risk": "ETF exposure is broad; rates and liquidity drive direction.",
-   "sources": [
-    "https://strongbuyanalytics.com/stock-market-outlook"
-   ],
-   "entry": "Dip to $55.70–55.98, or break above $56.18 on volume",
-   "entryMid": 55.84,
-   "stop": 55.36,
-   "t1": 56.64,
-   "t2": 57.11,
-   "exit": "$56.64 (half), $57.11 (rest)"
-  },
-  {
-   "t": "CRDO",
-   "name": "Credo Technology",
-   "sector": "Semiconductors",
-   "group": "sector",
-   "ref": 94.15,
-   "refNote": "close 2026-12-24",
-   "week": -12.1,
-   "news": "Credo fell premarket in the semiconductor selloff but ranks among high-volume AI connectivity names. It is a dip-buy candidate if chip weakness fades.",
-   "risk": "Chip export curbs and China rare-earth retaliation risk; no fresh company catalyst found.",
-   "sources": [
-    "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html"
-   ],
-   "entry": "Dip to $90.31–93.00, or break above $105.70 on volume",
-   "entryMid": 91.65,
-   "stop": 87.05,
-   "t1": 99.33,
-   "t2": 103.94,
-   "exit": "$99.33 (half), $103.94 (rest)"
-  },
-  {
-   "t": "NVDA",
-   "name": "NVDA",
+   "t": "NLST",
+   "name": "NLST",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 141.83,
-   "week": 2.9,
-   "news": "Fell about 3% after the President let China AI chip export curbs become law; policy overhang persists. No levels given."
+   "ref": 6.25,
+   "week": 15.1,
+   "news": "Move had no company news and the stock trades about four times its typical daily range. No levels given."
   },
   {
-   "t": "MU",
-   "name": "MU",
+   "t": "BOOT",
+   "name": "BOOT",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 760.19,
-   "week": -11.6,
-   "news": "Premarket decline of about 3% amid tighter semiconductor export restrictions and possible China rare-earth retaliation. No levels given."
+   "ref": 133.79,
+   "week": -5.9,
+   "news": "Rebound lacks catalyst and the stock is still down sharply year to date. No levels given."
   }
  ]
 }
