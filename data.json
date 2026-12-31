@@ -1,193 +1,213 @@
 {
- "asOf": "Updated Wed 30 Dec 2026, 16:40 Dubai · prices from 2026-12-29 close · for the Wed 30 Dec session",
+ "asOf": "Updated Thu 31 Dec 2026, 16:57 Dubai · prices from 2026-12-30 close · for the Thu 31 Dec session",
  "kicker": "Dubai desk · US open 6:30pm Dubai (9:30am ET)",
- "barDate": "2026-12-29",
- "sessionDate": "2026-12-30",
+ "barDate": "2026-12-30",
+ "sessionDate": "2026-12-31",
  "stats": [
   [
    "S&P 500 (SPY)",
-   "-0.31%",
+   "-0.90%",
    "last session"
   ],
   [
    "Nasdaq-100 (QQQ)",
-   "-0.58%",
+   "-0.75%",
    "last session"
   ],
   [
    "10-yr yield",
    "5.06%",
-   "+0.6% day"
+   "-0.2% day"
   ],
   [
    "Oil (WTI)",
-   "$77",
-   "-2.7% day"
+   "$81",
+   "+5.7% day"
   ],
   [
    "Bitcoin",
-   "$48,642",
-   "+1.3% day"
+   "$50,901",
+   "+1.9% day"
   ],
   [
    "VIX",
-   "15.6",
-   "+0.2% day"
+   "17.9",
+   "+6.2% day"
   ]
  ],
  "notes": [
-  "Tech sell-off Monday; Micron led chip declines, Treasury yields rose on Dec 29.",
-  "Chip-export tightening law set to take effect Jan 1 weighed on tech and speculative names.",
-  "Defense stocks fell as Cuba tensions eased; cybersecurity stocks rallied premarket Dec 30.",
-  "Thin holiday volume; US markets close Jan 1 and two sessions remain before year-end."
+  "Pre-market futures slightly lower; S&P and Nasdaq 100 down about 0.4-0.5% ahead of open.",
+  "Oil jumped pre-market; Fed December minutes weighed on tech and AI names last session.",
+  "Cybersecurity bid after Google Gemini and Anthropic breach reports lifted the sector.",
+  "Year-end window dressing may support outperforming names into the close."
  ],
  "calendar": [
-  "Dec 30: several small-cap earnings pre-market (Outlook Therapeutics, Yiren Digital, Taylor Devices).",
-  "Jan 4, 2027: IonQ joins S&P MidCap 400, replacing Equitable Holdings.",
-  "Jan 27, 2027: BrightSpring-type producer guidance dates cluster late January; Q4 reports follow.",
-  "Late Feb 2027: Moderna Q4 report expected around February 25."
+  "Thu Dec 31 is the final 2026 session; US markets have a thin holiday tape.",
+  "IonQ joins S&P MidCap 400 Mon Jan 4, 2027, before the open.",
+  "Southern Copper next earnings Jan 27; Cloudflare reports early February.",
+  "Rubrik and BlackBerry have no scheduled catalysts in this window."
  ],
  "avoid": [
   {
-   "t": "NOC",
-   "reason": "Fell about 3.5% as easing Cuba tensions cut demand for defense names; sector pressure persists."
+   "t": "USAR",
+   "reason": "Fell about 8% last session; no verified positive catalyst found in this search window."
   },
   {
-   "t": "ROP",
-   "reason": "Dropped about 6.1% in premarket trade Dec 30 with no fresh company catalyst found."
+   "t": "IREN",
+   "reason": "Fell about 8% last session; no verified positive catalyst found, so avoid chasing weakness."
   },
   {
-   "t": "XRX",
-   "reason": "Tumbled about 13.6% Dec 29 as its speculative rally lost momentum; fading momentum."
+   "t": "NVDA",
+   "reason": "Down 2% last session as AI and tech sold off on Fed minutes and rate-hike worries."
   }
  ],
  "items": [
   {
-   "t": "MRNA",
-   "name": "Moderna",
-   "sector": "Biotech",
+   "t": "RBRK",
+   "name": "Rubrik",
+   "sector": "Cybersecurity",
    "group": "core",
-   "ref": 251.0,
-   "refNote": "close 2026-12-29",
-   "week": 2.2,
-   "news": "Federal Circuit ruled government contractor protections shield it from up to $1.3B extra patent payment to Arbutus and Genevant; shares rose about 6.9% Dec 29.",
-   "risk": "Stock already up sharply YTD; thin volume and profit-taking risk.",
+   "ref": 164.62,
+   "refNote": "close 2026-12-30",
+   "week": 17.3,
+   "news": "Rose to record highs on cybersecurity rally after Google Gemini code theft and Anthropic breach reports; Wedbush lifted its target earlier.",
+   "risk": "Extended valuation (about 20x sales); insider selling; sharp reversal risk after a multi-day run.",
    "sources": [
-    "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+    "https://www.gurufocus.com/news/9275712/rbrk-jumps-10-as-cybersecurity-rally-lifts-rubrik-stock"
    ],
-   "entry": "Dip to $241.20–248.06, or break above $257.61 on volume",
-   "entryMid": 244.63,
-   "stop": 232.87,
-   "t1": 264.23,
-   "t2": 275.99,
-   "exit": "$264.23 (half), $275.99 (rest)"
+   "entry": "Dip to $160.65–163.43, or break above $167.15 on volume",
+   "entryMid": 162.04,
+   "stop": 157.27,
+   "t1": 169.98,
+   "t2": 174.75,
+   "exit": "$169.98 (half), $174.75 (rest)"
+  },
+  {
+   "t": "BB",
+   "name": "BlackBerry",
+   "sector": "Cybersecurity",
+   "group": "core",
+   "ref": 14.46,
+   "refNote": "close 2026-12-30",
+   "week": 10.5,
+   "news": "Jumped about 12% in the cyber rally after Google disclosed the Gemini model code theft; QNX automotive and robotics software growing.",
+   "risk": "Momentum-driven move tied to headline sentiment; could fade if FBI probe news quiets.",
+   "sources": [
+    "https://www.tikr.com/blog/blackberry-soars-12-as-googles-gemini-code-theft-lifts-cyber-stocks-google-urges-collective-defense"
+   ],
+   "entry": "Dip to $14.08–14.35, or break above $14.67 on volume",
+   "entryMid": 14.21,
+   "stop": 13.75,
+   "t1": 14.98,
+   "t2": 15.43,
+   "exit": "$14.98 (half), $15.43 (rest)"
+  },
+  {
+   "t": "AVPT",
+   "name": "AvePoint",
+   "sector": "Software",
+   "group": "core",
+   "ref": 22.04,
+   "refNote": "close 2026-12-30",
+   "week": 15.0,
+   "news": "Rose about 11% alongside Rubrik and BlackBerry in the cybersecurity rally tied to the Google Gemini code theft.",
+   "risk": "Move is sentiment-driven with no company-specific catalyst identified.",
+   "sources": [
+    "https://www.tikr.com/blog/blackberry-soars-12-as-googles-gemini-code-theft-lifts-cyber-stocks-google-urges-collective-defense"
+   ],
+   "entry": "Dip to $21.64–21.92, or break above $22.74 on volume",
+   "entryMid": 21.78,
+   "stop": 21.31,
+   "t1": 22.57,
+   "t2": 23.05,
+   "exit": "$22.57 (half), $23.05 (rest)"
   },
   {
    "t": "IONQ",
    "name": "IonQ",
    "sector": "Quantum computing",
-   "group": "core",
-   "ref": 32.05,
-   "refNote": "close 2026-12-29",
-   "week": -11.5,
-   "news": "Set to join S&P MidCap 400 effective Jan 4, 2027, replacing Equitable Holdings; index buying expected. Record Q3 revenue and raised 2026 guidance.",
-   "risk": "Resale registration of 3.45M shares and dilution worries; sector volatile.",
-   "sources": [
-    "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-ionq-jumps-on-s-and-p-midcap-400-inclusion/"
-   ],
-   "entry": "Dip to $30.69–31.64, or break above $35.33 on volume",
-   "entryMid": 31.17,
-   "stop": 29.54,
-   "t1": 33.88,
-   "t2": 35.51,
-   "exit": "$33.88 (half), $35.51 (rest)"
-  },
-  {
-   "t": "OKTA",
-   "name": "Okta",
-   "sector": "Cybersecurity",
-   "group": "core",
-   "ref": 242.5,
-   "refNote": "close 2026-12-29",
-   "week": 8.1,
-   "news": "Cybersecurity peers rose premarket Dec 30 with Okta leading. Okta rose 5% Dec 29 on sector strength and Jefferies named it a preferred 2027 cybersecurity pick.",
-   "risk": "Near 52-week high; sector moves reverse quickly on tech sell-offs.",
-   "sources": [
-    "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837"
-   ],
-   "entry": "Dip to $237.01–240.85, or break above $243.60 on volume",
-   "entryMid": 238.93,
-   "stop": 232.33,
-   "t1": 249.92,
-   "t2": 256.51,
-   "exit": "$249.92 (half), $256.51 (rest)"
-  },
-  {
-   "t": "ZS",
-   "name": "Zscaler",
-   "sector": "Cybersecurity",
    "group": "sector",
-   "ref": 293.71,
-   "refNote": "close 2026-12-29",
-   "week": 2.6,
-   "news": "Cybersecurity group advanced premarket Dec 30; Zscaler was up about 3.7% in the same move led by Okta.",
-   "risk": "Sympathy move only; no company-specific catalyst found.",
+   "ref": 33.92,
+   "refNote": "close 2026-12-30",
+   "week": 3.7,
+   "news": "Joins S&P MidCap 400 on Jan 4, 2027, forcing index buying; Q3 revenue rose 336% to $173.8M and 2026 guidance was raised.",
+   "risk": "Index-add run-ups often fade after the effective date; well below 52-week high.",
    "sources": [
-    "https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269"
+    "https://www.fool.com/investing/2026/12/29/why-ionq-stock-jumped-today/"
    ],
-   "entry": "Dip to $287.68–291.90, or break above $298.18 on volume",
-   "entryMid": 289.79,
-   "stop": 282.55,
-   "t1": 301.85,
-   "t2": 309.09,
-   "exit": "$301.85 (half), $309.09 (rest)"
+   "entry": "Dip to $32.54–33.51, or break above $34.51 on volume",
+   "entryMid": 33.02,
+   "stop": 31.37,
+   "t1": 35.78,
+   "t2": 37.43,
+   "exit": "$35.78 (half), $37.43 (rest)"
   },
   {
-   "t": "FTNT",
-   "name": "Fortinet",
-   "sector": "Cybersecurity",
+   "t": "FSLY",
+   "name": "Fastly",
+   "sector": "Cloud infrastructure",
    "group": "sector",
-   "ref": 208.01,
-   "refNote": "close 2026-12-29",
-   "week": 6.6,
-   "news": "Fortinet advanced about 3.2% in premarket trade Dec 30 as security names rallied broadly.",
-   "risk": "Sympathy move; no standalone catalyst confirmed.",
+   "ref": 21.67,
+   "refNote": "close 2026-12-30",
+   "week": 5.9,
+   "news": "Surged about 9% with no company-specific trigger; described as continuation of a momentum rally off mid-December lows.",
+   "risk": "No fresh catalyst; analysts mixed with a KeyBanc downgrade and insider selling.",
    "sources": [
-    "https://ca.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5031837"
+    "https://www.investing.com/news/stock-market-news/why-is-fastly-stock-surging-today-93CH-5107545"
    ],
-   "entry": "Dip to $203.91–206.78, or break above $209.69 on volume",
-   "entryMid": 205.34,
-   "stop": 200.42,
-   "t1": 213.55,
-   "t2": 218.47,
-   "exit": "$213.55 (half), $218.47 (rest)"
+   "entry": "Dip to $21.07–21.49, or break above $22.35 on volume",
+   "entryMid": 21.28,
+   "stop": 20.55,
+   "t1": 22.49,
+   "t2": 23.21,
+   "exit": "$22.49 (half), $23.21 (rest)"
   },
   {
-   "t": "NOC",
-   "name": "NOC",
-   "sector": "Avoid / fade",
-   "group": "avoid",
-   "ref": 582.75,
-   "week": 2.8,
-   "news": "Fell about 3.5% as easing Cuba tensions cut demand for defense names; sector pressure persists. No levels given."
+   "t": "SCCO",
+   "name": "Southern Copper",
+   "sector": "Materials",
+   "group": "sector",
+   "ref": 139.6,
+   "refNote": "close 2026-12-30",
+   "week": -2.0,
+   "news": "Jumped about 9% premarket as copper rallied after a presidential proclamation putting a 15% tariff on refined copper imports.",
+   "risk": "Tariff-driven move could reverse if trade policy details shift; oil and macro headwinds.",
+   "sources": [
+    "https://unusualwhales.com/news/southern-copper-stock-premarket-jump-2026-12-31"
+   ],
+   "entry": "Dip to $137.43–138.95, or break above $145.00 on volume",
+   "entryMid": 138.19,
+   "stop": 135.58,
+   "t1": 142.53,
+   "t2": 145.14,
+   "exit": "$142.53 (half), $145.14 (rest)"
   },
   {
-   "t": "ROP",
-   "name": "ROP",
+   "t": "USAR",
+   "name": "USAR",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 458.84,
-   "week": 1.8,
-   "news": "Dropped about 6.1% in premarket trade Dec 30 with no fresh company catalyst found. No levels given."
+   "ref": 6.63,
+   "week": 18.8,
+   "news": "Fell about 8% last session; no verified positive catalyst found in this search window. No levels given."
   },
   {
-   "t": "XRX",
-   "name": "XRX",
+   "t": "IREN",
+   "name": "IREN",
    "sector": "Avoid / fade",
    "group": "avoid",
-   "ref": 1.53,
-   "week": 43.0,
-   "news": "Tumbled about 13.6% Dec 29 as its speculative rally lost momentum; fading momentum. No levels given."
+   "ref": 13.04,
+   "week": 5.7,
+   "news": "Fell about 8% last session; no verified positive catalyst found, so avoid chasing weakness. No levels given."
+  },
+  {
+   "t": "NVDA",
+   "name": "NVDA",
+   "sector": "Avoid / fade",
+   "group": "avoid",
+   "ref": 136.67,
+   "week": 1.3,
+   "news": "Down 2% last session as AI and tech sold off on Fed minutes and rate-hike worries. No levels given."
   }
  ]
 }
